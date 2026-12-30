@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Oréal Luxe · 高端美妆大促经营测算与利润瀑布沙盘</title>
+  <meta name="description" content="交互式高端美妆大促经营测算与利润瀑布沙盘（100% 离线纯前端演示工具）" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="disclaimer-strip" role="note">
+      <span class="disclaimer-dot" aria-hidden="true"></span>
+      <span id="disclaimerText">脱敏模拟数据 · 基于公开高端美妆电商行业基准构建，仅用于经营测算模型演示，非品牌真实财务数据</span>
+    </div>
+
+    <div class="header-inner">
+      <div class="brand-title-group">
+        <div class="brand-monogram" aria-hidden="true">LX</div>
+        <div>
+          <h1 class="brand-title">L'Oréal Luxe · 高端美妆大促经营测算沙盘</h1>
+          <div class="brand-subtitle">交互式利润瀑布 · 盈亏平衡求解 · 7×7 敏感性矩阵</div>
+        </div>
+      </div>
+
+      <nav class="brand-pills" id="brandPills" aria-label="品牌与活动方案切换"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-sm" id="btnImportCsv" title="导入本地脱敏 CSV 活动方案">
+          导入脱敏 CSV
+        </button>
+        <button type="button" class="btn btn-sm" id="btnDownloadTemplate" title="下载 UTF-8 BOM 标准 CSV 模板">
+          下载 CSV 模板
+        </button>
+        <button type="button" class="btn btn-sm" id="btnOpenFormula" title="查看财务测算公式与数据假设">
+          计算口径公式
+        </button>
+        <button type="button" class="btn btn-sm btn-gold" id="btnCopyBrief" title="复制 Markdown 经营测算简报">
+          复制经营简报
+        </button>
+        <input type="file" id="csvFileInput" accept=".csv,text/csv" class="sr-only" />
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- 左栏：经营杠杆调参台 -->
+    <aside class="glass-card control-rail" aria-label="经营杠杆调参台">
+      <div class="brand-brief">
+        <div class="brand-brief-top">
+          <span class="brand-brief-name" id="activeBrandName">兰蔻 Lancôme</span>
+          <span class="brand-tier-badge" id="activeBrandTier">高端旗舰</span>
+        </div>
+        <p class="brand-brief-desc" id="activeBrandDesc"></p>
+      </div>
+
+      <section class="preset-section" aria-label="策略预设">
+        <div class="section-micro-label">
+          <span>一键策略预设</span>
+          <span id="activePresetHint">稳利基准</span>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+        <div class="rail-actions">
+          <button type="button" class="btn btn-sm" id="btnResetBaseline">重置基准</button>
+          <button type="button" class="btn btn-sm btn-gold" id="btnLockPlanA">锁定为对照方案 A</button>
+        </div>
+      </section>
+
+      <div id="paramGroups"></div>
+
+      <div class="rail-dropzone" id="csvDropzone" role="button" tabindex="0" aria-label="拖拽或点击导入 CSV 文件">
+        拖拽脱敏 <strong>.csv</strong> 到此处，或点击导入自定义品牌方案
+      </div>
+    </aside>
+
+    <!-- 右栏：实时可视化分析台 -->
+    <section class="analytics-col" aria-label="实时可视化分析台">
+      <!-- 1. 核心 KPI 卡片行（6 格） -->
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <!-- 2. 经营利润瀑布图（8 柱严格守恒） -->
+      <article class="glass-card panel-card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title"><span class="card-title-accent"></span>经营利润瀑布图（总 GMV → 净利润）</h2>
+            <div class="card-subtitle" id="waterfallSubtitle">悬停任意柱体查看绝对金额、占总 GMV 比例及占净销比例</div>
+          </div>
+          <span class="wf-conservation-pill tabular" id="conservationPill">瀑布守恒校验通过</span>
+        </div>
+        <div class="chart-host" id="waterfallChart"></div>
+      </article>
+
+      <!-- 3. 双因素敏感性热力矩阵 + 方案 A vs B 对比 -->
+      <div class="two-col-analytics">
+        <article class="glass-card panel-card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title"><span class="card-title-accent"></span>双因素敏感性热力矩阵（7×7）</h2>
+              <div class="card-subtitle">点击任意单元格可直接把该参数组合应用到左侧沙盘</div>
+            </div>
+            <div class="seg-group" role="tablist" aria-label="敏感性矩阵视角">
+              <button type="button" class="seg-btn active" data-hm-mode="discount_return" role="tab" aria-selected="true">折扣 × 退货</button>
+              <button type="button" class="seg-btn" data-hm-mode="roi_aov" role="tab" aria-selected="false">ROI × 客单价</button>
+            </div>
+          </div>
+          <div class="chart-host" id="heatmapChart"></div>
+          <div class="hm-legend">
+            <div class="hm-legend-items">
+              <span class="legend-swatch"><i class="legend-dot" style="background: rgba(43, 212, 164, 0.65);"></i>安全盈利 (≥8%)</span>
+              <span class="legend-swatch"><i class="legend-dot" style="background: rgba(232, 184, 75, 0.55);"></i>警戒微利 (0~8%)</span>
+              <span class="legend-swatch"><i class="legend-dot" style="background: rgba(240, 100, 100, 0.68);"></i>亏损红区 (&lt;0)</span>
+            </div>
+            <span>单位：万元 ｜ 金框为当前落点</span>
+          </div>
+        </article>
+
+        <article class="glass-card panel-card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title"><span class="card-title-accent"></span>方案 A vs 当前 B 对比</h2>
+              <div class="card-subtitle" id="compareSubtitle">默认对比当前品牌基准；可点击左侧「锁定为对照方案 A」</div>
+            </div>
+            <button type="button" class="btn btn-sm btn-ghost" id="btnClearLockA" hidden>解除锁定</button>
+          </div>
+          <div class="cmp-status-bar">
+            <span class="cmp-legend-item"><i class="legend-dot" style="background: #7D8798;"></i><span id="compareLabelA">方案 A：基准</span></span>
+            <span class="cmp-legend-item"><i class="legend-dot" style="background: #D4AF6A;"></i><span id="compareLabelB">方案 B：当前</span></span>
+          </div>
+          <div class="chart-host" id="compareChart" style="min-height: 170px;"></div>
+          <div class="cmp-table-wrap">
+            <table class="cmp-table" id="compareTable">
+              <thead>
+                <tr>
+                  <th>核心指标</th>
+                  <th>方案 A</th>
+                  <th>当前 B</th>
+                  <th>差值 (B-A)</th>
+                </tr>
+              </thead>
+              <tbody id="compareTableBody"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+
+      <!-- 4. 智能经营诊断 & Top 利润杠杆 -->
+      <article class="glass-card panel-card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title"><span class="card-title-accent"></span>边际利润杠杆排序与智能经营诊断</h2>
+            <div class="card-subtitle">各单一杠杆正向改善 1 个标准步长带来的净利润增量估算（实时重算）</div>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-sm" id="btnCopyBrief2">复制 Markdown 简报</button>
+            <button type="button" class="btn btn-sm btn-gold" id="btnCopyPrompt">复制 AI 复盘 Prompt</button>
+          </div>
+        </div>
+        <div class="diag-layout">
+          <div>
+            <div class="section-micro-label"><span>6 大杠杆敏感度排序（Top 3 金色高亮）</span></div>
+            <div class="lever-list" id="leverList"></div>
+          </div>
+          <div>
+            <div class="section-micro-label"><span>实时结构化经营诊断</span></div>
+            <div class="diag-cards" id="diagCards"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- 计算口径与公式抽屉 -->
+  <div class="drawer-backdrop" id="formulaDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="formulaDrawerTitle">
+      <div class="drawer-head">
+        <h2 id="formulaDrawerTitle">财务测算口径与脱敏数据说明</h2>
+        <button type="button" class="btn btn-sm" id="btnCloseFormula" aria-label="关闭公式抽屉">关闭 (ESC)</button>
+      </div>
+      <div class="drawer-body">
+        <div class="formula-box">
+          <h3>一、标准经营利润瀑布公式（严格守恒）</h3>
+          <pre class="formula-code">paidGmv          = adSpend × paidRoi
+totalGmv         = paidGmv ÷ (1 − organicShare)      // 自然流占比上限 85%
+discountCost     = totalGmv × discountRate           // 满减与券补贴
+paidOrderGmv     = totalGmv − discountCost           // 折后支付 GMV
+refundLoss       = paidOrderGmv × returnRate         // 退货退款扣减
+netSales         = paidOrderGmv − refundLoss         // 净销售额
+shippedOrders    = paidOrderGmv ÷ aov                // 发货订单数
+cogs             = netSales × (1 − grossMarginRate)  // 商品销售成本
+platformFee      = netSales × commissionRate         // 平台佣金与支付费
+fulfillmentCost  = shippedOrders × fulfillmentPerOrder
+netProfit        = netSales − cogs − platformFee − fulfillmentCost − adSpend
+
+守恒恒等式：
+totalGmv − discountCost − refundLoss − cogs − platformFee − fulfillmentCost − adSpend ≡ netProfit</pre>
+          <p class="formula-note">注：退货订单已产生正向发货物流、防损包装与小样/礼盒成本，因此履约成本严格按「发货订单数」计提。</p>
+        </div>
+
+        <div class="formula-box">
+          <h3>二、盈亏平衡点闭式求解（净利润 = 0）</h3>
+          <pre class="formula-code">U = (1 − r) × (m − c) − f ÷ A
+K = (1 − d) × U                      // 每 ¥1 总 GMV 广告前贡献
+netProfit = totalGmv × K − adSpend = 0
+
+1. 盈亏平衡付费投流 ROI = (1 − o) ÷ K
+2. 最高容忍退货率 r*    = 1 − ((S ÷ totalGmv) ÷ (1 − d) + f ÷ A) ÷ (m − c)
+3. 最大可承受折扣率 d*  = 1 − (S ÷ totalGmv) ÷ U</pre>
+          <p class="formula-note">当分母 ≤ 0 或解越出合理业务区间时，引擎返回明确状态标签（如「结构性无解」「0% 退货仍亏」「无投放成本」），杜绝 NaN 与 Infinity。</p>
+        </div>
+
+        <div class="formula-box">
+          <h3>三、衍生经营指标</h3>
+          <pre class="formula-code">净销净利率 (netMarginOnNet) = netProfit ÷ netSales
+GMV 净利率 (netMarginOnGmv) = netProfit ÷ totalGmv
+综合 ROI (MER / blendedRoi) = totalGmv ÷ adSpend
+净销 ROI (netRoi)           = netSales ÷ adSpend</pre>
+        </div>
+
+        <div class="formula-box">
+          <h3>四、脱敏模拟数据假设</h3>
+          <p class="formula-note">本工具内置的「兰蔻 Lancôme」「圣罗兰 YSL」「赫莲娜 HR」及「欧莱雅高化组合」参数均基于公开高端美妆电商行业基准与合理量级构造，旨在演示经营测算建模、敏感性分析与交互式可视化能力，<strong>不代表任何品牌的真实财务、定价或投放数据</strong>。</p>
+          <p class="formula-note">全矩阵组合参数采用「先逐品牌计算金额、再加总求比值」的精确加权口径，保证组合 GMV、净销售额、发货单数、成本费用与净利润与三品牌单独相加严格相等。注：<code>netOrders</code>（净成交订单数）因各品牌退货率不同、<code>aov</code> 按发货单加权（Jensen 不等式效应），组合重算值与单品牌求和可能存在轻微差异。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

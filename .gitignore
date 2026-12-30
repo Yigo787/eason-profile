@@ -1,0 +1,17 @@
+# Large desktop installers (exceed EdgeOne Pages single-file limit)
+*.exe
+
+# Local server scripts and dev helpers
+*.bat
+*.sh
+*.py
+*.pyc
+__pycache__/
+
+# Docs, logs, OS metadata and temp files
+*.log
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

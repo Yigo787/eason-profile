@@ -1,0 +1,166 @@
+/* 郭毅个人网站 · 设计令牌 v1
+ * 方向 B+：决策控制台（深色主表面）+ 编辑纪律（文章/简历用浅色阅读面）
+ * 用法：全站引入；文章详情与简历页在容器上加 .surface-read 自动切换语义令牌。
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* ---------- 深色主表面 ---------- */
+  --bg: #0D0D0D;
+  --bg-elev: #16130F;          /* 卡片 / 面板（暖调） */
+  --bg-elev-2: #1E1A15;        /* 悬停 / 输入框 / 分段底 */
+  --bg-inset: #12100D;
+  --line: rgba(255, 255, 255, .08);
+  --line-strong: rgba(240, 162, 76, .28);
+  --text: #F5F5F5;
+  --text-2: #B5B0A8;           /* 深底 ≈8.6:1 */
+  --text-3: #8C877F;           /* 深底 ≈5.2:1，禁止更暗 */
+  --accent: #F0A24C;
+  --accent-2: #E0A165;
+  --accent-soft: rgba(240, 162, 76, .14);
+  --accent-ink: #1A1208;       /* 琥珀底上的文字 */
+  --success: #4CAF7A;
+  --danger: #E5644E;
+  --info: #6FA8FF;
+  --focus: #F0A24C;
+
+  /* ---------- 浅色阅读面（文章 / 简历 / 关于我长文） ---------- */
+  --read-bg: #F7F5F0;
+  --read-surface: #FFFDF8;
+  --read-ink: #1B1B1B;
+  --read-ink-2: #3F444A;
+  --read-ink-3: #5F646A;       /* 纸面 ≈5.2:1 */
+  --read-line: #DED7C7;
+  --read-line-strong: #C9C0AC;
+  --read-accent: #B4441A;      /* 纸面 ≈4.8:1 */
+  --read-accent-soft: #F3E2D4;
+  --read-focus: #1D4ED8;
+
+  /* ---------- 字体 ---------- */
+  --font-body: "Inter", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* ---------- 字号 ---------- */
+  --fs-display: clamp(40px, 6vw, 64px);
+  --fs-h1: clamp(32px, 4.4vw, 44px);
+  --fs-h2: clamp(26px, 3.2vw, 36px);
+  --fs-h3: clamp(20px, 2.2vw, 22px);
+  --fs-lead: clamp(18px, 2vw, 20px);
+  --fs-body: 16px;
+  --fs-small: 14px;
+  --fs-label: 12px;
+  --fs-metric: clamp(36px, 5vw, 56px);
+
+  --lh-display: 1.08;
+  --lh-heading: 1.2;
+  --lh-body: 1.75;
+  --lh-tight: 1.4;
+
+  /* ---------- 间距（4/8 基准） ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---------- 布局 ---------- */
+  --container: 1120px;
+  --reading: 720px;
+  --gutter: 32px;
+  --grid-gap: 24px;
+  --section-y: 96px;
+
+  /* ---------- 圆角 ---------- */
+  --r-sm: 8px;    /* 输入 / 小控件 */
+  --r-md: 10px;   /* 按钮 */
+  --r-lg: 16px;   /* 卡片 */
+  --r-pill: 999px;
+
+  /* ---------- 阴影（深色靠描边与底色分层） ---------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 24px 60px rgba(0, 0, 0, .45);
+  --glow-accent: 0 0 24px rgba(240, 162, 76, .22);
+
+  /* ---------- 动效 ---------- */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur-fast: 150ms;
+  --dur: 240ms;
+  --dur-slow: 400ms;
+
+  /* ---------- 图表（深底） ---------- */
+  --chart-1: #F0A24C;
+  --chart-2: #6FA8FF;
+  --chart-3: #5FC2AD;
+  --chart-4: #D9B36C;
+  --chart-5: #A99AE0;
+  --chart-6: #E39BAF;
+  --chart-grid: rgba(255, 255, 255, .08);
+  --chart-axis: #8C877F;
+  --positive: #4CAF7A;
+  --negative: #E5644E;
+}
+
+/* 浅色阅读面：加上这个类，组件里的语义令牌自动切换 */
+.surface-read {
+  color-scheme: light;
+  --bg: var(--read-bg);
+  --bg-elev: var(--read-surface);
+  --bg-elev-2: #F1EDE4;
+  --bg-inset: #EFEAE0;
+  --line: var(--read-line);
+  --line-strong: var(--read-line-strong);
+  --text: var(--read-ink);
+  --text-2: var(--read-ink-2);
+  --text-3: var(--read-ink-3);
+  --accent: var(--read-accent);
+  --accent-2: #93350F;
+  --accent-soft: var(--read-accent-soft);
+  --accent-ink: #FFFFFF;
+  --success: #2E7D5B;
+  --danger: #B42318;
+  --info: #2B5F8F;
+  --focus: var(--read-focus);
+  --chart-1: #2B5F8F;
+  --chart-2: #B4441A;
+  --chart-3: #2F7D6B;
+  --chart-4: #8A6D3B;
+  --chart-5: #6B5B95;
+  --chart-6: #9A6B7A;
+  --chart-grid: #E6E0D4;
+  --chart-axis: #5F646A;
+  --positive: #2E7D5B;
+  --negative: #B42318;
+  --shadow-sm: 0 1px 2px rgba(27, 27, 27, .06);
+  --shadow-md: 0 1px 2px rgba(27, 27, 27, .06), 0 12px 32px rgba(27, 27, 27, .08);
+  --glow-accent: none;
+  background: var(--bg);
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 20px;
+    --section-y: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

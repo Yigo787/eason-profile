@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>透视画坊 · ChartAtelier</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="12" width="4" height="9" rx="1.5" fill="currentColor" opacity="0.55"/>
+            <rect x="10" y="7" width="4" height="14" rx="1.5" fill="currentColor" opacity="0.82"/>
+            <rect x="17" y="3" width="4" height="18" rx="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">透视画坊 <span class="brand-en">ChartAtelier</span></div>
+          <div class="brand-sub">拖拽多维透视 · 离线 ECharts 工作室</div>
+        </div>
+        <span class="demo-badge" id="datasetBadge">脱敏示范数据 · 支持拖入 CSV 或直接从 Excel 粘贴</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn ghost" id="btnPasteData" title="Ctrl+V 直接粘贴 Excel 表格数据">
+          <span class="btn-icon">⌘</span>粘贴 Excel
+        </button>
+        <button type="button" class="btn ghost" id="btnImportFile" title="导入本地 CSV / TSV 文件">
+          导入 CSV
+        </button>
+        <input type="file" id="csvFileInput" accept=".csv,.tsv,.txt" hidden />
+        <div class="divider-v"></div>
+        <button type="button" class="btn ghost" id="btnExportPng" title="导出 2× 高清 PNG">PNG</button>
+        <button type="button" class="btn ghost" id="btnExportSvg" title="导出真矢量 SVG">SVG</button>
+        <button type="button" class="btn ghost" id="btnCopyIframe" title="复制 iframe 嵌入代码">iframe</button>
+        <button type="button" class="btn primary" id="btnExportHtml" title="导出零外链独立交互 HTML">
+          导出交互 HTML
+        </button>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Studio -->
+    <main class="studio-grid" id="studioDropZone">
+      <!-- Left Panel: Datasets & Fields -->
+      <aside class="panel panel-left">
+        <section class="panel-section">
+          <div class="section-head">
+            <h2>数据集</h2>
+            <span class="pill-count" id="rowCountPill">96 行</span>
+          </div>
+          <div class="dataset-list" id="datasetList"></div>
+        </section>
+
+        <section class="panel-section panel-fields">
+          <div class="section-head">
+            <h2>字段列表</h2>
+            <span class="hint-text">拖拽或点击分配</span>
+          </div>
+          <div class="field-legend">
+            <span class="type-dot time"></span>时间
+            <span class="type-dot dim"></span>维度
+            <span class="type-dot metric"></span>指标
+          </div>
+          <div class="field-list" id="fieldList"></div>
+          <div class="field-tip">点击字段左侧色标可切换类型（维度 / 指标 / 时间），点击「＋」快速填入推荐槽位。</div>
+        </section>
+      </aside>
+
+      <!-- Center Workspace: Mapping Slots + Chart Canvas + Collapsible Pivot Table -->
+      <section class="workspace">
+        <!-- Mapping Drop Zones -->
+        <div class="mapping-bar">
+          <div class="slots-wrap" id="mappingSlots"></div>
+          <div class="mapping-controls">
+            <label class="mini-ctrl" title="聚合方式">
+              <span>聚合</span>
+              <select id="aggSelect"></select>
+            </label>
+            <label class="mini-ctrl" title="排序方式">
+              <span>排序</span>
+              <select id="sortSelect">
+                <option value="auto">智能排序</option>
+                <option value="desc">数值降序</option>
+                <option value="asc">数值升序</option>
+                <option value="label_asc">标签升序</option>
+                <option value="label_desc">标签降序</option>
+              </select>
+            </label>
+            <label class="mini-ctrl" title="Top N 截断">
+              <span>Top N</span>
+              <select id="topNSelect">
+                <option value="0">全部</option>
+                <option value="5">Top 5</option>
+                <option value="8">Top 8</option>
+                <option value="10">Top 10</option>
+                <option value="15">Top 15</option>
+              </select>
+            </label>
+            <button type="button" class="btn tiny ghost" id="btnFilterOpen">
+              筛选 <span class="filter-count" id="filterCountBadge" hidden>0</span>
+            </button>
+            <button type="button" class="btn tiny ghost" id="btnSmartRemap" title="智能重配当前图表字段">智能映射</button>
+          </div>
+        </div>
+
+        <!-- Bar Mode Sub-toolbar (only shown for bar chart) -->
+        <div class="submode-bar" id="barModeBar" hidden>
+          <span class="submode-label">柱状模式：</span>
+          <button type="button" class="seg-btn active" data-barmode="group">分组并列</button>
+          <button type="button" class="seg-btn" data-barmode="stack">堆叠对比</button>
+          <button type="button" class="seg-btn" data-barmode="horizontal">横向条形</button>
+        </div>
+
+        <!-- Canvas Card -->
+        <div class="canvas-card" id="canvasCard">
+          <div class="canvas-meta-bar">
+            <div class="canvas-meta-left">
+              <span class="active-chart-chip" id="activeChartChip">动态排序条形</span>
+              <span class="canvas-summary" id="canvasSummary">准备就绪</span>
+            </div>
+            <div class="canvas-meta-right">
+              <button type="button" class="btn tiny ghost timeline-toggle-btn" id="btnTimelineToggle" aria-pressed="false" title="一键开启/关闭当前图表的时间轴演进播放">⏱ 时间轴动画</button>
+              <span class="canvas-kpi" id="canvasFilterStat">96 / 96 行</span>
+            </div>
+          </div>
+
+          <div class="chart-stage" id="chartContainer"></div>
+
+          <!-- Universal Timeline Controls -->
+          <div class="timeline-controls" id="timelineControls" hidden>
+            <button type="button" class="btn tiny primary" id="timelinePlayBtn">暂停</button>
+            <button type="button" class="btn tiny ghost" id="timelineReplayBtn">重播</button>
+            <input type="range" id="timelineSlider" min="0" max="0" value="0" aria-label="时间轴进度" />
+            <span class="timeline-frame-label" id="timelineFrameLabel">--</span>
+            <select id="timelineSpeedSelect" aria-label="倍速">
+              <option value="2100">0.5×</option>
+              <option value="1050" selected>1×</option>
+              <option value="700">1.5×</option>
+              <option value="520">2×</option>
+            </select>
+            <button type="button" class="btn tiny ghost timeline-loop-btn active" id="timelineLoopBtn" aria-pressed="true" title="切换循环播放">循环</button>
+          </div>
+        </div>
+
+        <!-- Collapsible Pivot Aggregation Table -->
+        <div class="pivot-drawer" id="pivotDrawer">
+          <div class="pivot-head">
+            <button type="button" class="pivot-toggle" id="btnTogglePivot" aria-expanded="false">
+              <span class="chevron" id="pivotChevron">▸</span>
+              <span>透视聚合明细表</span>
+              <span class="scope-badge" id="pivotScopeBadge">全量汇总</span>
+              <span class="pill-count" id="pivotRowCount">0 行</span>
+            </button>
+            <div class="pivot-actions">
+              <button type="button" class="btn tiny ghost" id="btnCopyTsv">复制 TSV (直贴 Excel)</button>
+            </div>
+          </div>
+          <div class="pivot-body" id="pivotBody" hidden>
+            <div class="table-scroll" id="pivotTableWrap"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Panel: Chart Types & Theme/Style -->
+      <aside class="panel panel-right">
+        <section class="panel-section">
+          <div class="section-head">
+            <h2>图表类型</h2>
+            <span class="pill-count">9 款精选</span>
+          </div>
+          <div class="chart-grid" id="chartGallery"></div>
+        </section>
+
+        <section class="panel-section">
+          <div class="section-head">
+            <h2>视觉主题</h2>
+            <span class="hint-text">4 套高级质感</span>
+          </div>
+          <div class="theme-grid" id="themeGrid"></div>
+        </section>
+
+        <section class="panel-section">
+          <div class="section-head">
+            <h2>配色与样式</h2>
+          </div>
+          <label class="field-ctrl">
+            <span>配色盘</span>
+            <select id="paletteSelect"></select>
+          </label>
+          <label class="field-ctrl">
+            <span>图表主标题</span>
+            <input type="text" id="titleInput" placeholder="输入主标题..." maxlength="80" />
+          </label>
+          <label class="field-ctrl">
+            <span>图表副标题</span>
+            <input type="text" id="subtitleInput" placeholder="输入副标题 / 数据说明..." maxlength="120" />
+          </label>
+          <div class="toggle-row">
+            <label class="switch-label">
+              <input type="checkbox" id="toggleLabels" />
+              <span>显示数据标签</span>
+            </label>
+            <label class="switch-label">
+              <input type="checkbox" id="toggleSmooth" checked />
+              <span>折线平滑流光</span>
+            </label>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <!-- File Drag Overlay -->
+    <div class="drop-overlay" id="fileDropOverlay" hidden>
+      <div class="drop-overlay-card">
+        <div class="drop-title">松开即可导入 CSV / TSV 数据集</div>
+        <div class="drop-sub">支持 UTF-8 / UTF-8-BOM / GBK 常见编码与带引号字段</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paste Data Modal -->
+  <div class="modal-backdrop" id="pasteModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pasteModalTitle">
+      <div class="modal-head">
+        <h3 id="pasteModalTitle">粘贴 Excel / 表格数据导入</h3>
+        <button type="button" class="icon-close" data-close="pasteModal" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-tip">直接从 Excel / WPS / 飞书表格复制区域后按 <strong>Ctrl+V</strong> 粘贴到下方文本框（自动识别 Tab / 逗号 / 分号分隔，首行视为表头）。</p>
+        <input type="text" id="pasteDatasetName" class="modal-input" placeholder="数据集名称（可选，默认：粘贴导入数据集）" maxlength="50" />
+        <textarea id="pasteTextarea" rows="10" placeholder="月份	品牌	渠道	GMV(万)&#10;2026-01	兰蔻	天猫旗舰	520.5&#10;2026-01	YSL	抖音自播	368.0"></textarea>
+        <div class="modal-status" id="pasteStatus"></div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn ghost" data-close="pasteModal">取消</button>
+        <button type="button" class="btn primary" id="btnConfirmPaste">解析并载入画布</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dimension Filter Modal -->
+  <div class="modal-backdrop" id="filterModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="filterModalTitle">
+      <div class="modal-head">
+        <h3 id="filterModalTitle">多维筛选器</h3>
+        <button type="button" class="icon-close" data-close="filterModal" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body filter-modal-body" id="filterModalBody"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn ghost" id="btnResetFilters">清空全部筛选</button>
+        <button type="button" class="btn primary" id="btnApplyFilters">应用筛选</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="./vendor/echarts.min.js"></script>
+  <script src="./datasets.js"></script>
+  <script src="./pivot.js"></script>
+  <script src="./chart-builder.js"></script>
+  <script src="./exporter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

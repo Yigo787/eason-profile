@@ -3700,6 +3700,34 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         }
       }
 
+      // 归一化路径以兼容 EdgeOne Clean URLs（去除末尾 /index.html 与多余尾斜杠）
+      function normC2Path(p) {
+        const stripped = String(p || "")
+          .replace(/\/index\.html$/i, "")
+          .replace(/\/+$/, "");
+        return stripped || "/";
+      }
+
+      // 仅在存在 EdgeOne 临时预览域名鉴权参数时向同源相对路径透传 eo_token / eo_time
+      const EO_AUTH_KEYS = ["eo_token", "eo_time"];
+      function withEdgeOneAuth(rawUrl) {
+        if (!rawUrl || !location.search) return rawUrl;
+        const pageParams = new URLSearchParams(location.search);
+        const authPairs = EO_AUTH_KEYS
+          .filter((k) => pageParams.has(k) && pageParams.get(k) !== "")
+          .map((k) => [k, pageParams.get(k)]);
+        if (!authPairs.length) return rawUrl;
+        try {
+          if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(rawUrl)) return rawUrl;
+          const u = new URL(rawUrl, location.href);
+          if (u.origin !== location.origin) return rawUrl;
+          for (const [k, v] of authPairs) u.searchParams.set(k, v);
+          return u.pathname + u.search + u.hash;
+        } catch {
+          return rawUrl;
+        }
+      }
+
       function openC2Project(key, triggerEl) {
         const proj = c2Projects[key];
         if (!proj) return;
@@ -3714,12 +3742,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           c2mDetail.hidden = true;
           c2mDetail.classList.remove("is-open");
           activeC2Modal = "drawer";
-          activeC2ExpectedUrl = new URL(proj.url, location.href).href;
+          const targetUrl = withEdgeOneAuth(proj.url);
+          activeC2ExpectedUrl = new URL(targetUrl, location.href).href;
           $("#c2mDrawerIdx").textContent = proj.idx;
           $("#c2mDrawerTitle").textContent = proj.title;
           $("#c2mDrawerTag").textContent = proj.tag;
           $("#c2mDrawerSub").textContent = proj.sub;
-          c2mOpenNewBtn.href = proj.url;
+          c2mOpenNewBtn.href = targetUrl;
           c2mIframe.title = `${proj.title} 交互预览`;
           c2mIframe.classList.remove("is-ready");
           c2mLoader.classList.remove("is-hidden");
@@ -3729,7 +3758,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               c2mDrawer.classList.add("is-open");
             }
           });
-          c2mIframe.src = proj.url;
+          c2mIframe.src = targetUrl;
           $("#c2mDrawerClose").focus({ preventScroll: true });
         } else {
           c2mDrawer.hidden = true;
@@ -3815,7 +3844,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           if (activeC2ExpectedUrl) {
             const exp = new URL(activeC2ExpectedUrl);
             const cur = new URL(loadedHref);
-            if (exp.origin !== cur.origin || exp.pathname !== cur.pathname) return;
+            if (exp.origin !== cur.origin || normC2Path(cur.pathname) !== normC2Path(exp.pathname)) return;
           }
         } catch {
           return;
@@ -3830,11 +3859,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         if (!activeC2Project || activeC2Modal !== "drawer") return;
         const proj = c2Projects[activeC2Project];
         if (!proj) return;
+        const targetUrl = withEdgeOneAuth(proj.url);
         c2mLoadSeq++;
-        activeC2ExpectedUrl = new URL(proj.url, location.href).href;
+        activeC2ExpectedUrl = new URL(targetUrl, location.href).href;
+        c2mOpenNewBtn.href = targetUrl;
         c2mIframe.classList.remove("is-ready");
         c2mLoader.classList.remove("is-hidden");
-        c2mIframe.src = proj.url;
+        c2mIframe.src = targetUrl;
       });
 
       // 当事件落在已聚焦的卡片按钮内时阻止触发多余的 .c2p-slot 双击

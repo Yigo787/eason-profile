@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>案例 01 · 电商经营分析监控体系 · 郭毅</title>
+  <meta name="description" content="郭毅作品集案例 01：从 0 到 1 搭建周/月/大促三层经营监控体系，含可交互 Dashboard 演示（合成数据）。">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/tokens.css">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="郭毅作品集交互案例首页">
+        <span class="brand-mark" aria-hidden="true">GY</span>
+        <span class="brand-text"><b>郭毅</b><span>GUO YI · CASE LAB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="案例导航">
+        <a href="./index.html">全部案例</a>
+        <a href="./case-1-dashboard.html" aria-current="page">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="./index.html">交互案例</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">案例 01</span>
+      </nav>
+
+      <header class="case-hero">
+        <p class="kicker">CASE 01 · 体系搭建</p>
+        <h1>从 0 到 1 搭一套「周 / 月 / 大促」三层经营监控体系</h1>
+        <p class="lead">把天猫、京东、抖音分散的经营数据，收进一套统一口径的三层监控。</p>
+        <div class="tags">
+          <span class="tag accent">#体系搭建</span>
+          <span class="tag">#经营分析</span>
+          <span class="tag">#数据口径</span>
+          <span class="tag">交互：经营监控 Dashboard</span>
+        </div>
+        <dl class="case-meta">
+          <div><dt>我的角色</dt><dd>主导（待用户确认）</dd></div>
+          <div><dt>时间</dt><dd>待用户确认</dd></div>
+          <div><dt>结果（合成演示）</dt><dd><span id="heroResult">由固定种子合成数据集计算</span> <span class="badge-warn">演示合成数据</span></dd></div>
+        </dl>
+        <p class="disclaimer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>演示合成数据，已脱敏，不代表任何真实品牌经营数据。本页所有结果数字均由固定种子的合成数据集计算得出，仅用于演示方法，不是真实业绩。</span>
+        </p>
+      </header>
+
+      <section class="section" aria-labelledby="star-title">
+        <div class="section-head">
+          <p class="kicker">STAR</p>
+          <h2 id="star-title">复盘：背景 → 任务 → 动作 → 结果</h2>
+        </div>
+        <div class="star-grid">
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">S</span>背景</h3>
+            <p>多平台（天猫 / 京东 / 抖音）经营数据分散，口径不一，取数靠人肉；周会、月会与大促复盘各说各的数据。</p>
+            <p class="small muted">涉及品牌 / 业务线与团队规模：<span class="badge-warn">待用户确认</span></p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">T</span>任务</h3>
+            <p>搭一套覆盖<strong>订单 / 客户 / 产品 / 促销</strong>的经营监控体系，支撑周会、月会和大促复盘，让业务按同一套口径看数。</p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">A</span>我的动作</h3>
+            <ol>
+              <li>定义核心维度与指标，统一订单 / 客户 / 产品 / 促销四类主题的口径；</li>
+              <li>搭周 / 月 / 大促三层监控 + 预算达成 + 指标异动 + 渠道 / 区域差异拆解；</li>
+              <li>把重复取数做成固定模板 / 看板，推动业务按同一套数据开会。</li>
+            </ol>
+            <p class="small muted">工具与自动化程度（SQL / Power BI / 其他）：<span class="badge-warn">待用户确认</span></p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">R</span>结果（合成演示）</h3>
+            <ul>
+              <li>按月度节奏输出 <strong id="resultReports">—</strong> 份经营复盘报告 <span class="badge-warn">演示合成数据</span></li>
+              <li>关键结论业务采纳率 <strong id="resultAdoption">—</strong>（<span id="resultAdopted">—</span>/<span id="resultTotal">—</span> 期，合成口径） <span class="badge-warn">演示合成数据</span></li>
+            </ul>
+            <p class="small muted">以上数字由固定种子合成数据集计算得出（<code>cases/data/case1-dashboard.json</code> → <code>results</code>），仅用于演示方法，不代表任何真实业绩。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="section" aria-labelledby="demo-title">
+        <div class="section-head">
+          <p class="kicker">Interactive Dashboard</p>
+          <h2 id="demo-title">经营监控 Dashboard</h2>
+          <p>演示合成数据，已脱敏。切换时间粒度、渠道 / 品类 / 区域筛选，KPI、趋势、预算达成与维度分布会同步重算；点击渠道可下钻到该渠道的品类与区域分布。</p>
+        </div>
+
+        <div id="app" aria-busy="true">
+          <div data-state="loading" class="state"><span class="spinner" aria-hidden="true"></span>正在加载演示数据…</div>
+          <div data-state="error" class="state error" hidden>
+            <p>演示数据加载失败。请通过本地 HTTP 服务打开本页（例如 <code>http://…:8090/cases/</code>），不要直接用 file:// 打开。</p>
+            <button type="button" class="btn" data-action="retry">重试</button>
+          </div>
+
+          <div data-state="content" hidden>
+            <div class="controls">
+              <div class="control-row">
+                <span class="control-label" id="gran-label">时间粒度</span>
+                <div class="segmented" role="group" aria-labelledby="gran-label">
+                  <button type="button" data-gran="month" aria-pressed="true">月</button>
+                  <button type="button" data-gran="week" aria-pressed="false">周</button>
+                </div>
+                <span class="control-label">当前周期</span>
+                <strong id="periodLabel" class="mono">—</strong>
+                <span class="badge-warn">演示合成数据</span>
+              </div>
+              <div class="control-row">
+                <span class="control-label" id="channel-label">渠道（点击下钻）</span>
+                <div class="chip-row" role="group" aria-labelledby="channel-label" id="channelChips"></div>
+                <div class="select-wrap">
+                  <label for="categorySelect" class="control-label">品类</label>
+                  <select id="categorySelect"></select>
+                </div>
+                <div class="select-wrap">
+                  <label for="regionSelect" class="control-label">区域</label>
+                  <select id="regionSelect"></select>
+                </div>
+                <button type="button" class="btn btn-small" id="resetFilters">重置筛选</button>
+              </div>
+            </div>
+
+            <p id="liveRegion" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+
+            <div class="kpi-grid" id="kpiGrid"></div>
+            <details class="kpi-defs">
+              <summary>指标口径说明（演示）</summary>
+              <ul>
+                <li>GMV = 各维度单元格 GMV 求和；订单数、访客数同理。</li>
+                <li>客单价 = GMV ÷ 订单数；转化率 = 订单数 ÷ 访客数。</li>
+                <li>环比 = 与上一个周期相比；同比 = 与去年同一周期相比。</li>
+                <li>预算达成 = 实际值 ÷ 预算值；客单价 / 转化率的预算由预算 GMV、预算订单、预算访客推导。</li>
+              </ul>
+            </details>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>GMV 趋势（近 12 期）</h3>
+                <div class="control-row">
+                  <span class="control-label" id="compare-label">对比</span>
+                  <div class="segmented" role="group" aria-labelledby="compare-label">
+                    <button type="button" data-compare="yoy" aria-pressed="true">去年同期</button>
+                    <button type="button" data-compare="budget" aria-pressed="false">预算</button>
+                  </div>
+                </div>
+              </div>
+              <div class="legend" id="trendLegend"></div>
+              <figure style="margin:0">
+                <div class="chart-scroll" id="trendScroll" tabindex="0" role="group" aria-label="GMV 趋势图，窄屏可左右滑动">
+                  <svg id="trendSvg" class="chart-svg" role="img" aria-labelledby="trendTitle trendDesc"></svg>
+                </div>
+                <figcaption id="trendCaption" class="chart-caption"></figcaption>
+              </figure>
+              <div class="detail-card" id="pointDetail">
+                <div class="panel-head" style="margin-bottom:8px">
+                  <h4>数据点明细</h4>
+                  <div class="select-wrap">
+                    <label for="pointSelect" class="control-label">查看周期</label>
+                    <select id="pointSelect"></select>
+                  </div>
+                </div>
+                <dl class="detail-grid" id="pointGrid"></dl>
+                <p class="detail-note" id="pointNote"></p>
+              </div>
+              <details class="table-details">
+                <summary>查看数据表</summary>
+                <div class="table-scroll">
+                  <table>
+                    <caption>近 12 期 GMV 数据表（演示合成数据）</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">周期</th>
+                        <th scope="col" class="num">实际 GMV</th>
+                        <th scope="col" class="num">预算 GMV</th>
+                        <th scope="col" class="num">去年同期</th>
+                        <th scope="col" class="num">环比</th>
+                        <th scope="col" class="num">同比</th>
+                        <th scope="col" class="num">预算达成</th>
+                      </tr>
+                    </thead>
+                    <tbody id="trendTbody"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>预算达成</h3>
+                <span class="hint">与当前时间粒度、渠道 / 品类 / 区域筛选联动</span>
+              </div>
+              <div class="budget-row">
+                <div>
+                  <div class="muted small">GMV 实际 / 预算</div>
+                  <div class="big" id="budgetBig">—</div>
+                </div>
+                <div id="budgetStatus" class="small"></div>
+              </div>
+              <div class="budget-track" id="budgetTrack" role="progressbar" aria-label="GMV 预算达成率" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="budget-fill" id="budgetFill" style="width:0%"></div>
+              </div>
+              <div class="budget-foot">
+                <span>实际 <span class="num" id="budgetActual">—</span></span>
+                <span>预算 <span class="num" id="budgetPlan">—</span></span>
+                <span>达成率 <span class="num" id="budgetPct">—</span></span>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>维度下钻</h3>
+                <span class="hint">点击渠道 → 查看该渠道的品类 / 区域分布；再点品类或区域可继续筛选</span>
+              </div>
+              <div class="dist-grid">
+                <div class="dist-col">
+                  <h4>渠道 <span>GMV · 当前周期</span></h4>
+                  <div class="bar-list" id="channelBars"></div>
+                </div>
+                <div class="dist-col">
+                  <h4>品类 <span>GMV · 当前周期</span></h4>
+                  <div class="bar-list" id="categoryBars"></div>
+                </div>
+                <div class="dist-col">
+                  <h4>区域 <span>GMV · 当前周期</span></h4>
+                  <div class="bar-list" id="regionBars"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <details class="data-note">
+          <summary>数据说明与复现方式</summary>
+          <div class="note-body">
+            <p>本页全部数字由固定随机种子生成的合成数据计算而来，已脱敏，不代表任何真实品牌、平台或企业的经营数据。数据文件：<code>cases/data/case1-dashboard.json</code>；生成脚本：<code>scripts/build_data.py</code>（Python 标准库，固定种子，可重跑复现）。</p>
+            <p class="small muted" style="margin-top:6px">口径：48 个「渠道 × 品类 × 区域」单元格 × 2024–2025 日粒度聚合为周 / 月；预算由平滑计划值加扰动生成。结果区数字取自数据文件的 <code>results</code> 字段（合成演示）。</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <div class="section-head">
+          <p class="kicker">Method</p>
+          <h2 id="method-title">可复用的方法</h2>
+        </div>
+        <div class="panel">
+          <ul class="note-list" style="display:grid;gap:8px;color:var(--text-2);font-size:15px">
+            <li><strong style="color:var(--text)">先统一口径，再做监控</strong>：指标定义先于看板，否则只是把混乱搬到线上。</li>
+            <li><strong style="color:var(--text)">三层节奏</strong>：周会看异动、月会看结构、大促看预算与达成。</li>
+            <li><strong style="color:var(--text)">下钻路径固定</strong>：总量 → 渠道 → 品类 / 区域，先定位结构再解释细节。</li>
+            <li><strong style="color:var(--text)">把取数变成产品</strong>：重复取数模板化 / 看板化，业务才能按同一套数据开会。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="case-next" aria-label="案例切换">
+        <a href="./index.html"><span class="label">返回</span><span class="title">全部交互案例</span></a>
+        <a class="next" href="./case-3-rfm.html"><span class="label">下一个案例</span><span class="title">03 · RFM 用户分层（可调参 demo）→</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">郭毅 · 数据分析经理作品集。本页为交互案例演示，全部数据为合成数据，已脱敏。</div>
+      <div class="footer-links">
+        <a href="./index.html">交互案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </div>
+      <div class="footer-copy">© 2026 郭毅 · 演示合成数据，已脱敏</div>
+    </div>
+  </footer>
+
+  <script src="./assets/common.js"></script>
+  <script src="./assets/case1.js"></script>
+</body>
+</html>

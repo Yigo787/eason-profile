@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>食见 · 简易食谱工具</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div>
+      <div class="logo">🍳 食见 · 食谱工具</div>
+      <div class="sub">本地菜谱库 · 356 道家常菜 · 悬停看营养 · 无 AI 离线可用</div>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn pink" id="randomBtn" title="随便来一道">🎲 今天吃啥</button>
+    <a class="btn ghost" href="tips.html">🧾 烹饪技巧</a>
+  </header>
+
+  <!-- 冰箱搜索 -->
+  <div class="fridge-wrap">
+    <div class="fridge" id="fridge" data-open="false">
+      <div class="fridge-body">
+        <div class="fridge-freezer">
+          <span class="fz-label">❄ 冷冻室</span>
+          <span class="fz-temp">-18°C</span>
+        </div>
+        <div class="fridge-main">
+          <div class="fridge-inner">
+            <div class="fridge-inner-title">🧊 冰箱里还剩这些食材？</div>
+            <input class="input" id="ings" type="text" placeholder="例如：土豆 青椒 猪肉 鸡蛋（逗号/空格分隔）">
+            <div class="fridge-actions">
+              <label class="toggle"><input type="checkbox" id="strict"> 只看我现有食材就能做的</label>
+              <button class="btn pink" id="fridgeConfirm">确认开火 🔥</button>
+            </div>
+            <div class="fridge-hint2">确认后冰箱门合上，下面就是能做的菜</div>
+          </div>
+          <div class="fridge-door" id="fridgeDoor">
+            <span class="fridge-brand">FRIDGE</span>
+            <span class="fridge-handle"></span>
+            <div class="fridge-label">
+              <div class="fridge-title">🧊 我的冰箱</div>
+              <div class="fridge-sub">点我打开，看看能做什么</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input class="input small" id="search" type="search" placeholder="🔍 按菜名搜（可选）">
+  </div>
+
+  <div class="chips" id="chips">
+    <span class="chip active" data-cat="">全部</span>
+    
+    <span class="chip" data-cat="vegetable_dish">🥬 素菜</span>
+    <span class="chip" data-cat="meat_dish">🥩 荤菜</span>
+    <span class="chip" data-cat="aquatic">🦀 水产</span>
+    <span class="chip" data-cat="breakfast">🍳 早餐</span>
+    <span class="chip" data-cat="staple">🍜 主食</span>
+    <span class="chip" data-cat="semi-finished">🥟 半成品</span>
+    <span class="chip" data-cat="soup">🍲 汤与粥</span>
+    <span class="chip" data-cat="drink">🍹 饮品</span>
+    <span class="chip" data-cat="condiment">🧂 酱料</span>
+    <span class="chip" data-cat="dessert">🧁 甜品</span>
+  </div>
+
+  <div class="hint" id="hint">提示：鼠标移到菜谱卡上可弹出营养（热量 / 克数 / 蛋白质 / 碳水 / 脂肪，环形图展示占比）；冰箱里填食材确认后按“匹配数”排序，绿=有、红=缺。</div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">没有匹配的菜谱，换个关键词或食材试试～</div>
+
+</div>
+
+<!-- 悬停营养弹窗 -->
+<div class="nut-tip" id="nutTip"></div>
+
+<!-- 详情弹层 -->
+<div class="overlay" id="overlay">
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+  window.__STATIC__ = true;
+  window.CATEGORIES = [{"id": "vegetable_dish", "name": "素菜", "icon": "🥬", "count": 60}, {"id": "meat_dish", "name": "荤菜", "icon": "🥩", "count": 103}, {"id": "aquatic", "name": "水产", "icon": "🦀", "count": 27}, {"id": "breakfast", "name": "早餐", "icon": "🍳", "count": 25}, {"id": "staple", "name": "主食", "icon": "🍜", "count": 58}, {"id": "semi-finished", "name": "半成品", "icon": "🥟", "count": 10}, {"id": "soup", "name": "汤与粥", "icon": "🍲", "count": 23}, {"id": "drink", "name": "饮品", "icon": "🍹", "count": 23}, {"id": "condiment", "name": "酱料", "icon": "🧂", "count": 9}, {"id": "dessert", "name": "甜品", "icon": "🧁", "count": 19}];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

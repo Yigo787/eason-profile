@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>交互案例 · 郭毅</title>
+  <meta name="description" content="郭毅作品集首批交互案例：经营分析监控 Dashboard、RFM 用户分层可调参 demo、GMV 异动 RCA 归因复盘（演示合成数据）。">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/tokens.css">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="郭毅作品集交互案例首页">
+        <span class="brand-mark" aria-hidden="true">GY</span>
+        <span class="brand-text"><b>郭毅</b><span>GUO YI · CASE LAB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="案例导航">
+        <a href="./index.html" aria-current="page">全部案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <header class="index-hero">
+        <p class="kicker">CASE LAB · 首批交互案例</p>
+        <h1>把分析方法做成可操作的作品</h1>
+        <p class="lead">先交付 3 个可交互案例：经营分析监控 Dashboard、RFM 用户分层可调参 demo、GMV 异动 RCA 归因复盘。每个案例都按「背景 → 任务 → 动作 → 结果」复盘，交互数据全部为演示合成数据，已脱敏。</p>
+        <p class="disclaimer" style="margin-top:24px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>所有案例的交互数据与结果数字均由固定种子生成的合成数据集计算得出，已脱敏，标注为演示合成数据，不代表任何真实品牌或企业内部数字。</span>
+        </p>
+      </header>
+
+      <section class="section" aria-labelledby="cases-title" style="padding-top:48px">
+        <div class="section-head">
+          <p class="kicker">Interactive Cases</p>
+          <h2 id="cases-title">3 个交互案例</h2>
+        </div>
+        <div class="case-index-grid">
+          <a class="case-card" href="./case-1-dashboard.html">
+            <span class="num">CASE 01</span>
+            <h2>电商经营分析监控体系</h2>
+            <p>KPI 卡 + 周/月趋势 + 渠道 × 品类 × 区域下钻 + 预算达成；点击渠道可下钻到该渠道的品类 / 区域分布。</p>
+            <div class="meta">
+              <span class="tag accent">交互：Dashboard</span>
+              <span class="tag">合成数据</span>
+            </div>
+            <span class="go">打开案例 →</span>
+          </a>
+          <a class="case-card" href="./case-3-rfm.html">
+            <span class="num">CASE 03</span>
+            <h2>RFM 用户分层（可调参 demo）</h2>
+            <p>拖动 R / F / M 三个阈值，实时重算 480 位合成客户的分层结果，查看高价值与流失风险客群、散点分布与样本明细。</p>
+            <div class="meta">
+              <span class="tag accent">交互：阈值调参</span>
+              <span class="tag">合成数据</span>
+            </div>
+            <span class="go">打开案例 →</span>
+          </a>
+          <a class="case-card" href="./case-4-rca.html">
+            <span class="num">CASE 04</span>
+            <h2>GMV 异动 RCA 归因复盘</h2>
+            <p>复盘时间线 + 可展开归因树 + 当日小时级 GMV 对比；从渠道拆解到数据链路根因，展示当日定位与协同修复的证据链。</p>
+            <div class="meta">
+              <span class="tag accent">交互：归因树 + 时间线</span>
+              <span class="tag">合成数据</span>
+            </div>
+            <span class="go">打开案例 →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="note-title">
+        <div class="section-head">
+          <p class="kicker">Scope</p>
+          <h2 id="note-title">本批范围说明</h2>
+        </div>
+        <div class="panel">
+          <p class="muted" style="font-size:15px">按用户决定，先交付交互案例；个人站首页、作品集索引、方法论、关于我、AI 助手真实性标注与上线托管等事项在交互案例之后迭代。本页与 3 个案例页内不放置尚未完成的入口，避免死链。</p>
+          <p class="small muted" style="margin-top:8px">技术实现：纯静态 HTML / CSS / 原生 JS，无外部字体、无 CDN、无第三方图片；数据来自 <code>cases/data/*.json</code>，由 <code>scripts/build_data.py</code> 以固定种子生成。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">郭毅 · 数据分析经理作品集。首批交互案例，全部数据为合成数据，已脱敏。</div>
+      <div class="footer-links">
+        <a href="./index.html">交互案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </div>
+      <div class="footer-copy">© 2026 郭毅 · 演示合成数据，已脱敏</div>
+    </div>
+  </footer>
+</body>
+</html>

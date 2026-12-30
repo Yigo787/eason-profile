@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>案例 04 · GMV 异动 RCA 归因复盘 · 郭毅</title>
+  <meta name="description" content="郭毅作品集案例 04：双 11 付尾款 GMV 异动 RCA 归因复盘，含可展开归因树、复盘时间线与当日 GMV 合成演示数据。">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/tokens.css">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="郭毅作品集交互案例首页">
+        <span class="brand-mark" aria-hidden="true">GY</span>
+        <span class="brand-text"><b>郭毅</b><span>GUO YI · CASE LAB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="案例导航">
+        <a href="./index.html">全部案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html" aria-current="page">04 RCA 复盘</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="./index.html">交互案例</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">案例 04</span>
+      </nav>
+
+      <header class="case-hero">
+        <p class="kicker">CASE 04 · 归因与协同</p>
+        <h1>双 11 付尾款 GMV 异动：一次当日定位的归因复盘</h1>
+        <p class="lead">GMV 异动的那天，我从维度拆解一路查到数据链路，并协同数据团队当日修复。</p>
+        <div class="tags">
+          <span class="tag accent">#RCA</span>
+          <span class="tag">#归因分析</span>
+          <span class="tag">#跨部门协同</span>
+          <span class="tag">交互：归因树 + 时间线</span>
+        </div>
+        <dl class="case-meta">
+          <div><dt>我的角色</dt><dd>主导归因分析，协同数据团队修复（待用户确认）</dd></div>
+          <div><dt>时间</dt><dd>双 11 付尾款阶段（具体日期待用户确认）</dd></div>
+          <div><dt>结果</dt><dd>当日定位并修复，GMV 回升至正常水平（定性；恢复用时待确认）</dd></div>
+        </dl>
+        <p class="disclaimer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>演示合成数据，已脱敏。本页不包含任何真实企业内部数字、口径或客户信息；平台名称与事件场景仅作演示说明，同比跌幅为固定种子合成数据计算出的演示值，不是真实业绩。</span>
+        </p>
+      </header>
+
+      <section class="section" aria-labelledby="star-title">
+        <div class="section-head">
+          <p class="kicker">STAR</p>
+          <h2 id="star-title">复盘：背景 → 任务 → 动作 → 结果</h2>
+        </div>
+        <div class="star-grid">
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">S</span>背景</h3>
+            <p>双 11 付尾款阶段，经营监控显示 GMV 同比 <strong id="rcaHeadline">—</strong> <span class="badge-warn">演示合成数据</span>。大促节点出现这种跌幅，必须尽快判断是真实业务下滑，还是数据本身出了问题。</p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">T</span>任务</h3>
+            <p>当日定位异动原因，协同相关团队修复，并复盘防止再次发生。</p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">A</span>我的动作</h3>
+            <ol>
+              <li>按<strong>渠道 × 品类 × 区域</strong>逐层拆解，缩小异动范围；</li>
+              <li>结合价格、活动、流量与转化，排除真实业务下滑；</li>
+              <li>检查订单数据链路，定位<strong>天猫订单数据阻塞、未进入集团数仓</strong>；</li>
+              <li>协同数据团队修复同步链路，并回补缺失订单数据。</li>
+            </ol>
+            <p class="small muted">角色边界与协同细节（谁主导、如何排除业务因素）：<span class="badge-warn">待用户确认</span></p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">R</span>结果（合成演示）</h3>
+            <ul>
+              <li>数据链路修复，GMV 回升至正常水平（定性表述）；</li>
+              <li>合成演示：发现时点累计同比 <strong id="rcaResultYoy">—</strong>，数据完整度 <strong id="rcaResultCompleteness">—</strong>；15:00 回补后当日结束累计同比 <strong id="rcaFinalYoy">—</strong> <span class="badge-warn">演示合成数据</span></li>
+            </ul>
+            <p class="small muted">以上数字由固定种子合成数据集计算（<code>cases/data/case4-rca.json</code> → <code>results</code>），仅用于演示方法，不代表任何真实业绩。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="section" aria-labelledby="demo-title">
+        <div class="section-head">
+          <p class="kicker">Interactive RCA</p>
+          <h2 id="demo-title">归因树 + 复盘时间线</h2>
+          <p>演示合成数据，已脱敏。点击时间线步骤查看当时判断；点击归因树节点展开 / 收起，或用「高亮根因路径」查看从异动到根因的证据链。下方为当日小时级合成数据。</p>
+        </div>
+
+        <div id="app" aria-busy="true">
+          <div data-state="loading" class="state"><span class="spinner" aria-hidden="true"></span>正在加载演示数据…</div>
+          <div data-state="error" class="state error" hidden>
+            <p>演示数据加载失败。请通过本地 HTTP 服务打开本页（例如 <code>http://…:8090/cases/</code>），不要直接用 file:// 打开。</p>
+            <button type="button" class="btn" data-action="retry">重试</button>
+          </div>
+
+          <div data-state="content" hidden>
+            <div class="conclusion">
+              <p class="kicker">结论</p>
+              <p><strong>根因：</strong>天猫订单数据阻塞，未进入集团数仓。</p>
+              <p><strong>动作：</strong>协同数据团队修复同步链路并回补缺失订单；<strong>结果：</strong>GMV 回升至正常水平（演示合成数据）。</p>
+              <p id="recoveryNote" class="small muted" style="margin-top:6px"></p>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>复盘时间线</h3>
+                <span class="hint">2025-11-01（合成演示日期）· 点击步骤查看详情</span>
+              </div>
+              <div class="timeline" id="timeline" role="group" aria-label="复盘时间线"></div>
+              <div class="tl-detail" id="tlDetail" aria-live="polite" aria-atomic="true">
+                <h4>—</h4>
+                <p>—</p>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>归因树</h3>
+                <span class="hint">点击节点展开 / 收起；根因路径以琥珀色标出</span>
+              </div>
+              <div class="tree-toolbar">
+                <button type="button" class="btn btn-small" id="highlightPath">取消路径高亮</button>
+                <button type="button" class="btn btn-small" id="expandAll">全部展开</button>
+                <button type="button" class="btn btn-small" id="collapseAll">全部收起</button>
+              </div>
+              <div class="tree-legend">
+                <span><span class="path-dot" aria-hidden="true"></span>根因路径</span>
+                <span>带箭头的节点可展开 / 收起</span>
+              </div>
+              <div class="tree" id="tree" role="group" aria-label="GMV 异动归因树"></div>
+              <p id="treeDetail" class="small muted" aria-live="polite" style="margin-top:8px"></p>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>当日 GMV：预期 vs 实际（合成）</h3>
+                <span class="hint">00:00–23:00 · 15:00 回补后累计恢复</span>
+              </div>
+              <div class="legend">
+                <span class="legend-item"><span class="legend-line" aria-hidden="true"></span>实际 GMV</span>
+                <span class="legend-item"><span class="legend-line dashed" aria-hidden="true"></span>预期 / 基线 GMV</span>
+              </div>
+              <figure style="margin:0">
+                <div class="chart-scroll" tabindex="0" role="group" aria-label="当日 GMV 小时趋势图，窄屏可左右滑动">
+                  <svg id="hourlySvg" class="chart-svg" role="img" aria-labelledby="hourlyTitle hourlyDesc"></svg>
+                </div>
+                <figcaption class="chart-caption" id="hourlyCaption"></figcaption>
+              </figure>
+              <div class="detail-card">
+                <div class="panel-head" style="margin-bottom:8px">
+                  <h4>时点明细</h4>
+                  <div class="select-wrap">
+                    <label for="hourSelect" class="control-label">查看时点</label>
+                    <select id="hourSelect"></select>
+                  </div>
+                </div>
+                <dl class="detail-grid" id="hourGrid"></dl>
+                <p class="detail-note" id="hourNote"></p>
+              </div>
+              <details class="table-details">
+                <summary>查看数据表</summary>
+                <div class="table-scroll">
+                  <table>
+                    <caption>当日小时级 GMV 数据表（演示合成数据）</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">时点</th>
+                        <th scope="col" class="num">预期 GMV</th>
+                        <th scope="col" class="num">实际 GMV</th>
+                        <th scope="col" class="num">数据完整度</th>
+                        <th scope="col" class="num">累计同比</th>
+                      </tr>
+                    </thead>
+                    <tbody id="hourlyTbody"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <details class="data-note">
+          <summary>数据说明与复现方式</summary>
+          <div class="note-body">
+            <p>本页时间线、归因树与小时级 GMV 均为固定随机种子生成的合成演示数据，已脱敏，不代表任何真实企业、平台或客户的内部数据、口径与结论。数据文件：<code>cases/data/case4-rca.json</code>；生成脚本：<code>scripts/build_data.py</code>（Python 标准库，固定种子，可重跑复现）。</p>
+            <p class="small muted" style="margin-top:6px">合成口径：00:00–14:00 实际值低于预期，15:00 回补缺失订单后累计回到基线附近；具体数值以本页合成数据为准。发现与修复时间为合成演示。</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <div class="section-head">
+          <p class="kicker">Method</p>
+          <h2 id="method-title">可复用的方法</h2>
+        </div>
+        <div class="panel">
+          <ul style="display:grid;gap:8px;color:var(--text-2);font-size:15px">
+            <li><strong style="color:var(--text)">先排除业务，再查数据链路</strong>：业务侧没有同步恶化时，优先验证数据完整度与入仓链路。</li>
+            <li><strong style="color:var(--text)">用维度拆解缩小范围</strong>：渠道 × 品类 × 区域，先定位「异常集中在哪」。</li>
+            <li><strong style="color:var(--text)">当日闭环</strong>：定位、协同修复、回补验证；复盘时把链路监控与告警补上，防止再发生。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="case-next" aria-label="案例切换">
+        <a href="./case-3-rfm.html"><span class="label">上一个案例</span><span class="title">← 03 · RFM 用户分层（可调参 demo）</span></a>
+        <a class="next" href="./index.html"><span class="label">返回</span><span class="title">全部交互案例 →</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">郭毅 · 数据分析经理作品集。本页为交互案例演示，全部数据为合成数据，已脱敏。</div>
+      <div class="footer-links">
+        <a href="./index.html">交互案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </div>
+      <div class="footer-copy">© 2026 郭毅 · 演示合成数据，已脱敏</div>
+    </div>
+  </footer>
+
+  <script src="./assets/common.js"></script>
+  <script src="./assets/case4.js"></script>
+</body>
+</html>

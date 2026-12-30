@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>案例 03 · RFM 用户分层（可调参 demo）· 郭毅</title>
+  <meta name="description" content="郭毅作品集案例 03：RFM 用户分层可调参 demo，拖动 R/F/M 阈值实时查看分层结果、高价值与流失风险客群（合成数据）。">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/tokens.css">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="郭毅作品集交互案例首页">
+        <span class="brand-mark" aria-hidden="true">GY</span>
+        <span class="brand-text"><b>郭毅</b><span>GUO YI · CASE LAB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="案例导航">
+        <a href="./index.html">全部案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html" aria-current="page">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="./index.html">交互案例</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">案例 03</span>
+      </nav>
+
+      <header class="case-hero">
+        <p class="kicker">CASE 03 · 用户策略</p>
+        <h1>RFM 用户分层：从「拍脑袋」到「可调参」的精细化运营</h1>
+        <p class="lead">用 R / F / M 三个维度给用户分层，识别高价值与流失风险客群，让运营资源跟着分层走。</p>
+        <div class="tags">
+          <span class="tag accent">#用户分层</span>
+          <span class="tag">#RFM</span>
+          <span class="tag">#精细化运营</span>
+          <span class="tag">交互：阈值可调参</span>
+        </div>
+        <dl class="case-meta">
+          <div><dt>我的角色</dt><dd>主导（待用户确认）</dd></div>
+          <div><dt>时间</dt><dd>待用户确认</dd></div>
+          <div><dt>结果（合成演示）</dt><dd><span id="heroResult">由固定种子合成客户数据集计算</span> <span class="badge-warn">演示合成数据</span></dd></div>
+        </dl>
+        <p class="disclaimer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>演示合成数据，已脱敏，不代表任何真实品牌经营数据。本页所有结果数字均由固定种子的合成客户数据集计算得出，仅用于演示方法，不是真实业绩。</span>
+        </p>
+      </header>
+
+      <section class="section" aria-labelledby="star-title">
+        <div class="section-head">
+          <p class="kicker">STAR</p>
+          <h2 id="star-title">复盘：背景 → 任务 → 动作 → 结果</h2>
+        </div>
+        <div class="star-grid">
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">S</span>背景</h3>
+            <p>用户运营缺少分层，资源投放平均；高价值客群与流失风险客群没有被单独识别，运营动作难以差异化。</p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">T</span>任务</h3>
+            <p>建一套可复用的用户分层方法，输出可执行的运营抓手，让「给谁做什么」有依据。</p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">A</span>我的动作</h3>
+            <ol>
+              <li>定义 R（最近购买间隔）/ F（购买频次）/ M（累计消费金额）指标与阈值；</li>
+              <li>按 R / F / M 高低组合切 8 类客群，圈出高价值与流失风险客群，并匹配差异化运营动作；</li>
+              <li>把阈值做成可调参看板，让业务可以自己试不同口径下的客群规模。</li>
+            </ol>
+            <p class="small muted">是否推动了复购策略落地、具体动作：<span class="badge-warn">待用户确认</span></p>
+          </article>
+          <article class="star-block">
+            <h3><span class="star-key" aria-hidden="true">R</span>结果（合成演示）</h3>
+            <ul>
+              <li>高价值（重要价值）客群复购率 <strong id="resultHighRepeat">—</strong>，其他客群 <strong id="resultOtherRepeat">—</strong>，提升 <strong id="resultUplift">—</strong> <span class="badge-warn">演示合成数据</span></li>
+            </ul>
+            <p class="small muted">以上数字由固定种子合成客户数据集按默认阈值计算（<code>cases/data/case3-rfm.json</code> → <code>results</code>），仅用于演示方法，不代表任何真实业绩。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="section" aria-labelledby="demo-title">
+        <div class="section-head">
+          <p class="kicker">Tunable RFM Demo</p>
+          <h2 id="demo-title">RFM 可调参 Demo</h2>
+          <p>拖动 R / F / M 三个阈值，分层结果实时重算（不刷新页面）。演示数据为 480 位合成客户，已脱敏；高价值与流失风险客群按下方规则自动判定。</p>
+        </div>
+
+        <div id="app" aria-busy="true">
+          <div data-state="loading" class="state"><span class="spinner" aria-hidden="true"></span>正在加载演示数据…</div>
+          <div data-state="error" class="state error" hidden>
+            <p>演示数据加载失败。请通过本地 HTTP 服务打开本页（例如 <code>http://…:8090/cases/</code>），不要直接用 file:// 打开。</p>
+            <button type="button" class="btn" data-action="retry">重试</button>
+          </div>
+
+          <div data-state="content" hidden>
+            <div class="panel">
+              <div class="panel-head">
+                <h3>阈值调节</h3>
+                <span class="hint">原生滑块，支持键盘 ← / → 调节</span>
+              </div>
+              <div class="range-grid">
+                <div class="range-field">
+                  <div class="range-head">
+                    <label for="rRange">R · 最近购买间隔</label>
+                    <output id="rOut" for="rRange">30 天</output>
+                  </div>
+                  <p class="range-hint" id="rHint">R ≤ 阈值视为近期活跃；阈值越小越严格。</p>
+                  <input id="rRange" type="range" min="1" max="120" step="1" value="30" aria-describedby="rHint">
+                  <div class="range-scale"><span>1 天</span><span>120 天</span></div>
+                </div>
+                <div class="range-field">
+                  <div class="range-head">
+                    <label for="fRange">F · 购买频次</label>
+                    <output id="fOut" for="fRange">5 次</output>
+                  </div>
+                  <p class="range-hint" id="fHint">F ≥ 阈值视为高频；阈值越高越严格。</p>
+                  <input id="fRange" type="range" min="1" max="15" step="1" value="5" aria-describedby="fHint">
+                  <div class="range-scale"><span>1 次</span><span>15 次</span></div>
+                </div>
+                <div class="range-field">
+                  <div class="range-head">
+                    <label for="mRange">M · 累计消费金额</label>
+                    <output id="mOut" for="mRange">¥1,500</output>
+                  </div>
+                  <p class="range-hint" id="mHint">M ≥ 阈值视为高消费；阈值越高越严格。</p>
+                  <input id="mRange" type="range" min="100" max="6000" step="50" value="1500" aria-describedby="mHint">
+                  <div class="range-scale"><span>¥100</span><span>¥6,000</span></div>
+                </div>
+              </div>
+              <div class="range-actions">
+                <button type="button" class="btn btn-small" id="resetThresholds">重置阈值</button>
+                <span class="small muted" id="thresholdNote">默认阈值：R ≤ 30 天、F ≥ 5 次、M ≥ ¥1,500（演示值，可按业务目标调整）</span>
+              </div>
+            </div>
+
+            <p id="liveSummary" class="live-summary" aria-live="polite" aria-atomic="true">正在计算分层结果…</p>
+
+            <div class="seg-cards">
+              <article class="seg-card high" aria-labelledby="highLabel">
+                <div class="label" id="highLabel"><span class="legend-dot seg-vip" aria-hidden="true"></span>高价值客群（重要价值）</div>
+                <div class="count" id="highCount">—</div>
+                <div class="share" id="highShare">—</div>
+                <div class="mini" id="highMini">—</div>
+              </article>
+              <article class="seg-card risk" aria-labelledby="riskLabel">
+                <div class="label" id="riskLabel"><span class="legend-dot seg-win" aria-hidden="true"></span>流失风险客群</div>
+                <div class="count" id="riskCount">—</div>
+                <div class="share" id="riskShare">—</div>
+                <div class="mini" id="riskMini">—</div>
+              </article>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>各分层人数与占比</h3>
+                <span class="hint">共 <span id="totalCount" class="mono">480</span> 位合成客户</span>
+              </div>
+              <div class="seg-list" id="segmentList"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>客群分布（散点）</h3>
+                <span class="hint">X = R（最近购买间隔，天） · Y = M（累计消费金额，元） · 颜色 = 分层</span>
+              </div>
+              <div class="scatter-legend" id="scatterLegend"></div>
+              <div class="chart-scroll" tabindex="0" role="group" aria-label="RFM 散点图，窄屏可左右滑动">
+                <svg id="scatterSvg" class="chart-svg scatter" role="img" aria-labelledby="scatterTitle scatterDesc"></svg>
+              </div>
+              <p class="scatter-tip" id="scatterTip">点击散点查看单个合成客户；散点仅展示 R 与 M，F 阈值在分层规则中生效。详细样本见下方数据表。</p>
+              <details class="table-details">
+                <summary>查看样本明细表</summary>
+                <div class="control-row" style="margin:8px 0 10px">
+                  <label for="segmentSelect" class="control-label">筛选分层</label>
+                  <div class="select-wrap"><select id="segmentSelect"></select></div>
+                  <span class="small muted" id="sampleNote"></span>
+                </div>
+                <div class="table-scroll">
+                  <table>
+                    <caption>合成客户样本（显示前 12 位；仅用于演示分层规则）</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">客户（合成编号）</th>
+                        <th scope="col" class="num">R（天）</th>
+                        <th scope="col" class="num">F（次）</th>
+                        <th scope="col" class="num">M（元）</th>
+                        <th scope="col">合成复购</th>
+                        <th scope="col">分层</th>
+                      </tr>
+                    </thead>
+                    <tbody id="sampleTbody"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head"><h3>分层规则</h3><span class="hint">按顺序判定，互斥且穷尽</span></div>
+              <ol id="segmentRules" class="small" style="display:grid;gap:6px;color:var(--text-2);line-height:1.7"></ol>
+              <p class="small muted" style="margin-top:8px">高价值客群 = 重要价值（R 高、F 高、M 高）；流失风险客群 = 近期未购买且历史频次高或消费高（重要保持 + 重要挽留 + 一般保持）。</p>
+              <p class="small muted" style="margin-top:10px">「阈值怎么定」：阈值不是拍脑袋，要和运营目标、资源与触达成本挂钩——高价值保客、流失风险召回、潜力成长提频；不同阈值对应不同的圈选规模，所以这里做成可调参的。</p>
+            </div>
+          </div>
+        </div>
+
+        <details class="data-note">
+          <summary>数据说明与复现方式</summary>
+          <div class="note-body">
+            <p>本页 480 位客户为固定随机种子生成的合成数据，已脱敏，不代表任何真实用户。数据文件：<code>cases/data/case3-rfm.json</code>；生成脚本：<code>scripts/build_data.py</code>（Python 标准库，固定种子，可重跑复现）。</p>
+            <p class="small muted" style="margin-top:6px">分层由页面按 R / F / M 阈值实时计算；结果区的复购率与提升幅度由合成客户数据（含合成复购标记）按默认阈值计算，仅用于演示方法。</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <div class="section-head">
+          <p class="kicker">Method</p>
+          <h2 id="method-title">可复用的方法</h2>
+        </div>
+        <div class="panel">
+          <ul style="display:grid;gap:8px;color:var(--text-2);font-size:15px">
+            <li><strong style="color:var(--text)">先定业务问题，再定阈值</strong>：保客、召回还是提频？目标不同，阈值不同。</li>
+            <li><strong style="color:var(--text)">分层要能落到动作</strong>：高价值保客、流失风险召回、潜力成长提频，否则只是标签。</li>
+            <li><strong style="color:var(--text)">阈值可调、口径透明</strong>：让业务自己试阈值、看客群规模，比给一张静态名单更有用。</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="case-next" aria-label="案例切换">
+        <a href="./case-1-dashboard.html"><span class="label">上一个案例</span><span class="title">← 01 · 经营分析监控 Dashboard</span></a>
+        <a class="next" href="./case-4-rca.html"><span class="label">下一个案例</span><span class="title">04 · GMV 异动 RCA 归因复盘 →</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">郭毅 · 数据分析经理作品集。本页为交互案例演示，全部数据为合成数据，已脱敏。</div>
+      <div class="footer-links">
+        <a href="./index.html">交互案例</a>
+        <a href="./case-1-dashboard.html">01 监控体系</a>
+        <a href="./case-3-rfm.html">03 RFM 分层</a>
+        <a href="./case-4-rca.html">04 RCA 复盘</a>
+      </div>
+      <div class="footer-copy">© 2026 郭毅 · 演示合成数据，已脱敏</div>
+    </div>
+  </footer>
+
+  <script src="./assets/common.js"></script>
+  <script src="./assets/case3.js"></script>
+</body>
+</html>
