@@ -3592,7 +3592,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           title: "贴数工坊",
           tag: "Electron 33 · 74.5 MB",
           sub: "轻量级拖拽式数据报表生成器 · 纯本地计算不上传",
-          downloadUrl: "product/" + encodeURIComponent("贴数工坊_v1.0_20260923_0.2.exe"),
+          downloadUrl: "https://share.fnnas.net/s/92e4e21707804470bf",
           fileName: "贴数工坊_v1.0_20260923_0.2.exe",
           fileMeta: "NSIS 安装程序 · 78,114,080 字节（约 74.5 MB）· 应用版本 20260923-6",
           meta: [
@@ -3617,7 +3617,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           title: "Dashboard 跑批小工具",
           tag: "Windows 桌面 · 96.0 MB",
           sub: "PyInstaller 打包的独立桌面可执行跑批工具",
-          downloadUrl: "product/" + encodeURIComponent("Dashboard跑批小工具.exe"),
+          downloadUrl: "https://share.fnnas.net/s/9c704a48954b4762b4",
           fileName: "Dashboard跑批小工具.exe",
           fileMeta: "Windows 独立可执行文件 · 100,663,992 字节（约 96.0 MB）· 更新于 2026-12-30",
           meta: [
@@ -3793,7 +3793,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             </div>`;
           c2mDetailFileNote.innerHTML = `<code>${escHtml(proj.fileName)}</code><br>${escHtml(proj.fileMeta)}`;
           c2mDownloadBtn.href = proj.downloadUrl;
-          c2mDownloadBtn.setAttribute("download", proj.fileName);
+          if (/^https?:\/\//i.test(proj.downloadUrl)) {
+            c2mDownloadBtn.target = "_blank";
+            c2mDownloadBtn.rel = "noopener noreferrer";
+            c2mDownloadBtn.removeAttribute("download");
+          } else {
+            c2mDownloadBtn.removeAttribute("target");
+            c2mDownloadBtn.removeAttribute("rel");
+            c2mDownloadBtn.setAttribute("download", proj.fileName);
+          }
           c2mDetail.hidden = false;
           requestAnimationFrame(() => {
             if (c2mOpen && activeC2Modal === "detail" && seq === c2mLoadSeq) {
