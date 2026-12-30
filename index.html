@@ -1,0 +1,3876 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b2f20">
+    <title>EASON.G — AIGC &amp; 视觉设计作品集</title>
+    <meta name="description" content="EASON.G 个人作品集：深耕数据分析 5 年，展示 AIGC 视觉设计、凝视跟随交互与多案例演示。">
+    <meta property="og:title" content="EASON.G — AIGC &amp; 视觉设计作品集">
+    <meta property="og:description" content="EASON.G 个人作品集：AIGC 视觉设计、凝视跟随交互与多案例演示。">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="EASON.G — AIGC &amp; 视觉设计作品集">
+    <meta name="twitter:description" content="EASON.G 个人作品集：AIGC 视觉设计、凝视跟随交互与多案例演示。">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b2f20'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='16' font-weight='bold' fill='%238be0b8' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-tight.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/caveat-brush.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/anton.woff2" crossorigin>
+    <link rel="preload" as="image" href="assets/hero-studio.webp" fetchpriority="high">
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <style>
+      /* Inter Tight license:
+Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+      */
+      @font-face {
+        font-family: "Inter Tight";
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: swap;
+        src: url("assets/fonts/inter-tight.woff2") format("woff2");
+      }
+
+      /* Caveat Brush license:
+Copyright 2015 Google Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+      */
+      @font-face {
+        font-family: "Caveat Brush";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("assets/fonts/caveat-brush.woff2") format("woff2");
+      }
+
+      /* Anton license:
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+      */
+      @font-face {
+        font-family: "Anton";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("assets/fonts/anton.woff2") format("woff2");
+      }
+
+      @property --mt { syntax: "<length>"; inherits: true; initial-value: 0px; }
+      @property --m0 { syntax: "<length>"; inherits: true; initial-value: 0px; }
+      @property --mb { syntax: "<length>"; inherits: true; initial-value: 0px; }
+      @property --ms { syntax: "<length>"; inherits: true; initial-value: 0px; }
+
+      :root {
+        --green-900: #0b2f20;
+        --green-800: #11402c;
+        --green-700: #1a5a40;
+        --mint: #cfeee0;
+        --ink: #0d0f0e;
+        --n: min(100vw / 1440, 100vh / 900);
+        --th: 144px;
+        --mbs: .2;
+        --glide: 1.6s;
+        --camera-ease: cubic-bezier(.65, 0, .35, 1);
+        font-family: "Inter Tight", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background: var(--green-900);
+        color: #fff;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
+      body { touch-action: pinch-zoom; }
+      button, a { color: inherit; font: inherit; }
+      button { padding: 0; border: 0; background: none; cursor: pointer; }
+      button:focus-visible, a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+      h1, h2, p { margin: 0; }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      .stage {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        background: linear-gradient(180deg, #0c3523 0%, #14503a 45%, #9fd8bf 100%);
+      }
+      .frame {
+        position: absolute;
+        inset: 0 auto auto 0;
+        width: 1440px;
+        height: 810px;
+        transform-origin: 0 0;
+        z-index: 10;
+        pointer-events: none;
+      }
+      .frame.glide {
+        transition: transform var(--glide) var(--camera-ease), --m0 var(--glide) var(--camera-ease),
+          --mt var(--glide) var(--camera-ease), --mb var(--glide) var(--camera-ease),
+          --ms var(--glide) var(--camera-ease);
+      }
+      .d-fade.m-case.fit-case { --mt: 110px; --mb: 60px; --ms: 170px; }
+      .m-fade { --mt: 190px; --ms: 140px; }
+      .m-fade.m-case { --m0: 48px; --mt: 40px; --mb: 70px; }
+
+      .plate, .cut, .caseplate {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 1440px;
+        height: 810px;
+        pointer-events: none;
+      }
+      .caseplate { pointer-events: auto; }
+      .caseplate { --o: 105.47px; --ob: 40.78px; top: -105.47px; height: 956.25px; z-index: 7; opacity: 0; }
+      .trans { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 6; opacity: 0; pointer-events: none; }
+      body.busy .trans { pointer-events: auto; }
+      .plate, .caseplate, .trans {
+        mask-image:
+          linear-gradient(180deg, transparent calc(var(--o, 0px) + var(--m0)),
+            rgba(0, 0, 0, .35) calc(var(--o, 0px) + var(--m0) + var(--mt) * .37),
+            #000 calc(var(--o, 0px) + var(--m0) + var(--mt)),
+            #000 calc(100% - var(--ob, 0px) - var(--mb)), transparent calc(100% - var(--ob, 0px))),
+          linear-gradient(90deg, transparent, #000 var(--ms), #000 calc(100% - var(--ms)), transparent);
+        -webkit-mask-composite: source-in;
+        mask-composite: intersect;
+      }
+      .cut {
+        left: 467.875px;
+        top: -3.75px;
+        width: 648.25px;
+        height: auto;
+        z-index: 4;
+      }
+
+      .wm {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 3;
+        width: 1440px;
+        height: 260px;
+        overflow: visible;
+        font: 900 268px "Inter Tight", Arial, sans-serif;
+        letter-spacing: -6px;
+      }
+      .script {
+        position: absolute;
+        left: 84px;
+        top: 228px;
+        z-index: 6;
+        font: 400 62px/1 "Caveat Brush", cursive;
+        letter-spacing: -.5px;
+        rotate: -6deg;
+        transform-origin: 0 50%;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, .18);
+        white-space: nowrap;
+      }
+      .badge {
+        position: absolute;
+        left: 986px;
+        top: -165px;
+        z-index: 5;
+        width: 582px;
+        height: 1030px;
+        transform-origin: 288px 0;
+        pointer-events: none;
+      }
+      .badge > img { width: 100%; height: 100%; }
+      .card {
+        position: absolute;
+        left: 172px;
+        top: 536px;
+        width: 238px;
+        height: 392px;
+        padding: 20px 16px 0;
+        color: #141615;
+      }
+      .card h2 { font-size: 30px; line-height: .95; font-weight: 800; letter-spacing: -.5px; margin: 0; }
+      .yr { position: absolute; right: 16px; top: 62px; font-size: 11px; font-weight: 700; }
+      .role { margin-top: 12px; padding-top: 5px; border-top: 1px solid #222; font-size: 9.5px; font-weight: 700; letter-spacing: .2px; }
+      .ph {
+        width: 92px;
+        height: 112px;
+        margin: 12px auto;
+        border-radius: 6px;
+        background: #dfe4e1 url("assets/eason-card-portrait.webp") center / cover no-repeat;
+        box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06);
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding: 6px 0 3px;
+        border-bottom: 1.5px dotted #333;
+        font-size: 9px;
+        font-weight: 700;
+      }
+      .row b { font-weight: 600; }
+      .hit {
+        position: absolute;
+        left: 160px;
+        top: 470px;
+        width: 262px;
+        height: 440px;
+        pointer-events: auto;
+        cursor: grab;
+      }
+      .hero-away :is(.wm, .script, .badge), .js:not([data-in]) .pre { opacity: 0; }
+      .hero-away .hit, .busy .hit { pointer-events: none; }
+      .m-only { display: none; }
+
+      .screen, .screen-hit {
+        position: absolute;
+        left: 272.8px;
+        top: 102.7px;
+        width: 894.4px;
+        height: 604.7px;
+        border-radius: 3px;
+      }
+      .screen { z-index: 8; background: #000; overflow: hidden; opacity: 0; pointer-events: none; }
+      body.case-v5 .screen, body.case-02 .screen { pointer-events: auto; }
+      .screen-hit { z-index: 9; pointer-events: none; }
+      .screen::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(115deg, rgba(255,255,255,.07), transparent 38%);
+      }
+      .screen > video, .case-gaze, .flash { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+      .screen > video, .case-gaze > * { object-fit: contain; background: #000; }
+      .case-gaze { z-index: 1; }
+      .screen > video.c2-video-intro { z-index: 2; }
+      .screen > video.c2-video-loop { z-index: 3; }
+      .screen > video.active, .case-gaze.active { opacity: 1; }
+      .case-gaze > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .case-gaze > canvas { opacity: 1; will-change: opacity; }
+      .flash { z-index: 2; background: #fff; }
+      .frame.d-fade.fit-case.m-case .caseplate {
+        left: 144px;
+        top: 85.78px;
+        width: 1152px;
+        height: 765px;
+      }
+      .frame.d-fade.fit-case.m-case :is(.screen, .screen-hit) {
+        left: 362.24px;
+        top: 252.32px;
+        width: 715.52px;
+        height: 483.76px;
+      }
+      .media-status {
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        padding: 36px;
+        font-size: 26px;
+        text-align: center;
+      }
+      .media-status[hidden] { display: none; }
+      .media-status .media-retry {
+        margin-top: 12px;
+        padding: 6px 16px;
+        border: 0;
+        border-radius: 999px;
+        background: #8be0b8;
+        color: #0c3523;
+        font: inherit;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: calc(env(safe-area-inset-bottom) + 24px);
+        transform: translateX(-50%);
+        z-index: 60;
+        max-width: min(88vw, 420px);
+        margin: 0;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: rgba(10, 40, 32, .92);
+        color: #eaf5ef;
+        font-size: 14px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(3, 25, 18, .35);
+      }
+      .toast[hidden] { display: none; }
+
+      .ui { position: fixed; inset: 0; z-index: 20; pointer-events: none; }
+      .ui button, .ui a { pointer-events: auto; }
+      .tag {
+        position: absolute;
+        z-index: 2;
+        top: calc(7 * var(--n));
+        display: inline-flex;
+        align-items: center;
+        height: calc(37 * var(--n));
+        padding-inline: calc(18 * var(--n));
+        color: var(--ink);
+        background: #fff;
+        box-shadow: 0 calc(3 * var(--n)) 0 rgba(0,0,0,.18),
+          0 calc(6 * var(--n)) calc(14 * var(--n)) rgba(0,0,0,.18);
+        font-size: calc(16.5 * var(--n));
+        font-weight: 650;
+        letter-spacing: -.02em;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s cubic-bezier(.2,.8,.2,1);
+      }
+      .tag:hover {
+        transform: translateY(calc(-2 * var(--n))) rotate(-1.5deg);
+        box-shadow: 0 calc(5 * var(--n)) 0 rgba(0,0,0,.22),
+          0 calc(10 * var(--n)) calc(18 * var(--n)) rgba(0,0,0,.2);
+      }
+      .tag:active { transform: translateY(var(--n)); box-shadow: 0 var(--n) 0 rgba(0,0,0,.18); }
+      .t1 { left: calc(30 * var(--n)); }
+      .t2 { left: calc(233 * var(--n)); }
+      .t3 { right: calc(244 * var(--n)); }
+      .t4 { right: calc(32 * var(--n)); }
+      .logo {
+        position: absolute;
+        top: calc(14 * var(--n));
+        left: 50%;
+        translate: -50% 0;
+        font-size: calc(19 * var(--n));
+        font-weight: 600;
+        letter-spacing: .14em;
+        transition: opacity .4s;
+      }
+      .hint {
+        position: absolute;
+        bottom: calc(22 * var(--n));
+        left: 50%;
+        translate: -50% 0;
+        display: grid;
+        justify-items: center;
+        gap: calc(9 * var(--n));
+        font-size: calc(12 * var(--n));
+        font-weight: 600;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        opacity: .85;
+      }
+      .hint-line {
+        position: relative;
+        overflow: hidden;
+        width: max(1px, calc(1.5 * var(--n)));
+        height: calc(22 * var(--n));
+        background: rgba(255,255,255,.35);
+      }
+      .hint-line::after {
+        content: "";
+        position: absolute;
+        inset: -40% 0 auto;
+        height: 40%;
+        background: #fff;
+        animation: drip 1.6s cubic-bezier(.6,0,.4,1) infinite;
+      }
+      @keyframes drip { to { top: 100%; } }
+      .busy .hint, .is-case .hint { visibility: hidden; }
+      .case-only { visibility: hidden; opacity: 0; }
+      .is-case .case-only { visibility: visible; opacity: 1; }
+      .case-copy { opacity: 0; }
+      .copy-in .case-copy { opacity: 1; }
+
+      .ticket {
+        position: absolute;
+        right: calc(32 * var(--n));
+        top: calc(98 * var(--n));
+        width: calc(348 * var(--n));
+        min-height: calc(182 * var(--n));
+        padding: calc(26 * var(--n)) calc(34 * var(--n)) 0 calc(44 * var(--n));
+        border-radius: calc(3 * var(--n));
+        background: #fff;
+        color: var(--ink);
+        box-shadow: 0 calc(18 * var(--n)) calc(40 * var(--n)) rgba(0,0,0,.28);
+        transform-origin: 50% 0;
+      }
+      .punches { position: absolute; inset: calc(12 * var(--n)); }
+      .punches i {
+        position: absolute;
+        width: calc(21 * var(--n));
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--green-800);
+        box-shadow: inset 0 calc(2 * var(--n)) calc(3 * var(--n)) rgba(0,0,0,.35);
+      }
+      .punches i:nth-child(odd) { left: 0; }
+      .punches i:nth-child(even) { right: 0; }
+      .punches i:nth-child(n+3) { bottom: 0; }
+      .ticket h2 {
+        font: 400 calc(50 * var(--n))/1 "Anton", "Arial Narrow", sans-serif;
+        letter-spacing: -.01em;
+        white-space: nowrap;
+        scale: .96 1;
+        transform-origin: left center;
+      }
+      .rows { margin-top: calc(8 * var(--n)); text-align: right; }
+      .rows p {
+        padding: calc(4 * var(--n)) 0 calc(3 * var(--n));
+        border-bottom: 1.5px dotted #2a2a2a;
+        font-size: calc(12 * var(--n));
+        font-weight: 700;
+        letter-spacing: .02em;
+      }
+      .desc {
+        position: absolute;
+        left: calc(28 * var(--n));
+        top: calc(326 * var(--n));
+        width: calc(172 * var(--n));
+      }
+      .desc-key { font-size: calc(17 * var(--n)); font-weight: 700; letter-spacing: -.02em; }
+      .desc-text {
+        margin-top: calc(14 * var(--n));
+        font-size: calc(15 * var(--n));
+        line-height: 1.36;
+        font-weight: 500;
+        color: rgba(255,255,255,.92);
+      }
+      .desc-num {
+        margin-top: calc(22 * var(--n));
+        font-size: calc(12 * var(--n));
+        font-weight: 700;
+        letter-spacing: .16em;
+        color: rgba(255,255,255,.7);
+      }
+      .nav-case {
+        position: absolute;
+        bottom: calc(150 * var(--n));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: calc(9 * var(--n));
+        font-size: calc(15 * var(--n));
+        font-weight: 600;
+        z-index: 10;
+        line-height: 1.05;
+        transition: opacity .3s;
+      }
+      .nav-case.prev { left: calc(95 * var(--n)); }
+      .nav-case.next { right: calc(95 * var(--n)); }
+      .is-case .nav-case.dim { opacity: .45; }
+      .nav-case .circle {
+        display: grid;
+        place-items: center;
+        width: calc(50 * var(--n));
+        aspect-ratio: 1;
+        border: 1.6px solid rgba(255,255,255,.9);
+        border-radius: 50%;
+        transition: transform .25s, background .25s;
+      }
+      .nav-case svg { width: calc(24 * var(--n)); }
+      .nav-case.next .circle { background: #fff; color: var(--green-800); }
+      .nav-case:hover .circle { transform: scale(1.08); }
+      .nav-case.next:hover .circle { background: var(--mint); }
+
+      @media (max-width: 820px) {
+        :root { --n: calc(100vw / 430); }
+        .stage { background: #0b3b2a; }
+        .stage::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(180deg, #1b4a34 0%, #1b4a34 55%, #2f6a50 80%, #7fb79d 100%);
+          opacity: 0;
+          transition: opacity var(--glide) var(--camera-ease);
+        }
+        .stage.m-case::before { opacity: 1; }
+        .frame :is(.wm, .script, .badge), .logo, .desc-num { display: none; }
+        .m-only { display: block; }
+        .tag { top: calc(env(safe-area-inset-top) + 12px); height: 30px; padding-inline: 12px; font-size: 13px; }
+        .t1, .t3 { left: max(12px, env(safe-area-inset-left)); right: auto; }
+        .t2, .t4 { right: max(12px, env(safe-area-inset-right)); left: auto; }
+        .t3, .t4 { top: calc(env(safe-area-inset-top) + 12px + 44 * var(--n)); }
+        .is-case :is(.t3, .t4) { visibility: hidden; }
+        .wm.m-only {
+          left: 3vw;
+          top: calc(env(safe-area-inset-top) + 12px + 96 * var(--n));
+          width: 94vw;
+          height: calc(94vw / 6);
+        }
+        .script.m-only {
+          left: 6vw;
+          right: auto;
+          top: calc(env(safe-area-inset-top) + 12px + 96 * var(--n) + 18vw);
+          font-size: 11.5vw;
+          rotate: -6deg;
+          text-shadow: 0 2px 10px rgba(0,0,0,.2);
+        }
+        .m-badge {
+          position: absolute;
+          right: 2vw;
+          top: calc(env(safe-area-inset-top) + 12px + 96 * var(--n) + 9vw);
+          width: 27vw;
+          height: calc(27vw * 1030 / 582);
+        }
+        .badge-unit {
+          position: absolute;
+          left: 50%;
+          width: 582px;
+          height: 1030px;
+          transform-origin: 288px 0;
+          transform: translateX(-288px) scale(var(--mbs));
+        }
+        .badge-unit .badge { left: 0; top: 0; }
+        .hint { bottom: calc(env(safe-area-inset-bottom) + 18px); font-size: 11px; }
+        .ticket {
+          top: calc(env(safe-area-inset-top) + 62px);
+          right: auto;
+          left: 50%;
+          translate: -50% 0;
+          width: min(86vw, 360px);
+          min-height: 0;
+          padding: 22px 26px 16px 36px;
+          border-radius: 3px;
+        }
+        .ticket h2 { font-size: clamp(26px, 10.5vw, 38px); scale: none; }
+        .punches { inset: 10px; }
+        .punches i { width: 15px; }
+        .rows { margin-top: 8px; }
+        .rows p { padding: 4px 0 3px; font-size: 11px; }
+        .desc {
+          top: calc(env(safe-area-inset-top) + 62px + var(--th) + 18px);
+          left: 50%;
+          translate: -50% 0;
+          width: min(84vw, 345px);
+          text-align: center;
+        }
+        .desc-key { font-size: 15px; }
+        .desc-text { margin-top: 7px; font-size: 13.5px; }
+        .nav-case {
+          bottom: calc(env(safe-area-inset-bottom) + 2.2dvh);
+          flex-direction: row;
+          gap: 7px;
+          font-size: 12.5px;
+        }
+        .nav-case.prev { left: 6vw; }
+        .nav-case.next { right: 6vw; flex-direction: row-reverse; }
+        .nav-case .circle { width: 42px; }
+        .nav-case svg { width: 20px; }
+        .nav-case br { display: none; }
+      }
+      @media (max-width: 820px) and (max-height: 560px) {
+        .wm.m-only { top: calc(env(safe-area-inset-top) + 82px); height: min(94vw / 6, 18dvh); }
+        .script.m-only { top: calc(env(safe-area-inset-top) + 82px + min(16vw, 16dvh)); font-size: min(12vw, 14dvh); }
+        .m-badge { top: calc(env(safe-area-inset-top) + 82px + min(9vw, 11dvh)); width: min(27vw, 28dvh); }
+        .t3, .t4 { top: calc(env(safe-area-inset-top) + 46px); }
+        .ticket { top: calc(env(safe-area-inset-top) + 50px); padding-block: 14px 10px; }
+        .ticket h2 { font-size: min(32px, 10vw); }
+        .desc { top: calc(env(safe-area-inset-top) + 50px + var(--th) + 8px); }
+      }
+      /* ===== Case 01 / Case 02 统一 0.86× 黄金尺寸（无差异覆写，切换零跳变） ===== */
+      body.case-v5 .caseplate,
+      body.case-v5 .frame.d-fade.fit-case.m-case .caseplate { left: 369.22px; top: 362.69px; width: 698.66px; height: 428.71px; -webkit-mask-image: none; mask-image: none; }
+      body.case-v5 .screen, body.case-v5 .screen-hit,
+      body.case-v5 .frame.d-fade.fit-case.m-case :is(.screen, .screen-hit) { left: 453.85px; top: 385.18px; width: 531.27px; height: 368.27px; }
+      body.case-v5 .ticket, body.case-v5 .desc { visibility: hidden; pointer-events: none; }
+      /* Case 02 清理冗余背景元素：彻底隐藏云朵弹幕、票根白卡与个人主张卡 */
+      body.case-02 .ticket,
+      body.case-02 .v5-card,
+      body.case-02 .v5-tips,
+      body.case-02 .v5-marquee {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+      }
+      body.case-02 .desc {
+        visibility: visible;
+        pointer-events: none;
+        left: 50%;
+        top: calc(122 * var(--n));
+        width: min(520px, 44vw);
+        transform: translateX(-50%);
+        text-align: center;
+      }
+      body.case-02 .desc-key {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(14, 62, 44, 0.42);
+        border: 1px solid rgba(154, 240, 202, 0.28);
+        color: #bff8df;
+        font-size: calc(13 * var(--n));
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        backdrop-filter: blur(8px);
+      }
+      body.case-02 .desc-text {
+        margin-top: calc(12 * var(--n));
+        font-size: calc(26 * var(--n));
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.25;
+        color: #f3fff9;
+        text-shadow: 0 8px 24px rgba(3, 28, 18, 0.36);
+      }
+      body.case-02 .desc-text:empty { display: none; }
+      body.case-02 .desc-num {
+        margin-top: calc(8 * var(--n));
+        font-size: calc(11.5 * var(--n));
+        letter-spacing: 0.18em;
+        color: rgba(214, 250, 234, 0.78);
+      }
+      /* 票根白卡通用组件：案例 01 / 02 统一显示（覆盖上面隐藏规则，需定义在隐藏规则之后） */
+      body.ticket-card .ticket, body.ticket-card .desc { visibility: visible; pointer-events: auto; }
+      body.ticket-card .v5-card { display: none; }
+      body.ticket-card:not(.keep-tips) .v5-tips { display: none; }
+      /* 第 1 页 ticket 排版：标题小字可换行 + 横线 + 副文小字 */
+      body.ticket-card.keep-tips .ticket h2 { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 700; white-space: normal; line-height: 1.3; letter-spacing: -.01em; }
+      body.ticket-card.keep-tips .ticket .rows { display: none; }
+      body.ticket-card.keep-tips .ticket .ticket-note { display: block; margin: 18px 0 0; padding-top: 13px; border-top: 2.5px dashed #2a2a2a; font-family: "Inter Tight", Arial, sans-serif; font-size: 15px; font-weight: 500; color: #3a4a43; line-height: 1.6; white-space: normal; }
+      body.case-02.copy-in .v5 { opacity: 1; visibility: visible; }
+      .v5-mbase { display: none; }
+      .v5 {
+        position: fixed; inset: 0; z-index: 30;
+        pointer-events: none; opacity: 0; visibility: hidden;
+        transition: opacity .25s var(--camera-ease);
+        font-family: "Inter Tight", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      body.case-v5.copy-in .v5 { opacity: 1; visibility: visible; }
+      .v5-tips { position: absolute; left: calc(30 * var(--n)); top: calc(150 * var(--n)); color: #fff; z-index: 20; }
+      .v5-tips .l1 { margin: 0; font-size: clamp(1.2rem, 1.5vw, 1.55rem); font-weight: 500; color: rgba(240,255,248,.85); white-space: nowrap; }
+      .v5-tips .l1 .hl { color: #8be0b8; }
+      .v5-tips .l2 { margin: calc(2 * var(--n)) 0 0; font-size: clamp(1.85rem, 2.7vw, 2.75rem); font-weight: 800; color: #fff; white-space: nowrap; line-height: 1.15; }
+      .v5-tips .l2 strong { font-size: 1.18em; color: #8be0b8; }
+      .v5-tips .l2 .hl { color: #8be0b8; }
+      .v5-card {
+        position: absolute; right: calc(24 * var(--n)); top: calc(67 * var(--n)); width: calc(348 * var(--n)); min-height: calc(182 * var(--n)); z-index: 20;
+        padding: calc(26 * var(--n)) calc(34 * var(--n)) calc(20 * var(--n)) calc(44 * var(--n));
+        border-radius: calc(3 * var(--n));
+        background: #fff; color: var(--ink);
+        box-shadow: 0 calc(18 * var(--n)) calc(40 * var(--n)) rgba(0,0,0,.28);
+      }
+      .v5-card .punches { position: absolute; inset: calc(12 * var(--n)); }
+      .v5-card-lead { margin: 0; font-size: calc(27 * var(--n)); line-height: 1.2; font-weight: 800; color: var(--ink); white-space: nowrap; }
+      .v5-card-lead .v5-ac { color: #2f6a56; }
+      .v5-card-line { margin: calc(10 * var(--n)) 0 0; font-size: calc(14 * var(--n)); line-height: 1.7; font-weight: 600; color: #3a4a43; white-space: nowrap; }
+      .v5-tags-top, .v5-tags-bottom { display: contents; }
+      .v5-marquee {
+        position: absolute; left: 0; right: 0; height: calc(258 * var(--n)); z-index: 0;
+        pointer-events: auto; display: none; opacity: 0;
+        transition: opacity .6s ease;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+      }
+      body.case-v5 .v5-marquee { display: block; }
+      body.danmaku-on .v5-marquee { opacity: 1; }
+      body.danmaku-on .v5-mover { animation-play-state: running; will-change: transform; }
+      .v5-track1 { top: calc(95 * var(--n)); }
+      .v5-track2 { top: calc(400 * var(--n)); }
+      .v5-track3 { top: calc(575 * var(--n)); }
+      .v5-item { position: absolute; top: 0; left: 0; }
+      .v5-item.near { opacity: .98; }
+      .v5-item.far { transform: scale(.82); transform-origin: left top; opacity: .45; filter: blur(1px); }
+      .v5-mover { position: absolute; top: 0; left: 0; animation: v5slide var(--dur, 38s) linear infinite; animation-delay: var(--dl, 0s); animation-play-state: paused; }
+      .v5-item img { display: block; object-fit: contain; height: calc(258 * var(--n)); filter: hue-rotate(-35deg) saturate(0.75) brightness(1.04) drop-shadow(0 calc(16 * var(--n)) calc(28 * var(--n)) rgba(3,25,18,.3)); }
+      .v5-item.w220 img { width: calc(220 * var(--n)); }
+      .v5-item.w275 img { width: calc(275 * var(--n)); }
+      .v5-item .txt { position: absolute; top: 45%; left: 48%; translate: -50% -50%; font-size: calc(15.5 * var(--n)); font-weight: 700; color: #12352a; white-space: nowrap; text-shadow: 0 calc(1 * var(--n)) calc(1 * var(--n)) rgba(255,255,255,.95); }
+      @keyframes v5slide {
+        from { transform: translate3d(100vw, 0, 0); }
+        to { transform: translate3d(-130vw, 0, 0); }
+      }
+      .v5-ai {
+        position: absolute; left: 50%; bottom: calc(12 * var(--n)); transform: translateX(-50%);
+        margin: 0; font-size: calc(12 * var(--n)); font-weight: 600; letter-spacing: .2px; white-space: nowrap;
+        color: #0f2a22; background: none; padding: 0;
+      }
+      body.case-v5 .nav-case { bottom: calc(46 * var(--n)); gap: calc(6 * var(--n)); font-size: calc(11 * var(--n)); }
+      body.case-v5 .nav-case.prev { left: calc(96 * var(--n)); }
+      body.case-v5 .nav-case.next { right: calc(96 * var(--n)); }
+      body.case-v5 .nav-case .circle { width: calc(44 * var(--n)); }
+      body.case-v5 .nav-case svg { width: calc(17 * var(--n)); }
+      body.case-v5 .nav-case > span:last-child { background: rgba(10, 40, 32, .6); color: #fff; padding: 2px 7px; border-radius: 999px; }
+      body.case-v5 .nav-case.dim { opacity: 1; }
+      @media (max-width: 820px) {
+        body.case-v5 .caseplate, body.case-02 .caseplate { display: none; }
+        body.case-v5 .screen, body.case-02 .screen { background: #0b0d0c; border: 10px solid #0b0d0c; border-radius: 18px 18px 4px 4px; }
+        body.case-v5 .v5-mbase {
+          display: block; position: absolute; left: 438px; top: 753.45px; width: 563px; height: 14px;
+          background: linear-gradient(180deg, #e6e6e6, #a6a6a6 55%, #8b8b8b);
+          border-radius: 0 0 8px 8px; z-index: 7;
+        }
+        body.case-v5 .logo { display: flex; align-items: center; min-height: 44px; top: calc(env(safe-area-inset-top) + 4px); font-size: 12px; letter-spacing: .12em; }
+        body.case-v5 .t1, body.case-v5 .t2 { top: calc(env(safe-area-inset-top) + 10px); height: 44px; min-height: 44px; }
+        .v5-tips { left: 16px; right: 16px; top: var(--v5m-tips-top, calc(env(safe-area-inset-top) + 62px)); width: auto; }
+        @media (max-height: 500px) {
+          .v5-tips .l1 { font-size: 12px; }
+          .v5-tips .l2 { font-size: 16px; line-height: 1.2; }
+        }
+        .v5-tips .l1 { font-size: 15px; white-space: normal; }
+        .v5-tips .l2 { font-size: 24px; white-space: normal; line-height: 1.3; }
+        .v5-marquee { display: none !important; }
+        .v5-br-d1, .v5-br-d2 { display: none; }
+        .v5-br-m { display: inline; }
+        .v5-card { display: none; }
+        .v5-tags-top, .v5-tags-bottom {
+          position: absolute; left: 16px; right: 16px; display: flex; flex-wrap: wrap;
+          justify-content: center; align-items: flex-start; gap: 7px; z-index: 1;
+        }
+        .v5-tags-top { top: var(--v5m-topcluster-top, calc(env(safe-area-inset-top) + 136px)); }
+        .v5-tags-bottom { top: var(--v5m-bottomcluster-top, calc(env(safe-area-inset-top) + 490px)); }
+        .v5-ai { top: var(--v5m-ai-top, calc(env(safe-area-inset-top) + 462px)); bottom: auto; font-size: 10px; letter-spacing: .2px; color: #0f2a22; background: none; padding: 0; }
+        body.case-v5 .nav-case {
+          bottom: calc(env(safe-area-inset-bottom) + 18px); flex-direction: row; gap: 8px; min-height: 44px;
+          font-size: 11px; font-weight: 600; padding: 6px 12px 6px 6px;
+          border-radius: 999px; background: rgba(255,255,255,.65); color: #0f2a22;
+        }
+        body.case-v5 .nav-case.next { flex-direction: row-reverse; padding: 6px 6px 6px 12px; background: #fff; }
+        body.case-v5 .nav-case > span:last-child { background: none; padding: 0; border-radius: 0; color: inherit; }
+        body.case-v5 .nav-case.prev { left: 16px; }
+        body.case-v5 .nav-case.next { right: 16px; }
+        body.case-v5 .nav-case .circle { width: 32px; border: 0; background: #0f3a2f; color: #fff; }
+        body.case-v5 .nav-case.next .circle { background: #0f3a2f; color: #fff; }
+        body.case-v5 .nav-case svg { width: 14px; }
+        body.case-v5 .nav-case br { display: none; }
+      }
+      /* ===== Case 02 版本 C : 薄荷微光 + 6 张 Uiverse 3D 玻璃拟态项目成果卡片 =====
+       * From Uiverse.io by Smit-Prajapati - https://uiverse.io/Smit-Prajapati/smart-liger-5
+       * MIT License, Copyright (c) Smit-Prajapati (Smit Prajapati)
+       * Scoped with .c2p-* prefix and adapted to the emerald-mint Version C visual system.
+       */
+      .c2p-glow {
+        position: absolute;
+        left: 302px;
+        top: 178px;
+        width: 834px;
+        height: 438px;
+        z-index: 6;
+        pointer-events: none;
+        opacity: 0;
+        border-radius: 50%;
+        background: radial-gradient(ellipse 58% 54% at 50% 60%,
+          rgba(176, 248, 214, 0.62) 0%,
+          rgba(116, 226, 179, 0.32) 38%,
+          rgba(62, 168, 128, 0.10) 66%,
+          transparent 78%);
+        filter: blur(24px);
+        transform: translate3d(0, 14px, 0) scale(0.88);
+        transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      body.case-02 .c2p-glow { opacity: 0.26; transform: translate3d(0, 6px, 0) scale(0.94); }
+      body.case-02 .c2p-glow.is-glow-on { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+
+      .c2p-layer {
+        position: absolute;
+        inset: 0;
+        z-index: 12;
+        pointer-events: none;
+        display: none;
+      }
+      body.case-02 .c2p-layer { display: block; }
+
+      /* 外层 .c2p-slot：负责画布定位与从视频笔记本屏幕中心弹射入场的位移/缩放 */
+      .c2p-slot {
+        position: absolute;
+        width: var(--c2p-w, 254px);
+        height: var(--c2p-h, 164px);
+        left: var(--c2p-x, 0px);
+        top: var(--c2p-y, 0px);
+        opacity: 0;
+        transform: translate3d(var(--c2p-dx, 0px), var(--c2p-dy, 0px), 0) scale(0.12);
+        transform-origin: 50% 50%;
+        pointer-events: none;
+        transition:
+          transform 0.86s cubic-bezier(0.22, 1.18, 0.36, 1) var(--c2p-delay, 0ms),
+          opacity 0.42s ease var(--c2p-delay, 0ms);
+        will-change: transform, opacity;
+      }
+      /* 对称双翼弧形 3 + 3 布局（1440x810 画布坐标，严格避让 0.86× MacBook [369.22..1067.88] 与 1440x900 可视裁切 [72..1368]，弹射中心 (719.48, 569.32)） */
+      .c2p-slot--01 {
+        --c2p-x: 122px; --c2p-y: 96px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: 470.48px; --c2p-dy: 391.32px;
+        --c2p-delay: 0ms;
+        --c2p-float-dur: 5.7s; --c2p-float-delay: 0s;
+      }
+      .c2p-slot--02 {
+        --c2p-x: 92px; --c2p-y: 286px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: 500.48px; --c2p-dy: 201.32px;
+        --c2p-delay: 140ms;
+        --c2p-float-dur: 6.2s; --c2p-float-delay: -1.1s;
+      }
+      .c2p-slot--03 {
+        --c2p-x: 104px; --c2p-y: 476px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: 488.48px; --c2p-dy: 11.32px;
+        --c2p-delay: 280ms;
+        --c2p-float-dur: 5.9s; --c2p-float-delay: -2.4s;
+      }
+      .c2p-slot--04 {
+        --c2p-x: 1064px; --c2p-y: 96px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: -471.52px; --c2p-dy: 391.32px;
+        --c2p-delay: 70ms;
+        --c2p-float-dur: 6.0s; --c2p-float-delay: -0.7s;
+      }
+      .c2p-slot--05 {
+        --c2p-x: 1094px; --c2p-y: 286px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: -501.52px; --c2p-dy: 201.32px;
+        --c2p-delay: 210ms;
+        --c2p-float-dur: 6.4s; --c2p-float-delay: -1.8s;
+      }
+      .c2p-slot--06 {
+        --c2p-x: 1082px; --c2p-y: 476px;
+        --c2p-w: 254px; --c2p-h: 164px;
+        --c2p-dx: -489.52px; --c2p-dy: 11.32px;
+        --c2p-delay: 350ms;
+        --c2p-float-dur: 5.6s; --c2p-float-delay: -3.0s;
+      }
+      .c2p-layer.is-ejected .c2p-slot {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      .c2p-slot.is-settled { will-change: auto; }
+      .c2p-slot.is-settled .c2p-parent { pointer-events: auto; }
+      .c2p-slot.is-settled:hover,
+      .c2p-slot.is-settled:focus-within { z-index: 6; }
+
+      /* 中层 .c2p-float：负责落位后的极轻柔失重微呼吸（hover / focus 时暂停） */
+      .c2p-float {
+        width: 100%;
+        height: 100%;
+      }
+      @keyframes c2pFloat {
+        0%, 100% { transform: translate3d(0, 0, 0); }
+        50% { transform: translate3d(0, -4.5px, 0); }
+      }
+      .c2p-slot.is-settled .c2p-float {
+        animation: c2pFloat var(--c2p-float-dur, 5.8s) ease-in-out var(--c2p-float-delay, 0s) infinite;
+      }
+      .c2p-slot.is-settled:hover .c2p-float,
+      .c2p-slot.is-settled:focus-within .c2p-float {
+        animation-play-state: paused;
+      }
+
+      /* 内层 .c2p-parent > .c2p-card：Uiverse 3D 玻璃拟态与悬停倾斜 */
+      .c2p-parent {
+        width: 100%;
+        height: 100%;
+        perspective: 1000px;
+        font-family: "Inter Tight", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      .c2p-card {
+        position: relative;
+        height: 100%;
+        border-radius: 24px;
+        cursor: pointer;
+        background: linear-gradient(135deg, #aef4d5 0%, #5fd8a4 48%, #2cae7d 100%);
+        transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+        transform-style: preserve-3d;
+        box-shadow:
+          rgba(4, 38, 25, 0) 30px 38px 22px -30px,
+          rgba(4, 38, 25, 0.28) 0 18px 30px -8px,
+          inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      }
+      .c2p-slot--02 .c2p-card,
+      .c2p-slot--05 .c2p-card {
+        background: linear-gradient(135deg, #c1fae1 0%, #6ce0ae 46%, #31b583 100%);
+        box-shadow:
+          rgba(4, 38, 25, 0) 32px 40px 24px -32px,
+          rgba(110, 231, 183, 0.24) 0 0 28px -4px,
+          rgba(4, 38, 25, 0.30) 0 20px 32px -8px,
+          inset 0 1px 0 rgba(255, 255, 255, 0.80);
+      }
+      .c2p-glass {
+        transform-style: preserve-3d;
+        position: absolute;
+        inset: 6px;
+        border-radius: 20px;
+        border-top-right-radius: 100%;
+        background: linear-gradient(180deg, rgba(244, 255, 250, 0.91) 0%, rgba(206, 244, 227, 0.60) 100%);
+        transform: translate3d(0, 0, 20px);
+        border-left: 1px solid rgba(255, 255, 255, 0.95);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.72);
+        transition: all 0.5s ease-in-out;
+        pointer-events: none;
+      }
+      .c2p-content {
+        position: relative;
+        padding: 15px 46px 0 16px;
+        transform: translate3d(0, 0, 36px);
+        pointer-events: none;
+      }
+      .c2p-meta {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 9px;
+      }
+      .c2p-idx {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 19px;
+        padding: 0 7px;
+        border-radius: 999px;
+        background: rgba(12, 75, 50, 0.11);
+        color: #0c4b32;
+        font-size: 10.5px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        line-height: 1;
+        flex: none;
+      }
+      .c2p-pill {
+        display: inline-flex;
+        align-items: center;
+        height: 19px;
+        padding: 0 7px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid rgba(12, 75, 50, 0.14);
+        color: #13543b;
+        font-size: 9.8px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      .c2p-title {
+        display: block;
+        color: #0c4b32;
+        font-weight: 900;
+        font-size: 17.5px;
+        line-height: 1.22;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .c2p-text {
+        display: block;
+        color: #1d5c43;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1.42;
+        margin-top: 5px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      /* 整卡可点击覆盖层（键盘 Enter/Space 与 :focus-visible 可访问） */
+      .c2p-card-hit {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        border: 0;
+        background: transparent;
+        border-radius: 24px;
+        cursor: pointer;
+        padding: 0;
+      }
+      .c2p-card-hit:focus-visible {
+        outline: 3px solid #e7fff4;
+        outline-offset: 4px;
+      }
+
+      .c2p-bottom {
+        padding: 4px 2px 0;
+        transform-style: preserve-3d;
+        position: absolute;
+        bottom: 13px;
+        left: 16px;
+        right: 16px;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        transform: translate3d(0, 0, 26px);
+        pointer-events: none;
+      }
+      .c2p-actions {
+        display: flex;
+        gap: 7px;
+        transform-style: preserve-3d;
+        pointer-events: auto;
+      }
+      .c2p-action-btn {
+        width: 26px;
+        aspect-ratio: 1;
+        padding: 0;
+        background: #fff;
+        border-radius: 50%;
+        border: none;
+        display: grid;
+        place-content: center;
+        cursor: pointer;
+        box-shadow: rgba(5, 71, 17, 0.32) 0 5px 8px -4px;
+        transition: transform 0.18s ease-in-out, background 0.18s ease-in-out, box-shadow 0.18s ease-in-out;
+      }
+      .c2p-action-btn:first-child {
+        transition: transform 0.2s ease-in-out 0.35s, box-shadow 0.2s ease-in-out 0.35s, background 0.18s ease;
+      }
+      .c2p-action-btn:nth-child(2) {
+        transition: transform 0.2s ease-in-out 0.52s, box-shadow 0.2s ease-in-out 0.52s, background 0.18s ease;
+      }
+      .c2p-action-btn:nth-child(3) {
+        transition: transform 0.2s ease-in-out 0.68s, box-shadow 0.2s ease-in-out 0.68s, background 0.18s ease;
+      }
+      .c2p-action-btn .c2p-svg {
+        width: 12px;
+        height: 12px;
+        fill: none;
+        stroke: #0c4b32;
+        stroke-width: 2.1;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: stroke 0.18s ease;
+      }
+      .c2p-action-btn:hover { background: #0c4b32; }
+      .c2p-action-btn:hover .c2p-svg { stroke: #fff; }
+      .c2p-action-btn:focus-visible { outline: 2px solid #0c4b32; outline-offset: 2px; }
+      .c2p-action-btn:active {
+        background: #147a52;
+        transform: translate3d(0, 0, 42px) scale(0.92) !important;
+        transition-delay: 0s !important;
+      }
+      .c2p-view-more {
+        pointer-events: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 2px;
+        padding: 4px 2px 4px 8px;
+        cursor: pointer;
+        transition: transform 0.2s ease-in-out, color 0.18s ease;
+        background: none;
+        border: 0;
+        border-radius: 6px;
+        color: #0c5f40;
+        font-weight: 800;
+        font-size: 11px;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+      }
+      .c2p-view-more:hover {
+        transform: translate3d(0, 0, 14px);
+        color: #083d29;
+      }
+      .c2p-view-more:focus-visible { outline: 2px solid #0c4b32; outline-offset: 2px; }
+      .c2p-view-more:active {
+        transform: translate3d(0, 0, 8px) scale(0.95);
+      }
+      .c2p-view-more .c2p-svg {
+        width: 12.5px;
+        height: 12.5px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      /* 右上角 5 层同心透明圆环（circle1 ~ circle5） */
+      .c2p-logo {
+        position: absolute;
+        right: 0;
+        top: 0;
+        transform-style: preserve-3d;
+        pointer-events: none;
+      }
+      .c2p-circle {
+        display: block;
+        position: absolute;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        top: 0;
+        right: 0;
+        box-shadow: rgba(12, 75, 50, 0.14) -8px 10px 18px 0;
+        border: 1px solid rgba(255, 255, 255, 0.34);
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+        background: rgba(190, 248, 224, 0.18);
+        transition: transform 0.5s ease-in-out, box-shadow 0.5s ease-in-out;
+      }
+      .c2p-circle1 { width: 80px; transform: translate3d(0, 0, 14px); top: -14px; right: -12px; }
+      .c2p-circle2 { width: 66px; transform: translate3d(0, 0, 24px); top: -7px; right: -5px; -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); transition-delay: 0.16s; }
+      .c2p-circle3 { width: 52px; transform: translate3d(0, 0, 34px); top: 0px; right: 2px; transition-delay: 0.32s; }
+      .c2p-circle4 { width: 39px; transform: translate3d(0, 0, 44px); top: 6.5px; right: 8.5px; transition-delay: 0.48s; }
+      .c2p-circle5 {
+        width: 28px;
+        transform: translate3d(0, 0, 54px);
+        top: 12px;
+        right: 14px;
+        display: grid;
+        place-content: center;
+        background: rgba(255, 255, 255, 0.28);
+        transition-delay: 0.62s;
+      }
+      .c2p-circle5 .c2p-svg {
+        width: 15px;
+        height: 15px;
+        fill: none;
+        stroke: #fff;
+        stroke-width: 2.2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        filter: drop-shadow(0 1px 2px rgba(12, 75, 50, 0.28));
+      }
+
+      /* 悬停 3D 立体联动（克制倾角兼顾立体感与可读性，并确保双翼不碰机身） */
+      .c2p-parent:hover .c2p-card,
+      .c2p-parent:focus-within .c2p-card {
+        transform: rotate3d(1, 1, 0, 18deg);
+        box-shadow:
+          rgba(4, 38, 25, 0.30) 22px 34px 24px -26px,
+          rgba(4, 38, 25, 0.14) 0 22px 30px 0;
+      }
+      .c2p-parent:hover .c2p-card .c2p-bottom .c2p-actions .c2p-action-btn,
+      .c2p-parent:focus-within .c2p-card .c2p-bottom .c2p-actions .c2p-action-btn {
+        transform: translate3d(0, 0, 42px);
+        box-shadow: rgba(5, 71, 17, 0.24) -5px 14px 10px 0;
+      }
+      .c2p-parent:hover .c2p-card .c2p-logo .c2p-circle2 { transform: translate3d(0, 0, 52px); }
+      .c2p-parent:hover .c2p-card .c2p-logo .c2p-circle3 { transform: translate3d(0, 0, 70px); }
+      .c2p-parent:hover .c2p-card .c2p-logo .c2p-circle4 { transform: translate3d(0, 0, 88px); }
+      .c2p-parent:hover .c2p-card .c2p-logo .c2p-circle5 { transform: translate3d(0, 0, 108px); }
+
+      /* ===== 移动端 Case 02：MacBook 置顶 + 2 列响应式可滚动 6 卡网格 ===== */
+      @media (max-width: 820px) {
+        body.case-02 .desc,
+        body.case-02 .v5-ai { display: none !important; visibility: hidden !important; }
+        .c2p-glow {
+          left: 420px;
+          top: 320px;
+          width: 600px;
+          height: 360px;
+        }
+        /* 移动端：独立 overflow-y: auto 滚动容器（位于 MacBook 下方至底部翻页按钮上方），绝不遮挡翻页按钮 */
+        body.case-02 .c2p-layer {
+          left: var(--c2m-zone-l, 0px);
+          top: var(--c2m-zone-t, 0px);
+          right: auto;
+          bottom: auto;
+          width: var(--c2m-zone-w, 100%);
+          height: var(--c2m-zone-h, 400px);
+          overflow-y: auto;
+          overflow-x: hidden;
+          -webkit-overflow-scrolling: touch;
+          overscroll-behavior: contain;
+          pointer-events: auto;
+          scrollbar-width: thin;
+        }
+        body.case-02 .c2p-layer:not(.is-ejected) { pointer-events: none; }
+        .c2p-slot {
+          left: var(--c2m-l, 450px);
+          top: var(--c2m-t, 12px);
+          width: var(--c2m-w, 260px);
+          height: var(--c2m-h, 210px);
+        }
+        .c2p-card { border-radius: 26px; }
+        .c2p-card-hit { border-radius: 26px; }
+        .c2p-glass { inset: 6px; border-radius: 22px; border-top-right-radius: 100%; }
+        .c2p-content { padding: 18px 18px 0 18px; }
+        .c2p-meta { gap: 7px; margin-bottom: 10px; flex-wrap: nowrap; }
+        .c2p-idx { height: 28px; padding: 0 10px; font-size: 16px; }
+        .c2p-pill { height: 28px; padding: 0 10px; font-size: 14px; max-width: 170px; overflow: hidden; text-overflow: ellipsis; }
+        .c2p-title { font-size: 26px; }
+        .c2p-text {
+          font-size: 16px;
+          margin-top: 7px;
+          line-height: 1.38;
+          white-space: normal;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+        }
+        .c2p-bottom { bottom: 16px; left: 18px; right: 18px; padding-top: 0; }
+        .c2p-actions { gap: 8px; }
+        .c2p-action-btn { width: 38px; }
+        .c2p-action-btn .c2p-svg { width: 17px; height: 17px; }
+        .c2p-view-more { font-size: 16px; padding-left: 6px; }
+        .c2p-view-more .c2p-svg { width: 16px; height: 16px; }
+        .c2p-circle1 { width: 92px; top: -8px; right: -8px; }
+        .c2p-circle2 { width: 76px; top: 0px; right: 0px; }
+        .c2p-circle3 { width: 60px; top: 8px; right: 8px; }
+        .c2p-circle4 { width: 46px; top: 15px; right: 15px; }
+        .c2p-circle5 { width: 34px; top: 21px; right: 21px; }
+        .c2p-circle5 .c2p-svg { width: 17px; height: 17px; }
+      }
+
+      /* ===== Case 02 沉浸式大屏 iframe 预览抽屉 & 产品详情弹窗 ===== */
+      body.c2m-open { overflow: hidden; }
+      .c2m-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 220;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        background: rgba(2, 16, 11, 0.78);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        font-family: "Inter Tight", "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      .c2m-backdrop.is-open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .c2m-backdrop[hidden] { display: none; }
+
+      .c2m-dialog {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(160deg, rgba(11, 43, 31, 0.96) 0%, rgba(5, 22, 16, 0.98) 100%);
+        border: 1px solid rgba(139, 224, 184, 0.34);
+        border-radius: 22px;
+        box-shadow:
+          0 32px 84px rgba(0, 0, 0, 0.64),
+          0 0 0 1px rgba(255, 255, 255, 0.06) inset,
+          0 0 60px -20px rgba(95, 216, 164, 0.32);
+        color: #effdf6;
+        overflow: hidden;
+        transform: translate3d(0, 18px, 0) scale(0.96);
+        transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .c2m-backdrop.is-open .c2m-dialog {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      .c2m-dialog--drawer {
+        width: 92vw;
+        height: 90vh;
+        max-width: 1680px;
+      }
+      .c2m-dialog--detail {
+        width: min(760px, 92vw);
+        max-height: 90vh;
+      }
+
+      .c2m-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 18px;
+        background: rgba(8, 32, 23, 0.90);
+        border-bottom: 1px solid rgba(139, 224, 184, 0.18);
+        flex: none;
+      }
+      .c2m-head-left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+      }
+      .c2m-idx {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 28px;
+        min-width: 38px;
+        padding: 0 9px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, #aef4d5, #47c993);
+        color: #07291c;
+        font-size: 12px;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        flex: none;
+      }
+      .c2m-head-text { min-width: 0; }
+      .c2m-title-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .c2m-title {
+        margin: 0;
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        color: #f4fff9;
+      }
+      .c2m-tag {
+        display: inline-flex;
+        align-items: center;
+        height: 21px;
+        padding: 0 8px;
+        border-radius: 999px;
+        background: rgba(139, 224, 184, 0.14);
+        border: 1px solid rgba(139, 224, 184, 0.28);
+        color: #a4f0cd;
+        font-size: 11px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .c2m-sub {
+        margin: 2px 0 0;
+        font-size: 12.5px;
+        color: rgba(214, 246, 232, 0.74);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .c2m-head-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex: none;
+      }
+      .c2m-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        height: 34px;
+        padding: 0 12px;
+        border-radius: 10px;
+        border: 1px solid rgba(139, 224, 184, 0.26);
+        background: rgba(255, 255, 255, 0.06);
+        color: #e9fff4;
+        font-size: 12.5px;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+      }
+      .c2m-btn:hover {
+        background: rgba(139, 224, 184, 0.18);
+        border-color: rgba(139, 224, 184, 0.52);
+      }
+      .c2m-btn:focus-visible { outline: 2px solid #8be0b8; outline-offset: 2px; }
+      .c2m-btn svg {
+        width: 14px;
+        height: 14px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2.1;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .c2m-btn--primary {
+        background: linear-gradient(135deg, #aef4d5 0%, #5fd8a4 55%, #2cae7d 100%);
+        border-color: rgba(255, 255, 255, 0.55);
+        color: #06281b;
+        font-weight: 800;
+        height: 42px;
+        padding: 0 20px;
+        font-size: 14px;
+        box-shadow: 0 12px 28px -8px rgba(71, 201, 147, 0.55);
+      }
+      .c2m-btn--primary:hover {
+        background: linear-gradient(135deg, #c6fce4 0%, #74e2b3 55%, #37bc89 100%);
+        border-color: #fff;
+        transform: translateY(-1px);
+      }
+      .c2m-close {
+        width: 34px;
+        padding: 0;
+        font-size: 20px;
+        line-height: 1;
+      }
+
+      /* iframe 主视口 + 加载骨架 */
+      .c2m-stage {
+        position: relative;
+        flex: 1 1 auto;
+        min-height: 0;
+        background: #071912;
+      }
+      .c2m-loader {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: radial-gradient(circle at 50% 45%, rgba(28, 92, 67, 0.35), rgba(5, 19, 14, 0.96) 72%);
+        color: #c2f5df;
+        font-size: 13.5px;
+        font-weight: 600;
+        transition: opacity 0.25s ease;
+        z-index: 2;
+      }
+      .c2m-loader.is-hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .c2m-spinner {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 3px solid rgba(139, 224, 184, 0.20);
+        border-top-color: #8be0b8;
+        animation: c2mSpin 0.8s linear infinite;
+      }
+      @keyframes c2mSpin { to { transform: rotate(360deg); } }
+      .c2m-iframe {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        display: block;
+        background: #fff;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      .c2m-iframe.is-ready { opacity: 1; }
+
+      /* 桌面产品详情弹窗正文 */
+      .c2m-detail-body {
+        padding: 22px 24px 24px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+      .c2m-meta-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .c2m-meta-box {
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(139, 224, 184, 0.16);
+      }
+      .c2m-meta-k {
+        display: block;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        color: rgba(173, 232, 206, 0.68);
+        text-transform: uppercase;
+      }
+      .c2m-meta-v {
+        display: block;
+        margin-top: 4px;
+        font-size: 13.5px;
+        font-weight: 800;
+        color: #f3fff9;
+      }
+      .c2m-section { margin-top: 18px; }
+      .c2m-section h3 {
+        margin: 0 0 8px;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.10em;
+        text-transform: uppercase;
+        color: #8be0b8;
+      }
+      .c2m-lead {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.65;
+        color: rgba(235, 255, 246, 0.90);
+      }
+      .c2m-lead + .c2m-lead { margin-top: 8px; color: rgba(210, 242, 228, 0.78); font-size: 13px; }
+      .c2m-cap-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .c2m-cap-card {
+        padding: 13px 14px;
+        border-radius: 14px;
+        background: rgba(139, 224, 184, 0.07);
+        border: 1px solid rgba(139, 224, 184, 0.18);
+      }
+      .c2m-cap-card b {
+        display: block;
+        font-size: 13.5px;
+        color: #e9fff5;
+        margin-bottom: 4px;
+      }
+      .c2m-cap-card span {
+        display: block;
+        font-size: 12.2px;
+        line-height: 1.5;
+        color: rgba(210, 242, 228, 0.78);
+      }
+      .c2m-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+      .c2m-detail-foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        flex-wrap: wrap;
+        padding: 16px 24px;
+        border-top: 1px solid rgba(139, 224, 184, 0.16);
+        background: rgba(6, 26, 18, 0.92);
+        flex: none;
+      }
+      .c2m-file-note {
+        font-size: 12px;
+        color: rgba(206, 240, 225, 0.72);
+        line-height: 1.45;
+      }
+      .c2m-file-note code {
+        color: #aef4d5;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 11.5px;
+      }
+      .c2m-foot-btns { display: flex; align-items: center; gap: 10px; }
+
+      @media (max-width: 820px) {
+        .c2m-backdrop { padding: 8px; }
+        .c2m-dialog--drawer { width: 96vw; height: 92vh; border-radius: 16px; }
+        .c2m-dialog--detail { width: 95vw; max-height: 92vh; border-radius: 18px; }
+        .c2m-header { padding: 12px 14px; gap: 10px; }
+        .c2m-sub { display: none; }
+        .c2m-btn .c2m-btn-label { display: none; }
+        .c2m-btn { padding: 0 9px; }
+        .c2m-meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .c2m-cap-grid { grid-template-columns: 1fr; }
+        .c2m-detail-body { padding: 16px; }
+        .c2m-detail-foot { padding: 14px 16px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .c2p-slot { transform: none !important; }
+        .c2p-glow { transform: none !important; }
+        .c2m-dialog { transform: none !important; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      html:not(.js) :is(.frame, .ui) { display: none; }
+      noscript p { padding: 2rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1 class="sr-only">I'M EASON.G</h1>
+      <div class="stage">
+        <div class="frame">
+          <img class="plate" alt="" src="assets/hero-studio.webp" decoding="async" fetchpriority="high">
+          <svg class="wm pre" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="hero-ink" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff"/>
+                <stop offset=".5" stop-color="#f1f5f3" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#d7e6de" stop-opacity=".28"/>
+              </linearGradient>
+            </defs>
+            <text x="14" y="214" textLength="1412" lengthAdjust="spacingAndGlyphs" fill="url(#hero-ink)">I'M EASON.G</text>
+          </svg>
+          <img class="cut" alt="" src="assets/hero-cut.webp" decoding="async">
+          <div class="badge pre" aria-hidden="true">
+            <img alt="">
+            <div class="card">
+              <h2>WORKER<br>CARD</h2>
+              <p class="yr">2026</p>
+              <p class="role">Data Factory // analysis</p>
+              <div class="ph"></div>
+              <div class="row"><span>NAME</span><b>EASON.G</b></div>
+              <div class="row"><span>FOCUS</span><b>Data Analysis</b></div>
+              <div class="row"><span>TG</span><b>@EASON.MOTION</b></div>
+              <div class="row"><span>EMAIL</span><b>Yigo_7878@163.com</b></div>
+            </div>
+            <div class="hit"></div>
+          </div>
+          <p class="script pre">business-data-analysis</p>
+          <video class="trans" muted playsinline preload="auto" aria-hidden="true"></video>
+          <img class="caseplate" alt="">
+          <div class="c2p-glow" aria-hidden="true"></div>
+          <div class="v5-mbase" aria-hidden="true"></div>
+          <div class="screen" aria-hidden="true">
+            <div class="case-gaze">
+              <img src="assets/gaze-frames/center.webp" alt="" width="1280" height="720">
+              <canvas hidden></canvas>
+            </div>
+            <video class="c2-video-intro" data-role="intro" poster="assets/gaze-frames/center.webp" muted playsinline preload="auto"></video>
+            <video class="c2-video-loop" data-role="loop" muted loop playsinline preload="auto"></video>
+            <p class="media-status" hidden>Preview unavailable<br><button type="button" class="media-retry" data-retry>重试</button></p>
+            <div class="flash"></div>
+          </div>
+          <button class="screen-hit case-only" type="button" aria-label="Next case" data-case-control></button>
+          <div class="c2p-layer" aria-label="项目成果展示">
+            <!-- 01 经营分析助手 -->
+            <div class="c2p-slot c2p-slot--01" data-project="baa">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="baa" aria-label="经营分析助手：彩妆经营分析 AI 实战顾问，点击进入沉浸式预览"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 6-7"/><path d="M15 8h3v3"/><path d="M19 3l.6 1.8L21.4 5.4l-1.8.6L19 7.8l-.6-1.8-1.8-.6 1.8-.6z" fill="#fff" stroke="none"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">01</span><span class="c2p-pill">AI 顾问 · RAG</span></div>
+                      <span class="c2p-title">经营分析助手</span>
+                      <span class="c2p-text">彩妆经营分析 AI 实战顾问</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="baa" aria-label="经营分析助手 打开预览">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="baa" aria-label="经营分析助手 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="baa" aria-label="经营分析助手 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="baa">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 02 经营测算沙盘 -->
+            <div class="c2p-slot c2p-slot--02" data-project="biz-simulator">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="biz-simulator" aria-label="经营测算沙盘：大促利润瀑布与盈亏平衡测算，点击进入沉浸式预览"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><rect x="7" y="10" width="3" height="6" rx="0.6"/><rect x="12" y="7" width="3" height="9" rx="0.6"/><rect x="17" y="12" width="3" height="4" rx="0.6"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">02</span><span class="c2p-pill">利润瀑布 · 离线</span></div>
+                      <span class="c2p-title">经营测算沙盘</span>
+                      <span class="c2p-text">大促利润瀑布与盈亏平衡测算</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="biz-simulator" aria-label="经营测算沙盘 打开预览">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="biz-simulator" aria-label="经营测算沙盘 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="biz-simulator" aria-label="经营测算沙盘 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="biz-simulator">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 03 透视画坊 -->
+            <div class="c2p-slot c2p-slot--03" data-project="chart-studio">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="chart-studio" aria-label="透视画坊：多维透视与离线 ECharts 工坊，点击进入沉浸式预览"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l6 4"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">03</span><span class="c2p-pill">拖拽透视 · 9图</span></div>
+                      <span class="c2p-title">透视画坊</span>
+                      <span class="c2p-text">多维透视与离线 ECharts 工坊</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="chart-studio" aria-label="透视画坊 打开预览">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="chart-studio" aria-label="透视画坊 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="chart-studio" aria-label="透视画坊 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="chart-studio">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 04 食见 -->
+            <div class="c2p-slot c2p-slot--04" data-project="shijian">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="shijian" aria-label="食见：按冰箱食材匹配菜谱与营养估算，点击进入沉浸式预览"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 13h16a8 8 0 0 1-16 0z" fill="#fff" fill-opacity="0.22"/><path d="M12 12c0-4 3-7 7-7-1 4-3 7-7 7z"/><path d="M12 12c0-3-2.5-5-5.5-5 .5 3 2.5 5 5.5 5z"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">04</span><span class="c2p-pill">356道菜谱 · 离线</span></div>
+                      <span class="c2p-title">食见</span>
+                      <span class="c2p-text">按冰箱食材匹配菜谱与营养估算</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="shijian" aria-label="食见 打开预览">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="shijian" aria-label="食见 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="shijian" aria-label="食见 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="shijian">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 05 贴数工坊 -->
+            <div class="c2p-slot c2p-slot--05" data-project="tieshu">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="tieshu" aria-label="贴数工坊：宽表拖拽生成带公式规范报表，点击查看详情与下载"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10M15 10v10"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">05</span><span class="c2p-pill">Electron · 74.5MB</span></div>
+                      <span class="c2p-title">贴数工坊</span>
+                      <span class="c2p-text">宽表拖拽生成带公式规范报表</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="tieshu" aria-label="贴数工坊 查看详情与下载">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="tieshu" aria-label="贴数工坊 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="tieshu" aria-label="贴数工坊 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="tieshu">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 06 Dashboard跑批 -->
+            <div class="c2p-slot c2p-slot--06" data-project="dashboard-runner">
+              <div class="c2p-float">
+                <div class="c2p-parent">
+                  <div class="c2p-card">
+                    <button class="c2p-card-hit" type="button" data-project="dashboard-runner" aria-label="Dashboard跑批：Windows 独立看板跑批工具，点击查看详情与下载"></button>
+                    <div class="c2p-logo" aria-hidden="true">
+                      <span class="c2p-circle c2p-circle1"></span>
+                      <span class="c2p-circle c2p-circle2"></span>
+                      <span class="c2p-circle c2p-circle3"></span>
+                      <span class="c2p-circle c2p-circle4"></span>
+                      <span class="c2p-circle c2p-circle5">
+                        <svg class="c2p-svg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M10 9l4 2.2-4 2.2z" fill="#fff" stroke="none"/></svg>
+                      </span>
+                    </div>
+                    <div class="c2p-glass"></div>
+                    <div class="c2p-content">
+                      <div class="c2p-meta"><span class="c2p-idx">06</span><span class="c2p-pill">桌面工具 · 96MB</span></div>
+                      <span class="c2p-title">Dashboard跑批</span>
+                      <span class="c2p-text">Windows 独立看板跑批工具</span>
+                    </div>
+                    <div class="c2p-bottom">
+                      <div class="c2p-actions">
+                        <button class="c2p-action-btn" type="button" data-project="dashboard-runner" aria-label="Dashboard跑批 查看详情与下载">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="dashboard-runner" aria-label="Dashboard跑批 查看详情">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                        </button>
+                        <button class="c2p-action-btn" type="button" data-project="dashboard-runner" aria-label="Dashboard跑批 更多操作">
+                          <svg class="c2p-svg" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>
+                        </button>
+                      </div>
+                      <button class="c2p-view-more" type="button" data-project="dashboard-runner">View more<svg class="c2p-svg" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <noscript><p>I'M EASON.G &mdash; Motion Design Portfolio</p></noscript>
+        <div class="v5-marquee v5-track1">
+            <div class="v5-item near w220"><div class="v5-mover" style="--dur:38s;--dl:-38s"><img src="assets/cloud-1.webp" alt=""><span class="txt">口径不统一？</span></div></div>
+            <div class="v5-item far w220"><div class="v5-mover" style="--dur:38s;--dl:-30.4s"><img src="assets/cloud-2.webp" alt=""><span class="txt">数据治理难？</span></div></div>
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:38s;--dl:-22.8s"><img src="assets/cloud-1.webp" alt=""><span class="txt">指标太多看不过来？</span></div></div>
+            <div class="v5-item far w275"><div class="v5-mover" style="--dur:38s;--dl:-15.2s"><img src="assets/cloud-2.webp" alt=""><span class="txt">取数全靠手工搬砖？</span></div></div>
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:38s;--dl:-7.6s"><img src="assets/cloud-1.webp" alt=""><span class="txt">跨部门对数扯皮？</span></div></div>
+        </div>
+        <div class="v5-marquee v5-track2">
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:48s;--dl:-48s"><img src="assets/cloud-2.webp" alt=""><span class="txt">异动原因查不出？</span></div></div>
+            <div class="v5-item far w275"><div class="v5-mover" style="--dur:48s;--dl:-36s"><img src="assets/cloud-1.webp" alt=""><span class="txt">周报月报写到秃头？</span></div></div>
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:48s;--dl:-24s"><img src="assets/cloud-2.webp" alt=""><span class="txt">业务方总说数据不准？</span></div></div>
+            <div class="v5-item far w275"><div class="v5-mover" style="--dur:48s;--dl:-12s"><img src="assets/cloud-1.webp" alt=""><span class="txt">数据分析响应太慢？</span></div></div>
+        </div>
+        <div class="v5-marquee v5-track3">
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:34s;--dl:-34s"><img src="assets/cloud-1.webp" alt=""><span class="txt">报表做了没人看？</span></div></div>
+            <div class="v5-item far w275"><div class="v5-mover" style="--dur:34s;--dl:-27.2s"><img src="assets/cloud-2.webp" alt=""><span class="txt">活动效果说不清？</span></div></div>
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:34s;--dl:-20.4s"><img src="assets/cloud-1.webp" alt=""><span class="txt">重复劳动占满全天？</span></div></div>
+            <div class="v5-item far w275"><div class="v5-mover" style="--dur:34s;--dl:-13.6s"><img src="assets/cloud-2.webp" alt=""><span class="txt">AI结论没人信？</span></div></div>
+            <div class="v5-item near w275"><div class="v5-mover" style="--dur:34s;--dl:-6.8s"><img src="assets/cloud-1.webp" alt=""><span class="txt">用户流失找不到抓手？</span></div></div>
+        </div>
+
+      </div>
+
+      <div class="ui">
+        <nav aria-label="Main navigation">
+          <button class="tag t1 pre" type="button">my studio</button>
+          <button class="tag t2 pre" type="button">portfolio</button>
+          <a class="tag t3 pre" href="#contacts">contacts</a>
+          <a class="tag t4 pre" href="#discuss">discuss a project</a>
+          <button class="logo case-only" type="button" aria-label="EASON.G — my studio" data-case-control>EASON.G</button>
+        </nav>
+        <svg class="wm m-only pre" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="mobile-ink" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff"/>
+              <stop offset=".5" stop-color="#f1f5f3" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#d7e6de" stop-opacity=".3"/>
+            </linearGradient>
+          </defs>
+          <text x="10" y="210" textLength="1420" lengthAdjust="spacingAndGlyphs" fill="url(#mobile-ink)">I'M EASON.G</text>
+        </svg>
+        <p class="script m-only pre" aria-hidden="true">business-data-analysis</p>
+        <div class="m-badge m-only"><div class="badge-unit"></div></div>
+        <p class="hint pre"><span class="hint-line" aria-hidden="true"></span>scroll into the work</p>
+        <div class="v5" aria-label="个人介绍与标签">
+          <section class="v5-tips" aria-label="个人介绍">
+            <p class="l1">深耕数据分析行业 <span class="hl">5年</span> 的</p>
+            <p class="l2"><strong>“表”哥</strong>，看我如何用数据 <span class="hl">“说话”</span></p>
+          </section>
+          <div class="v5-tags-top" role="group" aria-label="弹幕轨道占位"></div>
+          <div class="v5-tags-bottom" role="group" aria-label="弹幕轨道占位"></div>
+          <aside class="v5-card" aria-label="个人主张">
+            <span class="punches" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <p class="v5-card-lead">积极拥抱 <span class="v5-ac">AIGC</span> 之人</p>
+            <p class="v5-card-line">把重复交给机器，把精力留给创意与判断</p>
+          </aside>
+          <p class="v5-ai">3D 形象由 AI 生成</p>
+        </div>
+        <article class="ticket case-copy" aria-labelledby="case-title" aria-hidden="true">
+          <div class="punches" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h2 id="case-title"></h2>
+          <div class="rows"><p></p><p></p><p></p></div>
+          <p class="ticket-note" hidden></p>
+        </article>
+        <div class="desc" aria-hidden="true">
+          <p class="desc-key case-copy"></p>
+          <p class="desc-text case-copy"></p>
+          <p class="desc-num case-copy"></p>
+        </div>
+        <button class="nav-case prev case-only" type="button" data-case-control>
+          <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+          <span>previous <br>case</span>
+        </button>
+        <button class="nav-case next case-only" type="button" data-case-control>
+          <span class="circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span>next <br>case</span>
+        </button>
+        <p class="sr-only" role="status" id="case-status"></p>
+      </div>
+    </main>
+    <!-- Case 02 沉浸式大屏 iframe 预览抽屉 -->
+    <div class="c2m-backdrop" id="c2mDrawer" role="dialog" aria-modal="true" aria-labelledby="c2mDrawerTitle" hidden>
+      <div class="c2m-dialog c2m-dialog--drawer">
+        <header class="c2m-header">
+          <div class="c2m-head-left">
+            <span class="c2m-idx" id="c2mDrawerIdx">01</span>
+            <div class="c2m-head-text">
+              <div class="c2m-title-row">
+                <h2 class="c2m-title" id="c2mDrawerTitle">项目预览</h2>
+                <span class="c2m-tag" id="c2mDrawerTag"></span>
+              </div>
+              <p class="c2m-sub" id="c2mDrawerSub"></p>
+            </div>
+          </div>
+          <div class="c2m-head-actions">
+            <button class="c2m-btn" type="button" id="c2mReloadBtn" aria-label="重新加载预览">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <span class="c2m-btn-label">重新加载</span>
+            </button>
+            <a class="c2m-btn" id="c2mOpenNewBtn" href="#" target="_blank" rel="noopener noreferrer" aria-label="新窗口打开">
+              <svg viewBox="0 0 24 24"><path d="M14 3h7v7"/><path d="M10 14L21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+              <span class="c2m-btn-label">新窗口打开</span>
+            </a>
+            <button class="c2m-btn c2m-close" type="button" id="c2mDrawerClose" aria-label="关闭预览">×</button>
+          </div>
+        </header>
+        <div class="c2m-stage">
+          <div class="c2m-loader" id="c2mLoader">
+            <div class="c2m-spinner" aria-hidden="true"></div>
+            <span>正在加载交互工具…</span>
+          </div>
+          <iframe class="c2m-iframe" id="c2mIframe" title="项目交互预览" sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-modals" referrerpolicy="same-origin"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Case 02 桌面端产品详情与下载弹窗 -->
+    <div class="c2m-backdrop" id="c2mDetail" role="dialog" aria-modal="true" aria-labelledby="c2mDetailTitle" hidden>
+      <div class="c2m-dialog c2m-dialog--detail">
+        <header class="c2m-header">
+          <div class="c2m-head-left">
+            <span class="c2m-idx" id="c2mDetailIdx">05</span>
+            <div class="c2m-head-text">
+              <div class="c2m-title-row">
+                <h2 class="c2m-title" id="c2mDetailTitle">桌面应用</h2>
+                <span class="c2m-tag" id="c2mDetailTag"></span>
+              </div>
+              <p class="c2m-sub" id="c2mDetailSub"></p>
+            </div>
+          </div>
+          <div class="c2m-head-actions">
+            <button class="c2m-btn c2m-close" type="button" id="c2mDetailClose" aria-label="关闭详情">×</button>
+          </div>
+        </header>
+        <div class="c2m-detail-body" id="c2mDetailBody"></div>
+        <footer class="c2m-detail-foot">
+          <div class="c2m-file-note" id="c2mDetailFileNote"></div>
+          <div class="c2m-foot-btns">
+            <button class="c2m-btn" type="button" id="c2mDetailFootClose">返回列表</button>
+            <a class="c2m-btn c2m-btn--primary" id="c2mDownloadBtn" href="#" download>
+              <svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+              <span>下载 Windows 安装包（.exe）</span>
+            </a>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <p class="toast" role="status" aria-live="polite" hidden></p>
+    <script src="case-gaze.js"></script>
+    <script>
+      const $ = (selector) => document.querySelector(selector);
+      const $$ = (selector) => [...document.querySelectorAll(selector)];
+      const root = document.documentElement;
+      const { body } = document;
+      const stage = $(".stage");
+      const frame = $(".frame");
+      const plate = $(".plate");
+      const cut = $(".cut");
+      const caseplate = $(".caseplate");
+      const trans = $(".trans");
+      const screen = $(".screen");
+      const flash = $(".flash");
+      const caseGazeEl = $(".screen > .case-gaze");
+      const case02VideoIntro = $(".screen > video.c2-video-intro");
+      const case02VideoLoop = $(".screen > video.c2-video-loop");
+      const previews = [caseGazeEl, case02VideoIntro];
+      const mediaStatus = $(".media-status");
+      const caseStatus = $("#case-status");
+      const ticket = $(".ticket");
+      const title = $("#case-title");
+      const rows = $$(".rows p");
+      const desc = $(".desc");
+      const descLines = $$(".desc p");
+      const prev = $(".prev");
+      const next = $(".next");
+      const studio = $(".t1");
+      const portfolio = $(".t2");
+      const mobile = matchMedia("(max-width: 820px)");
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+      const gaze = createCaseGaze(previews[0], reduce);
+
+      const CASEPLATE_V5 = "assets/caseplate-v5.webp";
+      const BADGE_SRC = "assets/badge-v5.webp";
+      const diveSource = "assets/hero-dive-seedance.mp4";
+      const cases = [
+        {
+          title: "积极拥抱 [AIGC]之人", rows: ["EASON.G", "AI 时代个人主张", "2026"],
+          key: "// eason.g", text: "一位在数据分析行业深耕5年的“表”哥，看我如何用数据“说话”。",
+          v5: true, danmaku: true, gaze: true, card: "ticket", ticketKeepTips: true,
+          ticketNote: "把重复交给机器🤖，  把精力留给创意与判断🤔"
+        },
+        {
+          file: "case02-main-v1.mp4",
+          introFile: "assets/case02-intro.mp4",
+          loopFile: "assets/case02-float-loop.mp4",
+          local: true, title: "项目成果展示", rows: ["EASON.G", "AI 实战作品", "2026"],
+          key: "// case 02", text: "AI 实战与桌面工具矩阵",
+          card: "none", v5: true, danmaku: false, gaze: false, case02: true, layout: "v5",
+          transitionStyle: "dualSeamlessLoop", ejectAtSec: 2.8
+        }
+      ];
+
+      const badge = $(".badge");
+      badge.querySelector("img").src = BADGE_SRC;
+      $(".badge-unit").append(badge.cloneNode(true));
+      const badges = $$(".badge");
+      const currentYear = String(new Date().getFullYear());
+      for (const yearNode of $$(".yr")) yearNode.textContent = currentYear;
+      const marks = $$(".wm");
+      const scripts = $$(".script");
+
+      const ease = "cubic-bezier(.2,.8,.2,1)";
+      const exitEase = "cubic-bezier(.5,0,.75,0)";
+      const animations = new Map();
+      const sways = new Map();
+      const swings = new Map();
+      let scene = "hero";
+      let poseMode = "hero";
+      let index = 0;
+      let busy = false;
+      let entered = false;
+      let wantedVideo = -1;
+      let swapSeq = 0;
+      let c2ActiveStage = "intro"; // intro | loop
+      let c2RelayCleanup = null;
+      let c2LoopRevealCleanup = null;
+      let c2GazeHideCleanup = null;
+
+      function animate(node, frames, duration, options = {}) {
+        animations.get(node)?.cancel();
+        if (reduce.matches || !node.animate) return Promise.resolve(false);
+        const animation = node.animate(frames, { duration, fill: "both", easing: ease, ...options });
+        animations.set(node, animation);
+        return animation.finished.then(() => {
+          if (animations.get(node) === animation) animations.delete(node);
+          animation.cancel();
+          return true;
+        }, (error) => {
+          if (animations.get(node) === animation) animations.delete(node);
+          if (error.name !== "AbortError") console.error("Scene animation failed.", error);
+          return false;
+        });
+      }
+
+      const wait = (ms) => reduce.matches ? Promise.resolve() : new Promise((resolve) => setTimeout(resolve, ms));
+
+      function currentPose(node) {
+        const { opacity, transform, clipPath } = getComputedStyle(node);
+        return { opacity, transform, clipPath };
+      }
+
+      const CASE_SCREEN_X = 453.85;
+      const CASE_SCREEN_Y = 385.18;
+      const CASE_SCREEN_W = 531.27;
+      const CASE_SCREEN_H = 368.27;
+      const CASE_SCREEN_CX = 719.48;
+      const CASE_SCREEN_CY = 569.32;
+
+      function mobileLaptopMetrics() {
+        const w = innerWidth;
+        const h = innerHeight;
+        const screenRatio = CASE_SCREEN_H / CASE_SCREEN_W;
+        const isLandscapeShort = h <= 500;
+        const targetW = Math.min(w - 56, isLandscapeShort ? 220 : 304, Math.floor((h * (isLandscapeShort ? 0.28 : 0.24)) / screenRatio));
+        const screenH = targetW * screenRatio;
+        const screenTop = isLandscapeShort ? Math.max(58, Math.round(h * 0.13)) : Math.max(66, Math.min(78, Math.round(h * 0.085)));
+        const s = targetW / CASE_SCREEN_W;
+        const x = w / 2 - (CASE_SCREEN_X + CASE_SCREEN_W / 2) * s;
+        const y = screenTop - CASE_SCREEN_Y * s;
+        return { w, h, isLandscapeShort, targetW, screenH, screenTop, s, x, y };
+      }
+
+      function layoutV5Mobile() {
+        const m = mobileLaptopMetrics();
+        const tips = $(".v5-tips");
+        const topCl = $(".v5-tags-top");
+        const botCl = $(".v5-tags-bottom");
+        const ai = $(".v5-ai");
+        const navRect = prev.getBoundingClientRect();
+        const arrowTop = navRect.top > m.h * 0.45 ? navRect.top : m.h - 72;
+        const mbaseBottom = m.screenTop + m.screenH + (m.isLandscapeShort ? 8 : 10);
+        const aiH = ai.offsetHeight;
+        const tipH = tips.offsetHeight;
+        const topH = topCl.offsetHeight;
+        const bottomH = botCl.offsetHeight;
+        const available = Math.max(0, arrowTop - mbaseBottom - 10);
+        let gap = (available - (aiH + tipH + topH + bottomH)) / 5;
+        gap = Math.max(4, Math.min(20, gap));
+        const aiTop = mbaseBottom + gap;
+        const tipsTop = aiTop + aiH + gap;
+        const topTop = tipsTop + tipH + gap;
+        const botTop = topTop + topH + gap;
+        root.style.setProperty("--v5m-ai-top", `${aiTop}px`);
+        root.style.setProperty("--v5m-tips-top", `${tipsTop}px`);
+        root.style.setProperty("--v5m-topcluster-top", `${topTop}px`);
+        root.style.setProperty("--v5m-bottomcluster-top", `${botTop}px`);
+        return m;
+      }
+
+      function layoutCase02Mobile() {
+        const m = mobileLaptopMetrics();
+        const { w, h, isLandscapeShort, screenH, screenTop, s, x, y } = m;
+
+        const navRect = prev.getBoundingClientRect();
+        const navTop = navRect.top > h * 0.45 ? navRect.top : h - 72;
+        const mbaseBottom = screenTop + screenH + (isLandscapeShort ? 8 : 10);
+        const cardsZoneTop = mbaseBottom + (isLandscapeShort ? 8 : 14);
+        const zoneH = Math.max(96, navTop - 12 - cardsZoneTop);
+
+        // 设置独立滚动容器 .c2p-layer 的 frame 坐标（严格卡在 MacBook 下方与翻页按钮上方）
+        c2pLayer.style.setProperty("--c2m-zone-l", `${((0 - x) / s).toFixed(1)}px`);
+        c2pLayer.style.setProperty("--c2m-zone-t", `${((cardsZoneTop - y) / s).toFixed(1)}px`);
+        c2pLayer.style.setProperty("--c2m-zone-w", `${(w / s).toFixed(1)}px`);
+        c2pLayer.style.setProperty("--c2m-zone-h", `${(zoneH / s).toFixed(1)}px`);
+
+        const cols = (w >= 620 && isLandscapeShort) ? 3 : 2;
+        const rows = Math.ceil(6 / cols);
+        const sidePad = 14;
+        const colGap = 10;
+        const rowGap = 10;
+        const cardW = Math.floor((Math.min(w, cols === 3 ? 760 : 540) - sidePad * 2 - colGap * (cols - 1)) / cols);
+        const gridW = cardW * cols + colGap * (cols - 1);
+        const gridL = (w - gridW) / 2;
+        // 若容器足够高则等比铺满免滚动；若矮屏/横屏则保持舒适可读高度并在 .c2p-layer 内顺滑滚动
+        const fitCardH = Math.floor((zoneH - rowGap * (rows - 1) - 8) / rows);
+        const cardH = fitCardH >= 114 ? Math.min(148, fitCardH) : 118;
+        const totalCardsH = cardH * rows + rowGap * (rows - 1);
+        const needsScroll = totalCardsH > zoneH - 4;
+        const padTop = needsScroll ? 4 : Math.max(0, (zoneH - totalCardsH) / 2);
+
+        const fw = cardW / s;
+        const fh = cardH / s;
+        const originX = CASE_SCREEN_CX - ((0 - x) / s);
+        const originY = CASE_SCREEN_CY - ((cardsZoneTop - y) / s);
+
+        const slots = $$(".c2p-slot");
+        slots.forEach((slot, idx) => {
+          const col = idx % cols;
+          const row = Math.floor(idx / cols);
+          const cl = gridL + col * (cardW + colGap);
+          const ct = padTop + row * (cardH + rowGap);
+          const fl = cl / s;
+          const ft = ct / s;
+          slot.style.setProperty("--c2m-l", `${fl.toFixed(1)}px`);
+          slot.style.setProperty("--c2m-t", `${ft.toFixed(1)}px`);
+          slot.style.setProperty("--c2m-w", `${fw.toFixed(1)}px`);
+          slot.style.setProperty("--c2m-h", `${fh.toFixed(1)}px`);
+          slot.style.setProperty("--c2p-dx", `${(originX - (fl + fw / 2)).toFixed(1)}px`);
+          slot.style.setProperty("--c2p-dy", `${(originY - (ft + fh / 2)).toFixed(1)}px`);
+        });
+        return { s, x, y };
+      }
+
+      function place(mode) {
+        poseMode = mode;
+        const w = innerWidth;
+        const h = innerHeight;
+        const isMobile = mobile.matches;
+        const unit = Math.min(w / 1440, h / 900);
+        const cover = Math.max(w / 1440, h / 810);
+        const isCase = mode === "case";
+        let s, x, y;
+        if (isMobile) {
+          root.style.setProperty("--mbs", $(".m-badge").offsetWidth / 582);
+          root.style.setProperty("--th", `${ticket.offsetHeight}px`);
+          if (isCase && !!cases[index]?.case02) {
+            const layout = layoutCase02Mobile();
+            s = layout.s;
+            x = layout.x;
+            y = layout.y;
+          } else if (isCase && !!cases[index]?.v5) {
+            const layout = layoutV5Mobile();
+            s = layout.s;
+            x = layout.x;
+            y = layout.y;
+          } else if (isCase) {
+            const navTop = prev.getBoundingClientRect().top;
+            const textBottom = desc.offsetTop + Math.max(60, desc.offsetHeight);
+            const fit = (navTop - 22 - textBottom - 14) / (762 - 95);
+            s = Math.min((w - 28) / 905, Math.max(.12, fit));
+            x = w / 2 - 720 * s;
+            y = navTop - 22 - 762 * s;
+          } else {
+            s = Math.min(w / 650, .62 * h / 810);
+            x = w / 2 - 805 * s;
+            y = h - 790 * s;
+          }
+        } else {
+          if (isCase) {
+            const top = 66 * unit;
+            // In tall desktop windows, keep the full chassis and the left-hand copy in view.
+            const fit = Math.min((h - top - 28 * unit) / (762 - 79),
+              (w - 24 * unit) / 1132, (w - 416 * unit) / 894.4);
+            s = Math.min(cover, fit);
+            y = fit >= cover ? Math.min(0, Math.max(h - 810 * s, top - 79 * s)) : top - 79 * s;
+          } else {
+            s = cover;
+            y = 0;
+          }
+          x = (w - 1440 * s) / 2;
+        }
+
+        frame.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
+        frame.classList.toggle("m-fade", isMobile);
+        frame.classList.toggle("d-fade", !isMobile);
+        frame.classList.toggle("fit-case", !isMobile && isCase && s < cover);
+        frame.classList.toggle("m-case", isCase);
+        stage.classList.toggle("m-case", isCase);
+
+        if (!isMobile && !isCase) {
+          const vl = Math.max(0, -x / s);
+          const vr = Math.min(1440, (w - x) / s);
+          const vb = Math.min(810, (h - y) / s);
+          const pad = 18 / s;
+          marks[0].style.left = `${vl + .6 * pad}px`;
+          marks[0].style.width = `${vr - vl - 1.2 * pad}px`;
+          badge.style.left = `${Math.min(986, vr - pad - 417)}px`;
+          badge.style.top = `${Math.min(-165, vb - 56 / s - 935)}px`;
+          scripts[0].style.left = `${vl + pad + 70}px`;
+        }
+      }
+
+      function refit() {
+        frame.classList.remove("glide");
+        if (!mobile.matches) {
+          for (const zp of ["--c2m-zone-l", "--c2m-zone-t", "--c2m-zone-w", "--c2m-zone-h"]) {
+            c2pLayer?.style.removeProperty(zp);
+          }
+          for (const slot of c2pSlots) {
+            for (const prop of ["--c2m-l", "--c2m-t", "--c2m-w", "--c2m-h", "--c2p-dx", "--c2p-dy"]) {
+              slot.style.removeProperty(prop);
+            }
+          }
+        }
+        place(poseMode);
+      }
+
+      function glide(mode, duration) {
+        root.style.setProperty("--glide", `${duration}ms`);
+        frame.classList.toggle("glide", !reduce.matches);
+        place(mode);
+      }
+
+      function stopBadges() {
+        for (const animation of [...sways.values(), ...swings.values()]) animation.cancel();
+        sways.clear();
+        swings.clear();
+      }
+
+      function sway(node) {
+        if (reduce.matches || !node.animate || sways.has(node) || poseMode !== "hero") return;
+        sways.set(node, node.animate([
+          { transform: "rotate(-1.1deg)" }, { transform: "rotate(1.1deg)" }
+        ], { duration: 3200, iterations: Infinity, direction: "alternate", easing: "ease-in-out" }));
+      }
+
+      function dropBadge(node, duration, delay, first) {
+        animate(node, [
+          { opacity: 0, transform: `translateY(-${first ? 120 : 110}%) rotate(${first ? 8 : 6}deg)` },
+          { opacity: 1, transform: `translateY(0) rotate(${first ? -3 : -2}deg)`, offset: first ? .6 : .7 },
+          ...(first ? [{ transform: "rotate(1.6deg)", offset: .8 }] : []),
+          { opacity: 1, transform: "rotate(0)" }
+        ], duration, { delay }).then((finished) => {
+          if (finished && !body.classList.contains("hero-away")) sway(node);
+        });
+      }
+
+      function reveal(withMotion = true) {
+        if (entered) return;
+        entered = true;
+        root.setAttribute("data-in", "");
+        if (!withMotion || reduce.matches) return;
+        $$(".tag").forEach((tag, i) => animate(tag, [
+          { opacity: 0, transform: "translateY(-40px) rotate(-4deg)" }, { opacity: 1, transform: "none" }
+        ], 700, { delay: 120 + i * 80, easing: "cubic-bezier(.3,1.5,.5,1)" }));
+        marks.forEach((mark) => animate(mark, [
+          { opacity: 0, transform: "translateY(60px)", clipPath: "inset(100% 0 0 0)" },
+          { opacity: 1, transform: "none", clipPath: "inset(0)" }
+        ], 1100, { delay: 260 }));
+        writeScript(900, 1050);
+        badges.forEach((node) => dropBadge(node, 1500, 700, true));
+        animate($(".hint"), [{ opacity: 0 }, { opacity: .85 }], 600, { delay: 1800 });
+      }
+
+      function writeScript(duration, delay) {
+        scripts.forEach((node) => animate(node, [
+          { opacity: 0, clipPath: "inset(0 100% 0 0)" }, { opacity: 1, clipPath: "inset(0)" }
+        ], duration, { delay, easing: "cubic-bezier(.5,0,.3,1)" }));
+      }
+
+      function heroOut() {
+        reveal(false);
+        const nodes = [...marks, ...scripts, ...badges];
+        const poses = nodes.map(currentPose);
+        stopBadges();
+        body.classList.add("hero-away");
+        nodes.forEach((node, i) => {
+          const pose = poses[i];
+          const transform = marks.includes(node) ? "translateY(-40px)"
+            : badges.includes(node) ? "translateY(-110%) rotate(-6deg)" : pose.transform;
+          animate(node, [pose, { ...pose, opacity: 0, transform }], 380, { easing: exitEase });
+        });
+      }
+
+      function heroIn() {
+        body.classList.remove("hero-away");
+        marks.forEach((node) => animate(node, [
+          { opacity: 0, transform: "translateY(40px)" }, { opacity: 1, transform: "none" }
+        ], 700));
+        writeScript(700, 250);
+        badges.forEach((node) => dropBadge(node, 1100, 0, false));
+      }
+
+      function prepareDive() {
+        if (!reduce.matches && !trans.hasAttribute("src")) trans.src = diveSource;
+      }
+
+      function tryDive() {
+        if (reduce.matches || trans.readyState < HTMLMediaElement.HAVE_CURRENT_DATA || trans.seeking) {
+          return Promise.resolve(false);
+        }
+
+        return new Promise((resolve) => {
+          let settled = false;
+          const timeout = setTimeout(() => {
+            console.warn("Laptop dive stalled; showing the static scene.");
+            finish(false);
+          }, 3800);
+          function finish(played) {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timeout);
+            trans.removeEventListener("ended", ended);
+            trans.removeEventListener("error", failed);
+            reduce.removeEventListener("change", motionChanged);
+            trans.pause();
+            resolve(played);
+          }
+          const ended = () => finish(true);
+          const failed = () => finish(false);
+          const motionChanged = (event) => { if (event.matches) finish(false); };
+          trans.addEventListener("ended", ended);
+          trans.addEventListener("error", failed);
+          reduce.addEventListener("change", motionChanged);
+          trans.play().then(async () => {
+            if (settled) return;
+            trans.style.opacity = 1;
+            glide("case", 1450);
+            await animate(trans, [{ opacity: 0 }, { opacity: 1 }], 240);
+            if (!settled) {
+              plate.style.visibility = "hidden";
+              cut.style.opacity = 0;
+            }
+          }, (error) => {
+            if (!settled) console.warn("Could not play the laptop dive.", error);
+            finish(false);
+          });
+        });
+      }
+
+      async function staticDive() {
+        place("case");
+        caseplate.style.opacity = 1;
+        const { opacity } = getComputedStyle(cut);
+        cut.style.opacity = 0;
+        animate(cut, [{ opacity }, { opacity: 0 }], 260);
+        await animate(caseplate, [{ opacity: 0 }, { opacity: 1 }], 500);
+      }
+
+      function ensureVideoSrc(video, src, preload = "auto") {
+        if (!video || !src) return;
+        video.preload = preload;
+        if (video.dataset.src !== src) {
+          video.src = src;
+          video.dataset.src = src;
+          video.load();
+        }
+      }
+
+      function waitVideoFrame(video, timeoutMs = 350) {
+        if (!video) return Promise.resolve(false);
+        if (video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) return Promise.resolve(true);
+        return new Promise((resolve) => {
+          let done = false;
+          const finish = (ok) => {
+            if (done) return;
+            done = true;
+            clearTimeout(timer);
+            video.removeEventListener("loadeddata", onOk);
+            video.removeEventListener("canplay", onOk);
+            video.removeEventListener("error", onErr);
+            resolve(ok);
+          };
+          const onOk = () => finish(true);
+          const onErr = () => finish(false);
+          const timer = setTimeout(() => finish(video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA), timeoutMs);
+          video.addEventListener("loadeddata", onOk);
+          video.addEventListener("canplay", onOk);
+          video.addEventListener("error", onErr);
+        });
+      }
+
+      function primeCase(i, preload = "auto") {
+        if (i === 0) {
+          gaze.prepare();
+          return;
+        }
+        const item = cases[i];
+        if (!item) return;
+        if (item.case02 && item.introFile && item.loopFile) {
+          ensureVideoSrc(case02VideoIntro, item.introFile, preload);
+          ensureVideoSrc(case02VideoLoop, item.loopFile, preload);
+          return;
+        }
+        const video = previews[i];
+        if (!video) return;
+        ensureVideoSrc(video, item.file, preload);
+      }
+
+      function previewFailed(i, error) {
+        if (!cases[i]) return;
+        console.warn(`Could not play ${cases[i].title}.`, error);
+        if (i !== wantedVideo) return;
+        mediaStatus.hidden = false;
+        caseStatus.textContent = `${cases[i].title}. Preview unavailable.`;
+      }
+
+      // Case 02 三卡弹射同步控制器：与 case02-main-v1.mp4 人物漂浮时机 (2.8s) 精准同步，
+      // 落位后进入轻柔微呼吸并开放 3D 悬停交互，tailLoop 尾部循环时绝不重弹或闪烁。
+      const c2pLayer = $(".c2p-layer");
+      const c2pGlow = $(".c2p-glow");
+      const c2pSlots = $$(".c2p-slot");
+      let c2pState = "idle"; // idle | armed | ejected | settled
+      let c2pCleanup = null;
+      let c2pFallbackTimer = 0;
+      let c2pSettleTimers = [];
+
+      function clearC2Watchers() {
+        if (c2pCleanup) { c2pCleanup(); c2pCleanup = null; }
+        clearTimeout(c2pFallbackTimer);
+        c2pFallbackTimer = 0;
+      }
+
+      function clearC2SettleTimers() {
+        for (const t of c2pSettleTimers) clearTimeout(t);
+        c2pSettleTimers = [];
+      }
+
+      function resetC2Projects() {
+        clearC2Watchers();
+        clearC2SettleTimers();
+        c2pState = "idle";
+        c2pLayer?.classList.remove("is-ejected");
+        c2pGlow?.classList.remove("is-glow-on");
+        for (const slot of c2pSlots) slot.classList.remove("is-settled");
+      }
+
+      function ejectC2Projects() {
+        if (c2pState === "ejected" || c2pState === "settled") return;
+        if (scene !== "case" || !cases[index]?.case02) return;
+        clearC2Watchers();
+        clearC2SettleTimers();
+        c2pGlow?.classList.add("is-glow-on");
+        c2pLayer?.classList.add("is-ejected");
+        if (reduce.matches) {
+          for (const slot of c2pSlots) slot.classList.add("is-settled");
+          c2pState = "settled";
+          return;
+        }
+        c2pState = "ejected";
+        const delays = [0, 140, 280, 70, 210, 350];
+        c2pSlots.forEach((slot, idx) => {
+          const ms = delays[idx] + 880;
+          const timer = setTimeout(() => {
+            if (c2pState !== "ejected" && c2pState !== "settled") return;
+            slot.classList.add("is-settled");
+            if (idx === c2pSlots.length - 1) c2pState = "settled";
+          }, ms);
+          c2pSettleTimers.push(timer);
+        });
+      }
+
+      function armC2Projects(video, ejectAt = 2.8) {
+        resetC2Projects();
+        c2pState = "armed";
+        if (reduce.matches) {
+          ejectC2Projects();
+          return;
+        }
+        // 强制回流确保重新进入 Case 02 时能完整从视频笔记本位置再次弹射
+        void c2pLayer?.offsetWidth;
+        const listeners = [];
+        let active = true;
+        let vfcId = 0;
+        const on = (target, type, fn) => { target.addEventListener(type, fn); listeners.push([target, type, fn]); };
+        c2pCleanup = () => {
+          active = false;
+          if (vfcId && typeof video.cancelVideoFrameCallback === "function") {
+            try { video.cancelVideoFrameCallback(vfcId); } catch {}
+            vfcId = 0;
+          }
+          for (const [t, ty, fn] of listeners) t.removeEventListener(ty, fn);
+        };
+        const check = (mediaTime) => {
+          if (!active || c2pState !== "armed") return false;
+          if (mediaTime >= ejectAt) { ejectC2Projects(); return true; }
+          return false;
+        };
+        const rvfc = video.requestVideoFrameCallback;
+        if (typeof rvfc === "function") {
+          const tick = (now, metadata) => {
+            vfcId = 0;
+            if (!active || c2pState !== "armed") return;
+            if (!check(metadata.mediaTime)) vfcId = video.requestVideoFrameCallback(tick);
+          };
+          vfcId = video.requestVideoFrameCallback(tick);
+        }
+        on(video, "timeupdate", () => check(video.currentTime));
+        on(video, "ended", () => ejectC2Projects());
+        // 安全兜底：防止浏览器自动播放受限或加载慢导致卡片长期隐藏
+        c2pFallbackTimer = setTimeout(() => ejectC2Projects(), Math.round(ejectAt * 1000) + 450);
+      }
+
+      function clearC2GazeHide() {
+        if (c2GazeHideCleanup) {
+          c2GazeHideCleanup();
+          c2GazeHideCleanup = null;
+        }
+      }
+
+      function clearC2LoopReveal() {
+        if (c2LoopRevealCleanup) {
+          c2LoopRevealCleanup();
+          c2LoopRevealCleanup = null;
+        }
+      }
+
+      function clearC2Relay() {
+        if (c2RelayCleanup) {
+          c2RelayCleanup();
+          c2RelayCleanup = null;
+        }
+      }
+
+      function resetCase02Videos() {
+        clearC2Relay();
+        clearC2LoopReveal();
+        clearC2GazeHide();
+        for (const v of [case02VideoIntro, case02VideoLoop]) {
+          if (!v) continue;
+          v.pause();
+          v.classList.remove("active");
+          v.style.opacity = "";
+          if (v.readyState >= HTMLMediaElement.HAVE_METADATA) {
+            try { v.currentTime = 0; } catch {}
+          }
+        }
+        c2ActiveStage = "intro";
+      }
+
+      function switchToC2Loop(autoPlay = true) {
+        if (c2ActiveStage === "loop" && case02VideoLoop.classList.contains("active")) return;
+        if (scene !== "case" || !cases[index]?.case02) return;
+        clearC2Relay();
+        clearC2LoopReveal();
+        const seq = swapSeq;
+        c2ActiveStage = "loop";
+
+        if (case02VideoLoop.readyState >= HTMLMediaElement.HAVE_METADATA && case02VideoLoop.currentTime > 0.2 && case02VideoLoop.paused) {
+          try { case02VideoLoop.currentTime = 0; } catch {}
+        }
+
+        const revealLoop = () => {
+          clearC2LoopReveal();
+          if (seq !== swapSeq || c2ActiveStage !== "loop" || scene !== "case" || !cases[index]?.case02) return;
+          case02VideoLoop.style.opacity = "1";
+          case02VideoLoop.classList.add("active");
+          case02VideoIntro.pause();
+          case02VideoIntro.classList.remove("active");
+          case02VideoIntro.style.opacity = "";
+        };
+
+        const shouldPlay = autoPlay && !reduce.matches && !(typeof c2mOpen !== "undefined" && c2mOpen);
+
+        // 若 loop 首帧尚未就绪或仍在起播缓冲，先保持 intro 尾帧托底可见，避免闪黑
+        if (!shouldPlay) {
+          if (case02VideoLoop.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+            revealLoop();
+          } else {
+            const onReady = () => revealLoop();
+            case02VideoLoop.addEventListener("loadeddata", onReady, { once: true });
+            c2LoopRevealCleanup = () => case02VideoLoop.removeEventListener("loadeddata", onReady);
+          }
+          return;
+        }
+
+        let revealed = false;
+        let vfcId = 0;
+        const listeners = [];
+        const on = (t, ty, fn) => { t.addEventListener(ty, fn); listeners.push([t, ty, fn]); };
+        const doneReveal = () => {
+          if (revealed) return;
+          revealed = true;
+          revealLoop();
+        };
+        c2LoopRevealCleanup = () => {
+          if (vfcId && typeof case02VideoLoop.cancelVideoFrameCallback === "function") {
+            try { case02VideoLoop.cancelVideoFrameCallback(vfcId); } catch {}
+            vfcId = 0;
+          }
+          for (const [t, ty, fn] of listeners) t.removeEventListener(ty, fn);
+        };
+
+        on(case02VideoLoop, "playing", () => {
+          if (case02VideoLoop.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) doneReveal();
+        });
+        on(case02VideoLoop, "loadeddata", () => {
+          if (!case02VideoLoop.paused) doneReveal();
+        });
+        if (typeof case02VideoLoop.requestVideoFrameCallback === "function") {
+          vfcId = case02VideoLoop.requestVideoFrameCallback(() => {
+            vfcId = 0;
+            doneReveal();
+          });
+        }
+
+        case02VideoLoop.play().catch((err) => {
+          if (err.name !== "AbortError") console.warn("Case 02 loop playback failed.", err);
+          if (case02VideoLoop.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) doneReveal();
+        });
+      }
+
+      function armC2Relay(videoIntro, videoLoop) {
+        clearC2Relay();
+        if (!videoIntro || !videoLoop) return;
+        const listeners = [];
+        let active = true;
+        let vfcId = 0;
+        const on = (target, type, fn) => { target.addEventListener(type, fn); listeners.push([target, type, fn]); };
+        c2RelayCleanup = () => {
+          active = false;
+          if (vfcId && typeof videoIntro.cancelVideoFrameCallback === "function") {
+            try { videoIntro.cancelVideoFrameCallback(vfcId); } catch {}
+            vfcId = 0;
+          }
+          for (const [t, ty, fn] of listeners) t.removeEventListener(ty, fn);
+        };
+        const checkTime = (mediaTime) => {
+          if (!active || c2ActiveStage !== "intro" || videoIntro.seeking) return;
+          const dur = videoIntro.duration;
+          if (!isFinite(dur) || dur <= 0) return;
+          if (mediaTime >= dur - 0.04) {
+            switchToC2Loop(!(typeof c2mOpen !== "undefined" && c2mOpen));
+          }
+        };
+        on(videoIntro, "ended", () => {
+          if (!active || videoIntro.seeking) return;
+          switchToC2Loop(!(typeof c2mOpen !== "undefined" && c2mOpen));
+        });
+        on(videoIntro, "timeupdate", () => checkTime(videoIntro.currentTime));
+        const rvfc = videoIntro.requestVideoFrameCallback;
+        if (typeof rvfc === "function") {
+          const tick = (now, metadata) => {
+            vfcId = 0;
+            if (!active || c2ActiveStage !== "intro") return;
+            checkTime(metadata.mediaTime);
+            if (active && c2ActiveStage === "intro") vfcId = videoIntro.requestVideoFrameCallback(tick);
+          };
+          vfcId = videoIntro.requestVideoFrameCallback(tick);
+        }
+      }
+
+      function pauseCases() {
+        if (typeof c2mOpen !== "undefined" && c2mOpen && typeof closeC2Modal === "function") closeC2Modal(true);
+        wantedVideo = -1;
+        clearTailLoop(case02VideoIntro);
+        resetCase02Videos();
+        resetC2Projects();
+      }
+
+      // 最后 N 秒循环：整段播完一遍后，在 [duration-N, duration] 区间循环尾部
+      // 优先 requestVideoFrameCallback 监测进度（不支持降级 timeupdate）；
+      // seekingLock + seeked 恢复防止高频 seek 重入卡顿/闪帧；WeakMap 级清理防多页串扰
+      const tailCleanups = new WeakMap();
+      function clearTailLoop(video) {
+        const clean = tailCleanups.get(video);
+        if (clean) { clean(); tailCleanups.delete(video); }
+        video.dataset.tail = "off";
+      }
+      function setupTailLoop(video, loopStart) {
+        if (loopStart == null) return;
+        clearTailLoop(video);
+        video.dataset.tail = "on";
+        video.loop = false;
+        const listeners = [];
+        const on = (target, type, fn) => { target.addEventListener(type, fn); listeners.push([target, type, fn]); };
+        const cleanup = () => { for (const [t, ty, fn] of listeners) t.removeEventListener(ty, fn); };
+        tailCleanups.set(video, cleanup);
+        let lock = false;
+        const arm = () => {
+          const dur = video.duration;
+          if (!isFinite(dur) || dur <= loopStart + 0.5) {
+            // 时长不足起点+0.5s 或元数据无效：正常播放不循环，播完定格末帧（不报错）
+            on(video, "ended", () => { video.pause(); video.currentTime = video.duration; });
+            return;
+          }
+          const start = loopStart;
+          const rvfc = video.requestVideoFrameCallback;
+          if (typeof rvfc === "function") {
+            const tick = (now, metadata) => {
+              if (video.dataset.tail !== "on") return;
+              if (!video.seeking && !lock && metadata.mediaTime >= dur - 0.1) {
+                lock = true;
+                video.currentTime = start;
+              } else if (!video.seeking) {
+                lock = false;
+              }
+              video.requestVideoFrameCallback(tick);
+            };
+            video.requestVideoFrameCallback(tick);
+          } else {
+            on(video, "timeupdate", () => {
+              if (video.seeking) return;
+              if (!lock && video.currentTime >= dur - 0.1) { lock = true; video.currentTime = start; }
+              else lock = false;
+            });
+          }
+          on(video, "seeked", () => { lock = false; });
+          on(video, "ended", () => { if (!lock) { lock = true; video.currentTime = start; } video.play().catch(() => {}); });
+        };
+        if (video.readyState >= HTMLMediaElement.HAVE_METADATA) arm();
+        else video.addEventListener("loadedmetadata", () => arm(), { once: true });
+      }
+
+      function playOnly(i, rewind = true) {
+        if (i === 0) {
+          pauseCases();
+          mediaStatus.hidden = true;
+          primeCase(0, "auto");
+          return;
+        }
+        const item = cases[i];
+        if (!item) return;
+        mediaStatus.hidden = true;
+        primeCase(i, "auto");
+        wantedVideo = i;
+        if (item.case02 && item.introFile && item.loopFile) {
+          if (rewind) {
+            clearC2Relay();
+            case02VideoLoop.pause();
+            case02VideoLoop.classList.remove("active");
+            case02VideoLoop.style.opacity = "";
+            if (case02VideoLoop.readyState >= HTMLMediaElement.HAVE_METADATA) {
+              try { case02VideoLoop.currentTime = 0; } catch {}
+            }
+            if (case02VideoIntro.readyState >= HTMLMediaElement.HAVE_METADATA) {
+              try { case02VideoIntro.currentTime = 0; } catch {}
+            }
+            c2ActiveStage = "intro";
+          }
+          const activeVideo = c2ActiveStage === "loop" ? case02VideoLoop : case02VideoIntro;
+          if (c2ActiveStage === "intro") {
+            case02VideoIntro.classList.add("active");
+            case02VideoIntro.style.opacity = "1";
+            if (!reduce.matches) {
+              if (item.ejectAtSec != null && c2pState === "idle") armC2Projects(case02VideoIntro, item.ejectAtSec);
+              armC2Relay(case02VideoIntro, case02VideoLoop);
+            }
+          } else {
+            case02VideoLoop.classList.add("active");
+            case02VideoLoop.style.opacity = "1";
+          }
+          if (!reduce.matches) {
+            activeVideo.play().catch((error) => {
+              if (i === wantedVideo && !activeVideo.error) previewFailed(i, error);
+              else if (error.name !== "AbortError" && !activeVideo.error) console.warn("Preview playback failed.", error);
+            });
+          } else if (item.ejectAtSec != null) {
+            ejectC2Projects();
+          }
+          if (activeVideo.error) previewFailed(i, activeVideo.error);
+          return;
+        }
+        const video = previews[i];
+        if (!video) return;
+        if (item.loopStartSec != null) setupTailLoop(video, item.loopStartSec);
+        if (rewind && video.readyState >= HTMLMediaElement.HAVE_METADATA) video.currentTime = 0;
+        if (item.ejectAtSec != null) armC2Projects(video, item.ejectAtSec);
+        video.play().catch((error) => {
+          if (i === wantedVideo && !video.error) previewFailed(i, error);
+          else if (error.name !== "AbortError" && !video.error) console.warn("Preview playback failed.", error);
+        });
+        if (video.error) previewFailed(i, video.error);
+      }
+
+      function fillCase(i) {
+        const item = cases[i];
+        if (!item) return "";
+        // 案例 01 / 02 统一使用 caseplate-v5.webp（内屏精确对齐）
+        caseplate.src = CASEPLATE_V5;
+        title.textContent = item.title;
+        rows.forEach((node, row) => { node.textContent = item.rows[row]; });
+        const note = $(".ticket-note");
+        note.textContent = item.ticketNote || "";
+        note.hidden = !item.ticketNote;
+        descLines[0].textContent = item.key;
+        descLines[1].textContent = item.text;
+        const count = `${String(i + 1).padStart(2, "0")} / ${String(cases.length).padStart(2, "0")}`;
+        descLines[2].textContent = count;
+        prev.classList.toggle("dim", i === 0);
+        return i === 0 ? `EASON.G，${item.title}` : `${item.title}, ${count}`;
+      }
+
+      function setCopy(visible) {
+        body.classList.toggle("copy-in", visible);
+        for (const node of [ticket, desc]) node.setAttribute("aria-hidden", String(!visible));
+      }
+
+      function caseIn(i, first) {
+        index = i;
+        body.classList.toggle("case-v5", !!cases[i].v5);
+        body.classList.toggle("case-02", !!cases[i].case02);
+        body.classList.toggle("ticket-card", cases[i].card === "ticket");
+        body.classList.toggle("keep-tips", !!cases[i].ticketKeepTips);
+        if (cases[i].v5Title) {
+          const [l1, l2] = cases[i].v5Title;
+          const tips = $(".v5-tips");
+          tips.querySelector(".l1").innerHTML = l1;
+          tips.querySelector(".l2").innerHTML = l2;
+        }
+        if (cases[i].v5Card) {
+          const [lead, line] = cases[i].v5Card;
+          $(".v5-card-lead").innerHTML = lead;
+          $(".v5-card-line").textContent = line;
+        }
+        if (mobile.matches) place("case");
+        else if (cases[i].case02) {
+          for (const zp of ["--c2m-zone-l", "--c2m-zone-t", "--c2m-zone-w", "--c2m-zone-h"]) {
+            c2pLayer?.style.removeProperty(zp);
+          }
+          for (const slot of c2pSlots) {
+            for (const prop of ["--c2m-l", "--c2m-t", "--c2m-w", "--c2m-h", "--c2p-dx", "--c2p-dy"]) {
+              slot.style.removeProperty(prop);
+            }
+          }
+        }
+        caseStatus.textContent = fillCase(i);
+        setCopy(true);
+        if (!cases[i].case02) {
+          animate(ticket, [
+            { opacity: 0, transform: "translateY(-60px) rotate(-6deg)" },
+            { opacity: 1, transform: "translateY(6px) rotate(1.2deg)", offset: .7 },
+            { opacity: 1, transform: "none" }
+          ], 800, { delay: first ? 150 : 0 });
+        }
+        descLines.forEach((node, k) => animate(node, [
+          { opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }
+        ], 600, { delay: (first ? 250 : 80) + k * 70 }));
+      }
+
+      function caseOut(fast = false) {
+        const poses = [ticket, ...descLines].map(currentPose);
+        setCopy(false);
+        animate(ticket, [
+          poses[0], { opacity: 0, transform: "translateY(-40px) rotate(4deg)" }
+        ], fast ? 220 : 380, { easing: exitEase });
+        descLines.forEach((node, k) => animate(node, [
+          poses[k + 1], { opacity: 0, transform: "translateY(-10px)" }
+        ], fast ? 180 : 300, { delay: fast ? 0 : k * 40, easing: exitEase }));
+      }
+
+      function showPreview(i, first) {
+        const video = previews[i];
+        video.classList.add("active");
+        animate(flash, [{ opacity: 0 }, { opacity: first ? .55 : .35 }, { opacity: 0 }],
+          first ? 600 : 420, { easing: "ease-out" });
+        animate(video, [
+          { opacity: 0, transform: `scale(${first ? 1.06 : 1.04})` },
+          { opacity: 1, transform: "scale(1)" }
+        ], first ? 700 : 500);
+        playOnly(i);
+        primeCase((i + 1) % cases.length, "auto");
+      }
+
+      async function toCase() {
+        if (scene !== "hero") return;
+        index = 0;
+        body.classList.add("case-v5");
+        fillCase(0);
+        primeCase(0, "auto");
+        heroOut();
+        await wait(250);
+        const played = await tryDive();
+        if (played) {
+          caseplate.style.opacity = 1;
+          trans.style.opacity = 0;
+          await Promise.all([
+            animate(caseplate, [{ opacity: 0 }, { opacity: 1 }], 360),
+            animate(trans, [{ opacity: 1 }, { opacity: 1, offset: .4 }, { opacity: 0 }], 360,
+              { easing: "linear" })
+          ]);
+        } else {
+          frame.classList.remove("glide");
+          trans.style.opacity = 0;
+          await staticDive();
+        }
+        if (trans.readyState >= HTMLMediaElement.HAVE_METADATA) trans.currentTime = 0;
+        plate.style.visibility = "hidden";
+        cut.style.opacity = 0;
+        if (mobile.matches && document.activeElement.matches(".t3, .t4")) portfolio.focus({ preventScroll: true });
+        scene = "case";
+        body.classList.add("is-case");
+        screen.style.opacity = 1;
+        caseIn(0, true);
+        showPreview(0, true);
+        await wait(700);
+      }
+
+      async function swapTo(i) {
+        if (i < 0 || i >= cases.length || i === index) return;
+        const seq = ++swapSeq;
+        const fromIdx = index;
+
+        if (reduce.matches) {
+          gaze.setActive(false);
+          caseOut(true);
+          pauseCases();
+          caseGazeEl.classList.toggle("active", i === 0);
+          caseGazeEl.style.opacity = i === 0 ? "1" : "";
+          caseIn(i, false);
+          playOnly(i, true);
+          return;
+        }
+
+        // Case 01 -> Case 02：先归中微笑，再零黑屏 220ms 交叉叠化至 Case 02 t=0 首帧，随后立刻播片并弹射 6 卡
+        if (fromIdx === 0 && i === 1) {
+          primeCase(1, "auto");
+          if (case02VideoIntro.readyState >= HTMLMediaElement.HAVE_METADATA) {
+            try { case02VideoIntro.currentTime = 0; } catch {}
+          }
+          // 保持 Case 01 笔记本与人物居中画面可见，并发执行：归中微笑 + 淡出文案/弹幕 + 预热首帧
+          body.classList.remove("danmaku-on");
+          caseOut(true);
+          await Promise.all([
+            gaze.returnToCenter(240),
+            waitVideoFrame(case02VideoIntro, 350),
+            wait(240)
+          ]);
+          if (seq !== swapSeq) return;
+
+          // 确保 Case 01 居中底图仍在下方托底，绝不闪黑
+          caseGazeEl.classList.add("active");
+          caseGazeEl.style.opacity = "1";
+          case02VideoLoop.classList.remove("active");
+          case02VideoLoop.style.opacity = "";
+          case02VideoIntro.pause();
+          if (case02VideoIntro.readyState >= HTMLMediaElement.HAVE_METADATA) {
+            try { case02VideoIntro.currentTime = 0; } catch {}
+          }
+          case02VideoIntro.style.opacity = "0";
+          case02VideoIntro.classList.add("active");
+
+          // 同步切换页面标识、展签与薄荷微光（笔记本尺寸 0.86x 完全相同，0 跳变）
+          caseIn(1, false);
+          await animate(case02VideoIntro, [{ opacity: 0 }, { opacity: 1 }], 220, { easing: "ease-out" });
+          if (seq !== swapSeq) return;
+
+          case02VideoIntro.style.opacity = "1";
+          clearC2GazeHide();
+          if (case02VideoIntro.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+            caseGazeEl.classList.remove("active");
+            caseGazeEl.style.opacity = "";
+          } else {
+            const hideGazeWhenReady = () => {
+              clearC2GazeHide();
+              if (seq !== swapSeq || scene !== "case" || index !== 1) return;
+              caseGazeEl.classList.remove("active");
+              caseGazeEl.style.opacity = "";
+            };
+            case02VideoIntro.addEventListener("loadeddata", hideGazeWhenReady, { once: true });
+            case02VideoIntro.addEventListener("canplay", hideGazeWhenReady, { once: true });
+            c2GazeHideCleanup = () => {
+              case02VideoIntro.removeEventListener("loadeddata", hideGazeWhenReady);
+              case02VideoIntro.removeEventListener("canplay", hideGazeWhenReady);
+            };
+          }
+          resetC2Projects();
+          playOnly(1, false);
+          return;
+        }
+
+        // Case 02 -> Case 01：底层托底 center.webp，将活跃视频（intro 或 loop）220ms 柔和淡出
+        if (fromIdx === 1 && i === 0) {
+          if (typeof c2mOpen !== "undefined" && c2mOpen && typeof closeC2Modal === "function") closeC2Modal(true);
+          clearC2Relay();
+          clearC2LoopReveal();
+          clearC2GazeHide();
+          gaze.setActive(false);
+          caseOut(true);
+          const fadingVideo = c2ActiveStage === "loop" ? case02VideoLoop : case02VideoIntro;
+          caseGazeEl.classList.add("active");
+          caseGazeEl.style.opacity = "1";
+          fadingVideo.style.opacity = "1";
+          resetC2Projects();
+          caseIn(0, false);
+          await animate(fadingVideo, [{ opacity: 1 }, { opacity: 0 }], 220, { easing: "ease-out" });
+          if (seq !== swapSeq) return;
+          pauseCases();
+          primeCase(0, "auto");
+          return;
+        }
+
+        // 兜底通用分支
+        caseOut();
+        const old = previews[fromIdx];
+        old.classList.remove("active");
+        await animate(old, [{ opacity: 1 }, { opacity: 0 }], 260);
+        if (seq !== swapSeq) return;
+        pauseCases();
+        caseIn(i, false);
+        showPreview(i, false);
+        await wait(320);
+      }
+
+      async function toHero() {
+        if (scene !== "case") return;
+        swapSeq++;
+        caseOut();
+        pauseCases();
+        screen.style.opacity = 0;
+        await animate(screen, [{ opacity: 1 }, { opacity: 0 }], 300);
+        previews[index].classList.remove("active");
+        if (document.activeElement.matches("[data-case-control]")) portfolio.focus({ preventScroll: true });
+        body.classList.remove("is-case");
+        caseStatus.textContent = "";
+        scene = "hero";
+        glide("hero", 900);
+        plate.style.visibility = "visible";
+        cut.style.opacity = 1;
+        animate(cut, [{ opacity: 0 }, { opacity: 1 }], 700, { delay: 150 });
+        caseplate.style.opacity = 0;
+        animate(caseplate, [{ opacity: 1, filter: "blur(0)" }, { opacity: 0, filter: "blur(12px)" }],
+          800, { easing: "cubic-bezier(.65,0,.35,1)" });
+        animate(plate, [{ transform: "scale(1.12)", filter: "blur(8px)" }, { transform: "none", filter: "blur(0)" }], 900);
+        await wait(250);
+        heroIn();
+        await wait(750);
+        body.classList.remove("case-v5");
+        body.classList.remove("case-02");
+      }
+
+      // 单云朵悬停暂停：window pointermove 命中检测，只暂停被指向的那一朵，其余照常滚动
+      window.addEventListener("pointermove", (event) => {
+        if (event.pointerType !== "mouse") return;
+        const el = document.elementFromPoint(event.clientX, event.clientY);
+        const hit = el && el.closest ? el.closest(".v5-mover") : null;
+        for (const mover of document.querySelectorAll(".v5-mover")) {
+          const paused = hit === mover;
+          if (paused !== (mover.style.animationPlayState === "paused")) {
+            mover.style.animationPlayState = paused ? "paused" : "";
+          }
+        }
+      }, { passive: true });
+
+      let danmakuTimer = 0;
+      function syncDanmaku() {
+        clearTimeout(danmakuTimer);
+        if (scene === "case" && cases[index] && cases[index].danmaku) {
+          danmakuTimer = setTimeout(() => {
+            if (scene === "case" && cases[index] && cases[index].danmaku) body.classList.add("danmaku-on");
+          }, 250);
+        } else {
+          body.classList.remove("danmaku-on");
+          for (const mover of document.querySelectorAll(".v5-mover")) mover.style.animationPlayState = "";
+        }
+      }
+
+      async function run(action) {
+        if (busy) return;
+        busy = true;
+        if (!(scene === "case" && index === 0 && action !== toHero)) {
+          gaze.setActive(false);
+        }
+        body.classList.add("busy");
+        try {
+          await action();
+        } finally {
+          frame.classList.remove("glide");
+          busy = false;
+          body.classList.remove("busy");
+          syncDanmaku();
+          gaze.setActive(scene === "case" && !!cases[index]?.gaze);
+        }
+      }
+
+      function advance(direction) {
+        if (scene === "hero") {
+          if (direction > 0) void run(toCase);
+        } else if (direction < 0 && index === 0) {
+          void run(toHero);
+        } else {
+          const nextIndex = (index + direction + cases.length) % cases.length;
+          void run(() => swapTo(nextIndex));
+        }
+      }
+
+      let c2mOpen = false;
+      let wheelTime = -Infinity;
+      addEventListener("wheel", (event) => {
+        if (c2mOpen || event.ctrlKey) return;
+        if (mobile.matches && scene === "case" && cases[index]?.case02 && event.target instanceof Element && event.target.closest(".c2p-layer")) return;
+        const units = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? innerHeight : 1;
+        const delta = event.deltaY * units;
+        const now = performance.now();
+        // 仅在确实会触发场景切换时拦截默认滚动，避免 Hero 上滑的“卡住感”。
+        if (busy || Math.abs(delta) < 18 || now - wheelTime < 900 || (delta < 0 && scene === "hero")) return;
+        event.preventDefault();
+        wheelTime = now;
+        advance(Math.sign(delta));
+      }, { passive: false });
+
+      addEventListener("keydown", (event) => {
+        if (c2mOpen) return;
+        if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
+        if (event.key === " " && event.target instanceof Element && event.target.closest("button")) return;
+        const forward = ["ArrowDown", "PageDown", " "].includes(event.key) || (scene === "case" && event.key === "ArrowRight");
+        const backward = ["ArrowUp", "PageUp", "ArrowLeft"].includes(event.key);
+        if (!forward && !backward) return;
+        event.preventDefault();
+        if (!event.repeat) advance(forward ? 1 : -1);
+      });
+
+      let touchStart = null;
+      addEventListener("touchstart", (event) => {
+        if (c2mOpen) { touchStart = null; return; }
+        if (mobile.matches && scene === "case" && cases[index]?.case02 && event.target instanceof Element && event.target.closest(".c2p-layer")) { touchStart = null; return; }
+        touchStart = event.touches.length === 1 ? event.touches[0] : null;
+      }, { passive: true });
+      addEventListener("touchcancel", () => { touchStart = null; });
+      addEventListener("touchend", (event) => {
+        if (c2mOpen) { touchStart = null; return; }
+        const start = touchStart;
+        touchStart = null;
+        if (!start || event.touches.length) return;
+        const end = [...event.changedTouches].find((touch) => touch.identifier === start.identifier);
+        if (!end) return;
+        const x = end.clientX - start.clientX;
+        const y = end.clientY - start.clientY;
+        const delta = Math.abs(x) > Math.abs(y) ? (scene === "case" ? x : 0) : y;
+        if (Math.abs(delta) < 40) return;
+        if (event.cancelable) event.preventDefault();
+        advance(-Math.sign(delta));
+      }, { passive: false });
+
+      portfolio.addEventListener("click", () => { if (scene === "hero") void run(toCase); });
+      for (const button of [studio, $(".logo")]) {
+        button.addEventListener("click", () => { if (scene === "case") void run(toHero); });
+      }
+      const toast = $(".toast");
+      let toastTimer = 0;
+      function showToast(message) {
+        toast.textContent = message;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+      }
+      for (const link of $$(".tag[href]")) {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          const label = link.classList.contains("t3") ? "contacts（联系方式）" : "discuss a project（项目洽谈）";
+          showToast(`${label} 为演示占位入口，暂未开放，敬请期待。`);
+        });
+      }
+      prev.addEventListener("click", () => advance(-1));
+      next.addEventListener("click", () => advance(1));
+
+      badges.forEach((node) => node.querySelector(".hit").addEventListener("pointerenter", () => {
+        if (poseMode !== "hero" || busy || reduce.matches || !node.animate || animations.has(node)) return;
+        swings.get(node)?.cancel();
+        const animation = node.animate([0, -6, 4, -2, 0].map((deg) => ({ transform: `rotate(${deg}deg)` })),
+          { duration: 1400, composite: "add", easing: "ease-out" });
+        swings.set(node, animation);
+        animation.onfinish = () => swings.delete(node);
+      }));
+
+      trans.addEventListener("error", () => {
+        console.warn("Laptop dive video unavailable.", trans.error);
+      });
+      for (const video of [case02VideoIntro, case02VideoLoop]) {
+        video?.addEventListener("error", () => {
+          previewFailed(1, video.error);
+        });
+      }
+      $(".media-retry").addEventListener("click", () => {
+        if (wantedVideo <= 0) return;
+        playOnly(wantedVideo, false);
+      });
+      reduce.addEventListener("change", () => {
+        if (reduce.matches) {
+          stopBadges();
+          for (const animation of animations.values()) animation.finish();
+          if (scene === "case" && cases[index]?.case02) {
+            clearC2Relay();
+            clearC2LoopReveal();
+            case02VideoIntro?.pause();
+            case02VideoLoop?.pause();
+            ejectC2Projects();
+          }
+          refit();
+        } else {
+          prepareDive();
+          if (entered && scene === "hero" && !busy) badges.forEach(sway);
+        }
+      });
+      addEventListener("resize", refit);
+      addEventListener("pagehide", () => {
+        gaze.setActive(false);
+        pauseCases();
+      });
+      addEventListener("pageshow", (event) => {
+        if (event.persisted && scene === "case" && !busy) {
+          playOnly(index, false);
+          gaze.setActive(!!cases[index]?.gaze);
+        }
+      });
+
+      for (const image of [plate, cut, caseplate, ...$$(".badge img")]) {
+        image.addEventListener("error", () => console.warn("Scene image unavailable.", image.src));
+      }
+      const plateReady = new Promise((resolve) => {
+        if (plate.complete) { resolve(); return; }
+        plate.addEventListener("load", resolve, { once: true });
+        plate.addEventListener("error", resolve, { once: true });
+      });
+      caseplate.src = CASEPLATE_V5;
+      { const preload = new Image(); preload.src = CASEPLATE_V5; }
+      // Case 02 六大项目元数据与沉浸式大屏 iframe 预览抽屉 / 桌面详情弹窗控制器
+      const c2Projects = {
+        baa: {
+          idx: "01",
+          type: "iframe",
+          title: "经营分析助手",
+          tag: "AI 顾问 · RAG",
+          sub: "彩妆电商经营分析问答演示与落地架构",
+          url: "product/baa/index.html"
+        },
+        "biz-simulator": {
+          idx: "02",
+          type: "iframe",
+          title: "经营测算沙盘",
+          tag: "利润瀑布 · 离线",
+          sub: "L'Oréal Luxe 高端美妆大促经营测算与盈亏平衡沙盘（脱敏模拟数据）",
+          url: "product/biz-simulator/index.html"
+        },
+        "chart-studio": {
+          idx: "03",
+          type: "iframe",
+          title: "透视画坊 · ChartAtelier",
+          tag: "拖拽透视 · 9图",
+          sub: "多维透视引擎与离线 ECharts 动态图表导出工作室",
+          url: "product/chart-studio/index.html"
+        },
+        shijian: {
+          idx: "04",
+          type: "iframe",
+          title: "食见 · 简易食谱工具",
+          tag: "356道菜谱 · 离线",
+          sub: "纯静态菜谱检索、冰箱食材匹配与营养估算（数据源自 Shi-Jian / HowToCook）",
+          url: "product/shijian/index.html"
+        },
+        tieshu: {
+          idx: "05",
+          type: "detail",
+          title: "贴数工坊",
+          tag: "Electron 33 · 74.5 MB",
+          sub: "轻量级拖拽式数据报表生成器 · 纯本地计算不上传",
+          downloadUrl: "product/" + encodeURIComponent("贴数工坊_v1.0_20260923_0.2.exe"),
+          fileName: "贴数工坊_v1.0_20260923_0.2.exe",
+          fileMeta: "NSIS 安装程序 · 78,114,080 字节（约 74.5 MB）· 应用版本 20260923-6",
+          meta: [
+            ["运行平台", "Windows 桌面端"],
+            ["应用框架", "Electron 33.x"],
+            ["安装包体积", "74.5 MB"],
+            ["隐私安全", "100% 本地计算"]
+          ],
+          positioning: "把原始数据宽表（Excel / CSV）拖一拖、点一点，在 30 秒内生成带多级表头、分组小计、合计、透视交叉与真实公式的规范报表，并一键导出带格式的 Excel 文件。",
+          painpoint: "解决经营分析中「宽表 → 交付报表」手工透视排版耗时易错（1~2 小时）、传统 BI 平台过重难交付的问题，兼顾轻量免建模与报表专业质感。",
+          capabilities: [
+            ["四区拖拽配置模型", "字段池、全局筛选、行区块、指标列与透视块解耦，实时渲染多级行列组合。"],
+            ["指标口径引擎", "支持求和/均值/最值/去重计数、三种分母占比、行内占比、条件列与四则计算公式。"],
+            ["透视交叉与外观", "多级列表头笛卡尔积展开、冻结表头列、千分位/红绿色阶/数据条与批量粘贴排序。"],
+            ["真实公式 Excel 导出", "导出 .xlsx 保留合并单元格与加粗外框，计算列与占比落盘为活公式（SUM/A1 引用），支持 JSON 模板复用。"]
+          ],
+          stack: ["Electron 33.x", "SheetJS", "纯前端单文件", "contextIsolation", "JSON 模板序列化", "离线可用"]
+        },
+        "dashboard-runner": {
+          idx: "06",
+          type: "detail",
+          title: "Dashboard 跑批小工具",
+          tag: "Windows 桌面 · 96.0 MB",
+          sub: "PyInstaller 打包的独立桌面可执行跑批工具",
+          downloadUrl: "product/" + encodeURIComponent("Dashboard跑批小工具.exe"),
+          fileName: "Dashboard跑批小工具.exe",
+          fileMeta: "Windows 独立可执行文件 · 100,663,992 字节（约 96.0 MB）· 更新于 2026-12-30",
+          meta: [
+            ["运行平台", "Windows 桌面端"],
+            ["打包形态", "PyInstaller 单文件"],
+            ["文件体积", "96.0 MB"],
+            ["更新日期", "2026-12-30"]
+          ],
+          positioning: "位于主站 product/ 目录的 Windows 独立桌面工具（Dashboard跑批小工具.exe），面向本地 Dashboard 跑批场景提供开箱即用的可执行分发包。",
+          painpoint: "由于该工具为独立桌面可执行文件（非浏览器网页），无法在站内 iframe 中直接运行；此处提供经核验的安装包信息与一键本地下载入口。",
+          capabilities: [
+            ["独立可执行分发", "基于 PyInstaller 封装（检测到 MEI / PYZ 特征），下载后无需额外配置运行环境即可在 Windows 本地启动。"],
+            ["同源安全下载", "通过主站同源静态服务直接提供字节流与 Range 断点续传支持，避免依赖第三方网盘。"],
+            ["文件信息核验", "当前分发文件大小 100,663,992 字节（约 96.0 MB），文件修改时间戳 2026-12-30 22:32。"],
+            ["说明文档待补", "仓库暂未附带该工具的独立功能说明文档，页面不虚构未核验的内部特性，如需说明可联系作者获取。"]
+          ],
+          stack: ["Windows .exe", "PyInstaller", "桌面端工具", "同源直链下载"]
+        }
+      };
+
+      const c2mDrawer = $("#c2mDrawer");
+      const c2mIframe = $("#c2mIframe");
+      const c2mLoader = $("#c2mLoader");
+      const c2mDetail = $("#c2mDetail");
+      const c2mDetailBody = $("#c2mDetailBody");
+      const c2mDetailFileNote = $("#c2mDetailFileNote");
+      const c2mDownloadBtn = $("#c2mDownloadBtn");
+      const c2mReloadBtn = $("#c2mReloadBtn");
+      const c2mOpenNewBtn = $("#c2mOpenNewBtn");
+      let activeC2Modal = null; // null | "drawer" | "detail"
+      let activeC2Project = null;
+      let lastC2Trigger = null;
+      let c2VideoWasPlaying = false;
+      let c2VideoWasPlayingStage = null; // null | "intro" | "loop"
+      let c2mLoadSeq = 0;
+      let activeC2ExpectedUrl = "";
+
+      function pauseCase02VideoForModal() {
+        const activeVideo = c2ActiveStage === "loop" ? case02VideoLoop : case02VideoIntro;
+        c2VideoWasPlaying = !!(activeVideo && !activeVideo.paused && !activeVideo.ended);
+        c2VideoWasPlayingStage = c2VideoWasPlaying ? c2ActiveStage : null;
+        if (c2VideoWasPlaying) activeVideo.pause();
+        // 确保另一段视频也处于暂停状态
+        const otherVideo = c2ActiveStage === "loop" ? case02VideoIntro : case02VideoLoop;
+        if (otherVideo && !otherVideo.paused) otherVideo.pause();
+      }
+
+      function resumeCase02VideoAfterModal() {
+        if (!c2VideoWasPlaying || !c2VideoWasPlayingStage) {
+          c2VideoWasPlaying = false;
+          c2VideoWasPlayingStage = null;
+          return;
+        }
+        const stageToResume = c2VideoWasPlayingStage;
+        c2VideoWasPlaying = false;
+        c2VideoWasPlayingStage = null;
+        if (!reduce.matches && scene === "case" && cases[index]?.case02) {
+          const targetVideo = stageToResume === "loop" ? case02VideoLoop : case02VideoIntro;
+          c2ActiveStage = stageToResume;
+          targetVideo?.play().catch(() => {});
+        }
+      }
+
+      function escHtml(s) {
+        return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      }
+
+      function bindIframeEscape(seq) {
+        try {
+          const cw = c2mIframe.contentWindow;
+          if (!cw || cw === window) return;
+          cw.addEventListener("keydown", (ev) => {
+            if (ev.key !== "Escape" || ev.defaultPrevented) return;
+            if (!c2mOpen || activeC2Modal !== "drawer" || seq !== c2mLoadSeq) return;
+            ev.preventDefault();
+            closeC2Modal();
+          });
+        } catch {
+          // 跨域场景自动忽略
+        }
+      }
+
+      function openC2Project(key, triggerEl) {
+        const proj = c2Projects[key];
+        if (!proj) return;
+        lastC2Trigger = triggerEl || document.activeElement;
+        activeC2Project = key;
+        if (!c2mOpen) pauseCase02VideoForModal();
+        c2mOpen = true;
+        const seq = ++c2mLoadSeq;
+        body.classList.add("c2m-open");
+
+        if (proj.type === "iframe") {
+          c2mDetail.hidden = true;
+          c2mDetail.classList.remove("is-open");
+          activeC2Modal = "drawer";
+          activeC2ExpectedUrl = new URL(proj.url, location.href).href;
+          $("#c2mDrawerIdx").textContent = proj.idx;
+          $("#c2mDrawerTitle").textContent = proj.title;
+          $("#c2mDrawerTag").textContent = proj.tag;
+          $("#c2mDrawerSub").textContent = proj.sub;
+          c2mOpenNewBtn.href = proj.url;
+          c2mIframe.title = `${proj.title} 交互预览`;
+          c2mIframe.classList.remove("is-ready");
+          c2mLoader.classList.remove("is-hidden");
+          c2mDrawer.hidden = false;
+          requestAnimationFrame(() => {
+            if (c2mOpen && activeC2Modal === "drawer" && seq === c2mLoadSeq) {
+              c2mDrawer.classList.add("is-open");
+            }
+          });
+          c2mIframe.src = proj.url;
+          $("#c2mDrawerClose").focus({ preventScroll: true });
+        } else {
+          c2mDrawer.hidden = true;
+          c2mDrawer.classList.remove("is-open");
+          activeC2Modal = "detail";
+          activeC2ExpectedUrl = "";
+          $("#c2mDetailIdx").textContent = proj.idx;
+          $("#c2mDetailTitle").textContent = proj.title;
+          $("#c2mDetailTag").textContent = proj.tag;
+          $("#c2mDetailSub").textContent = proj.sub;
+          const metaHtml = proj.meta.map(([k, v]) =>
+            `<div class="c2m-meta-box"><span class="c2m-meta-k">${escHtml(k)}</span><span class="c2m-meta-v">${escHtml(v)}</span></div>`
+          ).join("");
+          const capHtml = proj.capabilities.map(([t, d]) =>
+            `<div class="c2m-cap-card"><b>${escHtml(t)}</b><span>${escHtml(d)}</span></div>`
+          ).join("");
+          const stackHtml = proj.stack.map((s) => `<span class="c2m-tag">${escHtml(s)}</span>`).join("");
+          c2mDetailBody.innerHTML = `
+            <div class="c2m-meta-grid">${metaHtml}</div>
+            <div class="c2m-section">
+              <h3>产品定位与背景</h3>
+              <p class="c2m-lead">${escHtml(proj.positioning)}</p>
+              <p class="c2m-lead">${escHtml(proj.painpoint)}</p>
+            </div>
+            <div class="c2m-section">
+              <h3>核心亮点与说明</h3>
+              <div class="c2m-cap-grid">${capHtml}</div>
+            </div>
+            <div class="c2m-section">
+              <h3>技术栈与分发</h3>
+              <div class="c2m-stack">${stackHtml}</div>
+            </div>`;
+          c2mDetailFileNote.innerHTML = `<code>${escHtml(proj.fileName)}</code><br>${escHtml(proj.fileMeta)}`;
+          c2mDownloadBtn.href = proj.downloadUrl;
+          c2mDownloadBtn.setAttribute("download", proj.fileName);
+          c2mDetail.hidden = false;
+          requestAnimationFrame(() => {
+            if (c2mOpen && activeC2Modal === "detail" && seq === c2mLoadSeq) {
+              c2mDetail.classList.add("is-open");
+            }
+          });
+          $("#c2mDetailClose").focus({ preventScroll: true });
+        }
+      }
+
+      function closeC2Modal(skipResume = false) {
+        if (!c2mOpen) return;
+        const closingType = activeC2Modal;
+        const targetBackdrop = closingType === "drawer" ? c2mDrawer : c2mDetail;
+        targetBackdrop.classList.remove("is-open");
+        c2mLoadSeq++;
+        activeC2ExpectedUrl = "";
+        c2mOpen = false;
+        activeC2Modal = null;
+        activeC2Project = null;
+        body.classList.remove("c2m-open");
+        if (closingType === "drawer") {
+          c2mIframe.classList.remove("is-ready");
+          c2mIframe.src = "about:blank";
+          c2mLoader.classList.remove("is-hidden");
+        }
+        const finalize = () => {
+          if (!c2mOpen) targetBackdrop.hidden = true;
+        };
+        setTimeout(finalize, reduce.matches ? 0 : 280);
+        if (skipResume) { c2VideoWasPlaying = false; c2VideoWasPlayingStage = null; }
+        else resumeCase02VideoAfterModal();
+        if (!skipResume && lastC2Trigger && typeof lastC2Trigger.focus === "function") {
+          lastC2Trigger.focus({ preventScroll: true });
+        }
+        lastC2Trigger = null;
+      }
+
+      c2mIframe.addEventListener("load", () => {
+        const seq = c2mLoadSeq;
+        if (!c2mOpen || activeC2Modal !== "drawer") return;
+        const attrSrc = c2mIframe.getAttribute("src") || "";
+        if (!attrSrc || attrSrc === "about:blank") return;
+        // 核对同源实际 loaded URL，避免关闭旧抽屉触发的 about:blank 异步 load 误放行新抽屉
+        try {
+          const loadedHref = c2mIframe.contentWindow?.location?.href || "";
+          if (!loadedHref || loadedHref === "about:blank") return;
+          if (activeC2ExpectedUrl) {
+            const exp = new URL(activeC2ExpectedUrl);
+            const cur = new URL(loadedHref);
+            if (exp.origin !== cur.origin || exp.pathname !== cur.pathname) return;
+          }
+        } catch {
+          return;
+        }
+        if (seq !== c2mLoadSeq) return;
+        c2mLoader.classList.add("is-hidden");
+        c2mIframe.classList.add("is-ready");
+        bindIframeEscape(seq);
+      });
+
+      c2mReloadBtn.addEventListener("click", () => {
+        if (!activeC2Project || activeC2Modal !== "drawer") return;
+        const proj = c2Projects[activeC2Project];
+        if (!proj) return;
+        c2mLoadSeq++;
+        activeC2ExpectedUrl = new URL(proj.url, location.href).href;
+        c2mIframe.classList.remove("is-ready");
+        c2mLoader.classList.remove("is-hidden");
+        c2mIframe.src = proj.url;
+      });
+
+      // 当事件落在已聚焦的卡片按钮内时阻止触发多余的 .c2p-slot 双击
+      c2mDrawer.addEventListener("click", (e) => { if (e.target === c2mDrawer) closeC2Modal(); });
+      c2mDetail.addEventListener("click", (e) => { if (e.target === c2mDetail) closeC2Modal(); });
+      $("#c2mDrawerClose").addEventListener("click", () => closeC2Modal());
+      $("#c2mDetailClose").addEventListener("click", () => closeC2Modal());
+      $("#c2mDetailFootClose").addEventListener("click", () => closeC2Modal());
+
+      // ESC 键关闭抽屉/详情弹窗（捕获阶段优先处理，防止误触主站翻页）
+      addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && c2mOpen) {
+          event.preventDefault();
+          event.stopPropagation();
+          closeC2Modal();
+        }
+      }, true);
+
+      // 卡片本体 / View more / 底部圆钮统一事件委托
+      c2pLayer?.addEventListener("click", (event) => {
+        const trigger = event.target.closest("[data-project]");
+        if (!trigger) return;
+        const slot = trigger.closest(".c2p-slot");
+        if (slot && !slot.classList.contains("is-settled") && !reduce.matches) {
+          ejectC2Projects();
+        }
+        openC2Project(trigger.dataset.project, trigger);
+      });
+
+      fillCase(0);
+      place("hero");
+      prepareDive();
+      document.fonts.ready.then(refit);
+      Promise.race([Promise.all([document.fonts.ready, plateReady]), wait(2500)])
+        .then(() => requestAnimationFrame(() => reveal()));
+      setTimeout(() => reveal(), 4000);
+    </script>
+  </body>
+</html>
